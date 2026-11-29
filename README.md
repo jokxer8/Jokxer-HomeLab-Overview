@@ -22,7 +22,7 @@ Convertí una laptop reutilizada con Debian en un NAS doméstico con nube privad
 | Frente | Estado comprobado | Qué falta |
 |---|---|---|
 | **NAS y nube privada** | Nextcloud, Docker y acceso privado verificados. | Completar validaciones de permisos de clientes SMB/NFS. |
-| **Respaldos** | Restauración aislada y primer disparo diario de Nextcloud comprobados. | Verificar los ciclos de hosting, exportación semanal y recepción externa por separado. |
+| **Respaldos** | Restauración aislada y respaldo diario de Nextcloud comprobados; primer disparo de hosting observado y éxito reportado. | Verificar integridad del archivo de hosting, exportaciones semanales y recepción externa por separado. |
 | **Control Center** | **11 vistas iniciales** en desarrollo; explorador histórico y diagnóstico avanzado incorporados. | Completar validaciones y desplegar por HTTPS privado. |
 | **Hosting** | Sitio de muestra recuperado y primera portada pública provisional publicada. | Verificar la recuperación específica del portal y sustituir la página privada de prueba por el aplicativo. |
 
@@ -36,13 +36,13 @@ Convertí una laptop reutilizada con Debian en un NAS doméstico con nube privad
 
 ## Resultados verificables
 
-**Operación y recuperación · 26 de noviembre de 2026.** El primer respaldo diario de Nextcloud tras los ajustes se ejecutó automáticamente. En hosting, verifiqué una recuperación de muestra, una copia independiente recibida en Windows y la salida HTTPS de la primera portada de terceros. [Ver portada provisional](https://mukien.jokxer.dev/).
+**Operación y recuperación · 26 y 27 de noviembre de 2026.** El primer respaldo diario de Nextcloud tras los ajustes se ejecutó automáticamente. En hosting, verifiqué una recuperación de muestra, una copia independiente recibida en Windows y la salida HTTPS de la primera portada de terceros. [Ver portada provisional](https://mukien.jokxer.dev/).
 
 | Hito | Resultado comprobado | Alcance |
 |---|---|---|
 | Recuperación desde copia independiente | **142 archivos en 24 carpetas**, sin errores de escaneo; descarga, escritura y eliminación autenticadas | Entorno aislado y archivo de control; no se verificó cada archivo individualmente |
 | Protección de dependencias Docker | **3 de 3 imágenes** respaldadas e importadas; **36 de 36 capas únicas** verificadas con SHA-256 | Importación en el host existente, no recuperación desde cero |
-| Respaldo programado | Primer respaldo diario de Nextcloud validado tras los ajustes; tarea de Windows ensayada de forma asistida | Faltan los disparos programados del hosting y las exportaciones semanales |
+| Respaldo programado | Primer respaldo diario de Nextcloud validado tras los ajustes; tarea de Windows ensayada de forma asistida | En hosting se observó el disparo del 27/11 y se reportó éxito, sin revalidar integridad; siguen pendientes las exportaciones semanales |
 
 [Ver las pruebas de respaldo y sus límites](resultados-de-respaldo.md).
 

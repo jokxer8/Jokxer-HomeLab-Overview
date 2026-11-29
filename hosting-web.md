@@ -10,7 +10,7 @@
 | Separación | Hosting público por túnel con origen local; nube y datos privados por separado. La actualización del firewall se probó en laboratorio antes de aplicarse sin cambiar las reglas de acceso. |
 | Copias | La recepción asistida del archivo integral en Windows coincidió por SHA-256. La retención local no sustituye la copia independiente. |
 
-La portada no es el portal completo. No se ha comprobado restaurar toda la infraestructura desde cero ni recuperar específicamente esta portada. Los disparos previstos del hosting y de las exportaciones semanales aún requerían evidencia en este corte.
+La portada no es el portal completo. No se ha comprobado restaurar toda la infraestructura desde cero ni recuperar específicamente esta portada. El 27 de noviembre el temporizador registró un disparo automático del respaldo diario y la auditoría reportó que terminó correctamente. No se recalcularon hashes en esa consulta ni se verificó una recepción externa. Las exportaciones semanales se validan por separado.
 
 ## El Control Center no es un sitio público
 

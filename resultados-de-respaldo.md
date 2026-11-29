@@ -20,13 +20,14 @@ Corte: 26 de noviembre de 2026. Resultados observados durante las pruebas, no un
 |---|---|---|
 | Nextcloud diario | Primer disparo exitoso tras los ajustes: 26 de noviembre; 41 segundos, integridad SHA-256 y salida de mantenimiento correctas | Es una ejecución observada, no una tasa histórica |
 | Hosting: sitio de muestra | HTTP 200 y contenido idéntico por SHA-256 tras restaurar en Nginx aislado | No equivale a restaurar el portal provisional |
+| Hosting diario | Disparo programado observado el 27 de noviembre; éxito del servicio reportado | La consulta no recalculó hashes ni verificó recepción externa |
 | Hosting: copia integral | Recepción independiente en Windows con SHA-256 coincidente durante el ensayo asistido | No equivale a una recepción por horario natural ni a probar la recuperación integral |
 
 Los registros diario, semanal y mensual del primer archivo local de hosting compartían un mismo archivo físico mediante enlaces duros. [Alcance del hosting](hosting-web.md).
 
 ## Qué falta validar
 
-- Primer respaldo diario programado de hosting y primeras exportaciones dominicales programadas de Nextcloud y hosting.
+- Auditar la integridad del archivo generado por el disparo diario de hosting observado y comprobar las primeras exportaciones dominicales programadas de Nextcloud y hosting.
 - Primera recepción dominical programada en Windows. La autenticación SSH y la limpieza de las exportaciones siguen siendo asistidas.
 - Restauración funcional del portal provisional y del nuevo formato de Nextcloud, ensayo completo desde cero y una copia adicional fuera de la ubicación física.
 

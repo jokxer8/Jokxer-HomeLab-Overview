@@ -19,7 +19,7 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 | Base y almacenamiento | Reutilicé un equipo con Debian y reservé otro para cargas intensivas. | Revisar capacidad y continuidad antes de sumar servicios. |
 | Nube privada | Desplegué Nextcloud, probé acceso autorizado y ejercité la sincronización en un escenario acotado. | Completar pruebas con más clientes de compartición. |
 | Respaldo y recuperación | Incorporé controles de integridad, una copia independiente y restauraciones aisladas. Corregí una colisión de tareas y observé un disparo diario de Nextcloud tras el ajuste. | Verificar exportación y recepción semanales en su horario y ensayar la recuperación con el formato reproducible. |
-| Hosting ligero | Separé los sitios de prueba, restauré una muestra y publiqué la primera portada de terceros por HTTPS. | Probar el respaldo de hosting en horario y la restauración específica del portal. |
+| Hosting ligero | Separé los sitios de prueba, restauré una muestra y publiqué la primera portada de terceros por HTTPS. | Verificar la integridad del archivo del disparo diario de hosting del 27/11 y la restauración específica del portal. |
 | Control Center (monitorización) | 11 vistas iniciales; consultas de alertas e histórico, explorador por períodos y diagnóstico avanzado en desarrollo. | Completar las mejoras, probar acceso e aislamiento por HTTPS privado y verificar la automonitorización. [Ver el aplicativo](control-center.md#vista-del-aplicativo). |
 | Nuevos servicios | Definí un [catálogo por estado](README.md#catálogo-de-servicios). | Priorizar y probar antes de desplegar. No se ha trasladado Jokxer.dev al NAS. |
 
@@ -46,7 +46,7 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 
 ## Pendientes priorizados y próximos hitos
 
-1. **Medir la automatización real.** Registrar por separado los disparos de hosting y exportación semanal, los resultados y la recepción de copias verificadas.
+1. **Medir la automatización real.** Conservar el disparo diario de hosting observado y el resultado reportado como evidencias separadas; verificar integridad, exportaciones semanales y recepción de copias.
 2. **Ampliar las pruebas de recuperación.** Recuperar el sitio provisional y repetir la prueba de Nextcloud con la copia reproducible, en un entorno aislado.
 3. **Cerrar la auditoría y la primera entrega por HTTPS privado.** Probar acceso LAN/Tailscale y ausencia de acceso público; cotejar estados y datos vigentes. Sustituir la página privada de prueba después de la validación. Comprobar la automonitorización, el respaldo y la reversión del aplicativo.
 4. **Evaluar la expansión.** Revisar capacidad, acceso, copia independiente y reversión antes de activar cualquier nuevo servicio.

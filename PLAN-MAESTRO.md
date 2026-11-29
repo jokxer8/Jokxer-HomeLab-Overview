@@ -1,5 +1,7 @@
 # Plan Maestro público · Jokxer HomeLab
 
+[Vista visual: Resultados de recuperación a simple vista](README.md#resultados-de-recuperación-a-simple-vista)
+
 [Inicio](README.md) · [Infraestructura](infraestructura.md) · [Resultados de respaldo](resultados-de-respaldo.md) · [Hosting](hosting-web.md) · [Control Center](control-center.md) · [En palabras simples](EN-PALABRAS-SIMPLES.md)
 
 ## Propósito y alcance

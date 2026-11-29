@@ -46,6 +46,14 @@ Convertí una laptop reutilizada con Debian en un NAS doméstico con nube privad
 
 [Ver las pruebas de respaldo y sus límites](resultados-de-respaldo.md).
 
+## Resultados de recuperación a simple vista
+
+![Restauración aislada: 142 archivos en 24 carpetas escaneados sin errores. Archivo de control: descarga, escritura y eliminación. Docker: tres imágenes importadas y 36 capas verificadas.](./assets/diagramas/evidencia-de-recuperacion.svg)
+
+El escaneo no comprueba el contenido de cada archivo; la lectura y escritura usaron archivos de control. La importación de imágenes se hizo en el host existente, no en un equipo vacío.
+
+[Método y límites de las pruebas](resultados-de-respaldo.md#qué-se-comprobó)
+
 ## Infraestructura desplegada
 
 Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. AnduinOS está reservado para juegos, virtualización, IA y multimedia; esa asignación no significa que todo esté instalado. [Ver arquitectura, servicios y decisiones](infraestructura.md#infraestructura-desplegada).

@@ -2,7 +2,11 @@
 
 [Inicio](README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Respaldos](resultados-de-respaldo.md) · [Hosting](hosting-web.md)
 
-**Corte del 30 de noviembre:** 11 vistas iniciales; explorador y diagnósticos avanzados; panel desplegado por HTTPS privado, con 5/5 rutas de solo lectura comprobadas. El acceso desde otra red y el nuevo arranque aún no están verificados. [Caso de continuidad](continuidad-nas-2026-11-30.md).
+**Corte del 30 de noviembre:** 11 vistas iniciales; explorador y diagnósticos avanzados; panel desplegado por HTTPS privado, con 5/5 rutas de solo lectura comprobadas. En ese corte todavía no se habían probado el acceso desde otra red ni un nuevo arranque. [Caso de continuidad](continuidad-nas-2026-11-30.md).
+
+## Versión revisada · 1 de diciembre de 2026
+
+Amplié el panel con diagnóstico de discos, protección eléctrica, resiliencia del servidor web y búsqueda de servicios. Las alertas distinguen una falla confirmada de un dato no evaluable. La versión pasó 8/8 verificaciones visuales y 5/5 consultas API desde otra red autorizada. [Cambios y límites](continuidad-nas-2026-12-01.md#qué-cambió-en-el-aplicativo). Las capturas existentes ilustran la versión anterior con datos simulados.
 
 ## Vista del aplicativo
 

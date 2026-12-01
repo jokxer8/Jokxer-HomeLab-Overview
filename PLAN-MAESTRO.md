@@ -10,7 +10,7 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 
 ## Estado actual
 
-**Corte del 30/11/2026:** panel operativo en entorno privado; tres servicios recuperados tras un fallo de arranque; respaldo dedicado del backend restaurado y probado en aislamiento. [Caso de continuidad](continuidad-nas-2026-11-30.md).
+**Corte del 01/12/2026:** acceso privado desde otra red validado; panel revisado y respaldado. La copia nueva del backend quedó verificada en tres medios y la copia web en Windows. [Caso de continuidad](continuidad-nas-2026-12-01.md).
 
 ## Historia y decisiones por fase
 
@@ -20,7 +20,7 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 | Nube privada | Desplegué Nextcloud, probé acceso autorizado y ejercité la sincronización en un escenario acotado. | Completar pruebas con más clientes de compartición. |
 | Respaldo y recuperación | Incorporé controles de integridad, una copia independiente y restauraciones aisladas. Corregí una colisión de tareas y observé un disparo diario de Nextcloud tras el ajuste. | Verificar exportación y recepción semanales en su horario y ensayar la recuperación con el formato reproducible. |
 | Hosting ligero | Portada pública recuperada y copia inspeccionada verificada en Windows. | Restaurar la generación entregada y verificar sus siguientes ejecuciones programadas. |
-| Control Center (monitorización) | 11 vistas; HTTPS privado, alertas SMART confirmadas y restauración del backend en laboratorio. | Probar desde otra red, validar la recuperación tras nuevo arranque y mostrar recibos en el panel. |
+| Control Center (monitorización) | HTTPS privado validado desde otra red; SMART, energía, Nginx y 21 servicios supervisados; recuperación de referencia en laboratorio. | Validar el retorno tras un nuevo arranque y el ciclo natural con una generación nueva. |
 | Nuevos servicios | Definí un [catálogo por estado](README.md#catálogo-de-servicios). | Priorizar y probar antes de desplegar. No se ha trasladado Jokxer.dev al NAS. |
 
 ## Tecnologías y para qué las uso
@@ -48,7 +48,7 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 
 1. **Medir la automatización real.** Distinguir inicio, generación, recepción, integridad y restauración. Observar una generación nueva por horario.
 2. **Ampliar las pruebas de recuperación.** Recuperar el sitio provisional y repetir la prueba de Nextcloud con la copia reproducible, en un entorno aislado.
-3. **Probar continuidad del panel desplegado.** Nuevo arranque, acceso desde otra red e integración de recibos protegidos en el tablero.
+3. **Probar continuidad del panel desplegado.** Nuevo arranque y recuperación de servicios; distinguir recibos activos e históricos en el tablero.
 4. **Evaluar la expansión.** Revisar capacidad, acceso, copia independiente y reversión antes de activar cualquier nuevo servicio.
 
 ## Sugerencias

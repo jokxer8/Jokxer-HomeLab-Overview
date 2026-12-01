@@ -4,6 +4,10 @@
 
 Cortes del 26 al 30 de noviembre de 2026. Resultados observados durante las pruebas, no una comprobación en vivo.
 
+## Nueva verificación · 1 de diciembre de 2026
+
+La copia nueva del backend quedó cotejada en SSD y USB y recibida en Windows (11/11 archivos internos). Hosting se recibió por separado (7/7 archivos web). El ensayo de restauración de referencia del backend, 9/9 rutas en aislamiento, corresponde a una generación anterior. [Pruebas y límites](continuidad-nas-2026-12-01.md#qué-quedó-funcionando).
+
 ## Qué se comprobó
 
 **Actualización del 30 de noviembre:** nueva generación de Hosting inspeccionada y cotejada con Windows por SHA-256; todavía no restaurada. En una línea de recuperación distinta, el backend del Control Center se inició en aislamiento, respondió en **9/9 rutas** y mantuvo su histórico operativo durante la prueba. Se cotejaron **3/3 paquetes y 36/36 archivos internos** antes de retirar reversiblemente una exportación; no se borraron copias originales. [Caso de continuidad](continuidad-nas-2026-11-30.md).

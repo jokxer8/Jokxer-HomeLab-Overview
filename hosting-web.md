@@ -14,6 +14,10 @@
 
 La portada no es el portal completo. No se ha comprobado restaurar toda la infraestructura desde cero ni recuperar específicamente esta portada. El 27 de noviembre el temporizador registró un disparo automático del respaldo diario y la auditoría reportó que terminó correctamente. No se recalcularon hashes en esa consulta ni se verificó una recepción externa. Las exportaciones semanales se validan por separado.
 
+## Respaldo de la versión revisada · 1 de diciembre de 2026
+
+Verifiqué 7/7 archivos web del despliegue dentro del paquete y confirmé su recepción en Windows. Retiré solo las copias temporales después de cotejar la recepción. No ejecuté una restauración funcional de esta generación. [Cadena y evidencia](continuidad-nas-2026-12-01.md#cómo-quedó-la-cadena-de-verificación).
+
 ## El Control Center no es un sitio público
 
 El [módulo de Hosting del Control Center](control-center.md#avance-de-la-fase-850) ya permite revisar sitios y su respuesta en desarrollo. El panel ya sustituyó la página privada de prueba y se sirve por HTTPS privado. La presentación de los recibos del backend en el tablero sigue pendiente. Ninguno de estos cambios modifica el estado ni el acceso público de la portada provisional de la Dra. Mu-kien.

@@ -6,6 +6,10 @@
 
 Este documento reúne la plataforma, los servicios y las decisiones que permiten entender el HomeLab sin confundir el estado del NAS con el del aplicativo.
 
+## Continuidad del acceso privado · 1 de diciembre de 2026
+
+La configuración web se probó sin la interfaz privada en aislamiento. La recarga en producción se confirmó con pruebas externas autorizadas; el portal público y Nextcloud siguieron respondiendo. No se amplió la exposición del NAS y queda por probar un reinicio. [Caso y decisiones](continuidad-nas-2026-12-01.md#dificultades-y-decisiones).
+
 ## Infraestructura desplegada
 
 El HomeLab tiene dos equipos. **Debian** concentra almacenamiento, Nextcloud, respaldos, hosting y servicios ligeros. **AnduinOS** queda asignado a servidores de juegos, virtualización, IA local y multimedia; la asignación no equivale a que todos esos servicios estén desplegados.

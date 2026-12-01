@@ -11,7 +11,7 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 ![Imágenes Docker: 3 protegidas](https://img.shields.io/badge/Docker-3%20im%C3%A1genes%20protegidas-176754?style=for-the-badge)
 ![Automatización: Programada](https://img.shields.io/badge/Automatizaci%C3%B3n-Programada-94520B?style=for-the-badge)
 
-[📊 Aplicativo](control-center.md#vista-del-aplicativo) · [✅ Resultados](#resultados-verificables) · [🧰 Infraestructura](infraestructura.md) · [💾 Respaldos](resultados-de-respaldo.md) · [🌐 Hosting](hosting-web.md) · [🗺️ Plan Maestro](PLAN-MAESTRO.md) · [🎓 En palabras simples](EN-PALABRAS-SIMPLES.md)
+[📊 Aplicativo](control-center.md#vista-del-aplicativo) · [✅ Resultados](#resultados-verificables) · [🧰 Infraestructura](infraestructura.md) · [💾 Respaldos](resultados-de-respaldo.md) · [🌐 Hosting](hosting-web.md) · [Caso de continuidad](continuidad-nas-2026-11-30.md) · [🗺️ Plan Maestro](PLAN-MAESTRO.md) · [🎓 En palabras simples](EN-PALABRAS-SIMPLES.md)
 
 </div>
 
@@ -22,13 +22,13 @@ Convertí una laptop reutilizada con Debian en un NAS doméstico con nube privad
 | Frente | Estado comprobado | Qué falta |
 |---|---|---|
 | **NAS y nube privada** | Nextcloud, Docker y acceso privado verificados. | Completar validaciones de permisos de clientes SMB/NFS. |
-| **Respaldos** | Restauración aislada y respaldo diario de Nextcloud comprobados; primer disparo de hosting observado y éxito reportado. | Verificar integridad del archivo de hosting, exportaciones semanales y recepción externa por separado. |
-| **Control Center** | **11 vistas iniciales** en desarrollo; explorador histórico y diagnóstico avanzado incorporados. | Completar validaciones y desplegar por HTTPS privado. |
-| **Hosting** | Sitio de muestra recuperado y primera portada pública provisional publicada. | Verificar la recuperación específica del portal y sustituir la página privada de prueba por el aplicativo. |
+| **Respaldos** | Nextcloud restaurado en aislamiento; Hosting recibido con SHA-256 coincidente; backend restaurado con 9/9 rutas HTTP. | Probar restauración de la nueva copia de Hosting y verificar ciclos completos por horario. |
+| **Control Center** | **11 vistas iniciales**; despliegue HTTPS privado y **5/5 rutas** verificadas. | Probar desde otra red y comprobar recuperación después de otro arranque. |
+| **Hosting** | Primera portada pública recuperada; el panel reemplazó el sitio privado de prueba. | Ensayar la restauración específica de la nueva copia de Hosting. |
 
 ## Control Center
 
-**Corte del aplicativo: 27 de noviembre de 2026, 22:52 AST.** El panel permite explorar tendencias históricas y consultar hardware, almacenamiento, red y respaldos sin modificar servicios. La API de lectura respondió en Debian y el frontend compiló en Windows. Todavía no se ha desplegado en su destino privado definitivo.
+**Corte del 30 de noviembre de 2026.** El panel se sirve desde Debian sin depender del entorno de desarrollo. Tras un fallo de arranque documenté la recuperación de tres servicios, la inspección de respaldos y una restauración funcional del backend. [Caso de continuidad](continuidad-nas-2026-11-30.md).
 
 [![Panel general del Control Center con indicadores de recursos, gráfica de CPU y alertas.](assets/control-center/panel-general.png)](control-center.md#vista-del-aplicativo)
 
@@ -44,7 +44,7 @@ Convertí una laptop reutilizada con Debian en un NAS doméstico con nube privad
 | Protección de dependencias Docker | **3 de 3 imágenes** respaldadas e importadas; **36 de 36 capas únicas** verificadas con SHA-256 | Importación en el host existente, no recuperación desde cero |
 | Respaldo programado | Primer respaldo diario de Nextcloud validado tras los ajustes; tarea de Windows ensayada de forma asistida | En hosting se observó el disparo del 27/11 y se reportó éxito, sin revalidar integridad; siguen pendientes las exportaciones semanales |
 
-[Ver las pruebas de respaldo y sus límites](resultados-de-respaldo.md).
+[Ver las pruebas de respaldo y sus límites](resultados-de-respaldo.md). Para los nuevos resultados del backend, consulta [Caso de continuidad](continuidad-nas-2026-11-30.md).
 
 ## Resultados de recuperación a simple vista
 
@@ -82,7 +82,7 @@ Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. 
 
 ## Siguiente etapa
 
-- **Control Center:** completar diagnósticos pendientes, validar el acceso HTTPS por LAN/Tailscale y comprobar que no sea accesible desde Internet. Reemplazar la página privada de prueba solo tras esas pruebas y verificar la automonitorización.
+- **Control Center:** comprobar otro arranque, acceso desde otra red e integración de recibos de respaldo en el tablero.
 - **Continuidad:** registrar cada disparo automático y la recepción de su copia por separado. Ensayar restauración desde el formato reproducible y medir el tiempo de recuperación.
 
 ## Documentación y alcance

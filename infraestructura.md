@@ -1,5 +1,7 @@
 # Infraestructura y catálogo de servicios
 
+**Actualización del 30/11:** [Caso de continuidad](continuidad-nas-2026-11-30.md).
+
 [Inicio](README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Control Center](control-center.md) · [Respaldos](resultados-de-respaldo.md)
 
 Este documento reúne la plataforma, los servicios y las decisiones que permiten entender el HomeLab sin confundir el estado del NAS con el del aplicativo.
@@ -39,7 +41,7 @@ El catálogo reúne **16 iniciativas: 3 operativas, 1 implementada, 2 en validac
 | Bases de datos | Aplicaciones y proyectos de desarrollo | 🔵 Planificado |
 | Inteligencia artificial local | Modelos y asistentes privados  (AnduinOS) | 🔵 Planificado |
 | Máquinas virtuales | Laboratorios y experimentación  (AnduinOS) | 🔵 Planificado |
-| [Monitorización centralizada](control-center.md) | Rendimiento, disponibilidad e historial | 🟡 11 vistas iniciales en desarrollo; despliegue privado pendiente |
+| [Monitorización centralizada](control-center.md) | Rendimiento, disponibilidad e historial | 🟢 Panel desplegado por HTTPS privado; ensayos de continuidad pendientes |
 | Portal de servicios Jokxer | Administración y acceso centralizado | 🔵 Planificado |
 
 El primer respaldo diario de Nextcloud ya está validado. El hosting multiproyecto tiene un piloto y una primera portada provisional de terceros; aún no representa una plataforma multiproyecto en producción. MariaDB ya funciona para Nextcloud; ofrecer bases de datos a otros proyectos sigue planificado. El portal central Jokxer sigue planificado y no es la portada académica.
@@ -50,7 +52,7 @@ El primer respaldo diario de Nextcloud ya está validado. El hosting multiproyec
 
 Se instaló Debian 13, se configuró la administración por SSH y se dejó el equipo operativo por Ethernet. El SSD Kingston de 2 TB usa LVM para el sistema, los servicios y los datos. Docker quedó separado en su área de servicios. Un disco externo de 5 TB aloja los datos de Nextcloud y existe un volumen aparte para el laboratorio.
 
-La distribución del SSD está en uso y se conserva sin reformatear, reparticionar ni redimensionar. El disco de laboratorio de 1 TB registró sectores pendientes en una lectura SMART previa y no se considera adecuado para datos críticos.
+La distribución del SSD está en uso y se conserva sin reformatear, reparticionar ni redimensionar. El volumen de laboratorio se aisló tras confirmar degradación del disco; los datos de Nextcloud quedaron en su almacenamiento separado.
 
 ### 2. Servicios y sincronización
 

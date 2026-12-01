@@ -10,7 +10,7 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 
 ## Estado actual
 
-**Corte de monitorización: 27 de noviembre de 2026, 22:52 AST.** Hay 11 vistas iniciales en desarrollo, explorador histórico por resoluciones y diagnóstico avanzado de hardware, almacenamiento y red. La API privada respondió en Debian. El despliegue definitivo, la automonitorización y la operación sostenida siguen pendientes.
+**Corte del 30/11/2026:** panel operativo en entorno privado; tres servicios recuperados tras un fallo de arranque; respaldo dedicado del backend restaurado y probado en aislamiento. [Caso de continuidad](continuidad-nas-2026-11-30.md).
 
 ## Historia y decisiones por fase
 
@@ -19,8 +19,8 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 | Base y almacenamiento | Reutilicé un equipo con Debian y reservé otro para cargas intensivas. | Revisar capacidad y continuidad antes de sumar servicios. |
 | Nube privada | Desplegué Nextcloud, probé acceso autorizado y ejercité la sincronización en un escenario acotado. | Completar pruebas con más clientes de compartición. |
 | Respaldo y recuperación | Incorporé controles de integridad, una copia independiente y restauraciones aisladas. Corregí una colisión de tareas y observé un disparo diario de Nextcloud tras el ajuste. | Verificar exportación y recepción semanales en su horario y ensayar la recuperación con el formato reproducible. |
-| Hosting ligero | Separé los sitios de prueba, restauré una muestra y publiqué la primera portada de terceros por HTTPS. | Verificar la integridad del archivo del disparo diario de hosting del 27/11 y la restauración específica del portal. |
-| Control Center (monitorización) | 11 vistas iniciales; consultas de alertas e histórico, explorador por períodos y diagnóstico avanzado en desarrollo. | Completar las mejoras, probar acceso e aislamiento por HTTPS privado y verificar la automonitorización. [Ver el aplicativo](control-center.md#vista-del-aplicativo). |
+| Hosting ligero | Portada pública recuperada y copia inspeccionada verificada en Windows. | Restaurar la generación entregada y verificar sus siguientes ejecuciones programadas. |
+| Control Center (monitorización) | 11 vistas; HTTPS privado, alertas SMART confirmadas y restauración del backend en laboratorio. | Probar desde otra red, validar la recuperación tras nuevo arranque y mostrar recibos en el panel. |
 | Nuevos servicios | Definí un [catálogo por estado](README.md#catálogo-de-servicios). | Priorizar y probar antes de desplegar. No se ha trasladado Jokxer.dev al NAS. |
 
 ## Tecnologías y para qué las uso
@@ -46,9 +46,9 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 
 ## Pendientes priorizados y próximos hitos
 
-1. **Medir la automatización real.** Conservar el disparo diario de hosting observado y el resultado reportado como evidencias separadas; verificar integridad, exportaciones semanales y recepción de copias.
+1. **Medir la automatización real.** Distinguir inicio, generación, recepción, integridad y restauración. Observar una generación nueva por horario.
 2. **Ampliar las pruebas de recuperación.** Recuperar el sitio provisional y repetir la prueba de Nextcloud con la copia reproducible, en un entorno aislado.
-3. **Cerrar la auditoría y la primera entrega por HTTPS privado.** Probar acceso LAN/Tailscale y ausencia de acceso público; cotejar estados y datos vigentes. Sustituir la página privada de prueba después de la validación. Comprobar la automonitorización, el respaldo y la reversión del aplicativo.
+3. **Probar continuidad del panel desplegado.** Nuevo arranque, acceso desde otra red e integración de recibos protegidos en el tablero.
 4. **Evaluar la expansión.** Revisar capacidad, acceso, copia independiente y reversión antes de activar cualquier nuevo servicio.
 
 ## Sugerencias

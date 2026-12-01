@@ -2,7 +2,7 @@
 
 [Inicio](README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Respaldos](resultados-de-respaldo.md) · [Hosting](hosting-web.md)
 
-**Corte:** 27 de noviembre de 2026, 22:52 AST. **Estado:** 11 vistas iniciales en desarrollo; explorador histórico y diagnóstico avanzado de hardware, almacenamiento y red incorporados. API observada en Debian; despliegue privado definitivo pendiente.
+**Corte del 30 de noviembre:** 11 vistas iniciales; explorador y diagnósticos avanzados; panel desplegado por HTTPS privado, con 5/5 rutas de solo lectura comprobadas. El acceso desde otra red y el nuevo arranque aún no están verificados. [Caso de continuidad](continuidad-nas-2026-11-30.md).
 
 ## Vista del aplicativo
 
@@ -77,3 +77,7 @@ La interfaz disponible en desarrollo usa React, TypeScript y Vite; presenta un m
 **Siguiente hito:** servir la interfaz por HTTPS desde la red privada autorizada, comprobar que la API y el frontend no respondan desde Internet y cotejar estados normales, fallos confirmados y datos no evaluados. Después, activar y verificar la automonitorización del frontend y backend, probar el respaldo y la reversión del aplicativo y validar operación sostenida. El inventario de copias ya se muestra, pero no sustituye la prueba de integridad y recepción externa. El portal externo y las copias del NAS se validan por separado.
 
 No se publican endpoints privados, configuraciones internas ni registros sin depurar.
+
+## Despliegue y operación real
+
+Las pruebas y capturas anteriores describen el desarrollo. Para el despliegue, el fallo de arranque, el histórico SMART y la prueba de recuperación del backend, consulta el [corte del 30 de noviembre](continuidad-nas-2026-11-30.md).

@@ -1,5 +1,7 @@
 # Hosting web · resultados y límites
 
+**Actualización del 30/11:** [Caso de continuidad](continuidad-nas-2026-11-30.md).
+
 [Volver al proyecto](README.md) · [Resultados de respaldo](resultados-de-respaldo.md) · [Caso del portal](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview)
 
 | Hito | Evidencia registrada al 26 de noviembre |
@@ -14,4 +16,4 @@ La portada no es el portal completo. No se ha comprobado restaurar toda la infra
 
 ## El Control Center no es un sitio público
 
-El [módulo de Hosting del Control Center](control-center.md#avance-de-la-fase-850) ya permite revisar sitios y su respuesta en desarrollo. El alojamiento definitivo del propio panel, la sustitución de la página de prueba privada y la automonitorización siguen pendientes. Ninguno de estos cambios modifica el estado ni el acceso público de la portada provisional de la Dra. Mu-kien.
+El [módulo de Hosting del Control Center](control-center.md#avance-de-la-fase-850) ya permite revisar sitios y su respuesta en desarrollo. El panel ya sustituyó la página privada de prueba y se sirve por HTTPS privado. La presentación de los recibos del backend en el tablero sigue pendiente. Ninguno de estos cambios modifica el estado ni el acceso público de la portada provisional de la Dra. Mu-kien.

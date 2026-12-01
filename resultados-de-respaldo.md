@@ -2,9 +2,13 @@
 
 [Volver al proyecto](README.md) · [Arquitectura pública](README.md#infraestructura-desplegada)
 
-Corte: 26 de noviembre de 2026. Resultados observados durante las pruebas, no una comprobación nueva del servidor.
+Cortes del 26 al 30 de noviembre de 2026. Resultados observados durante las pruebas, no una comprobación en vivo.
 
 ## Qué se comprobó
+
+**Actualización del 30 de noviembre:** nueva generación de Hosting inspeccionada y cotejada con Windows por SHA-256; todavía no restaurada. En una línea de recuperación distinta, el backend del Control Center se inició en aislamiento, respondió en **9/9 rutas** y mantuvo su histórico operativo durante la prueba. Se cotejaron **3/3 paquetes y 36/36 archivos internos** antes de retirar reversiblemente una exportación; no se borraron copias originales. [Caso de continuidad](continuidad-nas-2026-11-30.md).
+
+Los resultados de la tabla inferior corresponden a la revisión anterior.
 
 | Prueba | Resultado | Límite |
 |---|---|---|

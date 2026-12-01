@@ -51,3 +51,14 @@ Registra estos puntos para **la misma ejecución**. Un servicio puede mostrar é
 Si falta una evidencia, marca ese punto como **sin comprobar**. Este criterio complementa los estados de solo lectura del [Control Center](control-center.md); no cambia el corte de los resultados anteriores.
 
 [Volver a resultados en la portada](README.md#resultados-verificables)
+
+## Qué se puede concluir de cada comprobación
+
+| Si ves esto | Puedes afirmar | No puedes afirmar |
+|---|---|---|
+| El temporizador figura activo | La tarea está configurada. | Que haya creado una copia nueva. |
+| La copia llegó a Windows con SHA-256 coincidente | El destino recibió los mismos bytes de la generación verificada. | Que el servicio ya se restauró. |
+| El backend inicia en aislamiento y consulta su histórico | La aplicación funcionó en ese entorno de prueba. | Que se reconstruyó el NAS en un equipo vacío. |
+| Un recibo pasa al historial tras el retiro | Se conserva evidencia de la entrega pasada. | Que el paquete siga disponible para descargar. |
+
+La [bitácora del incidente](continuidad-nas-2026-11-30.md) muestra la diferencia con ejemplos del proyecto.

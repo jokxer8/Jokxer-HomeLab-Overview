@@ -4,7 +4,11 @@
 
 Cortes del 26 al 30 de noviembre de 2026. Resultados observados durante las pruebas, no una comprobación en vivo.
 
-## Nueva verificación · 1 de diciembre de 2026
+## Recepción recuperada por red local · 3 de diciembre de 2026
+
+Con el cliente VPN sin servicio, Windows recibió dos generaciones pendientes del Control Center por LAN. Se conciliaron **7/7 generaciones** activas en SSD, USB y Windows, sin pendientes en ese corte. La tarea se lanzó a petición y no se restauraron esas generaciones como parte de la comprobación. No se extiende esta prueba a Nextcloud o Hosting. [Caso y límites](continuidad-nas-2026-12-03.md).
+
+## Verificación anterior · 1 de diciembre de 2026
 
 La copia nueva del backend quedó cotejada en SSD y USB y recibida en Windows (11/11 archivos internos). Hosting se recibió por separado (7/7 archivos web). El ensayo de restauración de referencia del backend, 9/9 rutas en aislamiento, corresponde a una generación anterior. [Pruebas y límites](continuidad-nas-2026-12-01.md#qué-quedó-funcionando).
 

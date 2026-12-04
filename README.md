@@ -11,15 +11,15 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 ![Imágenes Docker: 3 protegidas](https://img.shields.io/badge/Docker-3%20im%C3%A1genes%20protegidas-176754?style=for-the-badge)
 ![Automatización: Programada](https://img.shields.io/badge/Automatizaci%C3%B3n-Programada-94520B?style=for-the-badge)
 
-[📊 Aplicativo](control-center.md#vista-del-aplicativo) · [✅ Resultados](#resultados-verificables) · [🧰 Infraestructura](infraestructura.md) · [💾 Respaldos](resultados-de-respaldo.md) · [🌐 Hosting](hosting-web.md) · [Último caso de continuidad](continuidad-nas-2026-12-01.md) · [🗺️ Plan Maestro](PLAN-MAESTRO.md) · [🎓 En palabras simples](EN-PALABRAS-SIMPLES.md)
+[📊 Aplicativo](control-center.md#vista-del-aplicativo) · [✅ Resultados](#resultados-verificables) · [🧰 Infraestructura](infraestructura.md) · [💾 Respaldos](resultados-de-respaldo.md) · [🌐 Hosting](hosting-web.md) · [Último caso de continuidad](continuidad-nas-2026-12-03.md) · [🗺️ Plan Maestro](PLAN-MAESTRO.md) · [🎓 En palabras simples](EN-PALABRAS-SIMPLES.md)
 
 </div>
 
-## Lo último · 1 de diciembre de 2026
+## Lo último · 3 de diciembre de 2026
 
-**El Control Center ya se comprobó desde otra red por acceso privado:** 5/5 rutas de la API con TLS válido. En la auditoría: 21 servicios operativos y 10 fuentes de telemetría. El backend actualizado quedó verificado en SSD, USB y Windows; la copia de Hosting llegó a Windows con los 7/7 archivos web del despliegue.
+**El NAS recuperó sus servicios tras un reinicio controlado.** La prueba posterior de recuperación eléctrica comprobó **9/9 servicios principales**. Windows recibió **dos respaldos pendientes** por LAN y se cotejaron **7/7 generaciones** del Control Center en tres medios. El apagado preventivo funcionó en un corte controlado; el encendido RTC solo quedó comprobado con alimentación externa. El cliente VPN de Windows sigue pendiente.
 
-[Qué falló, cómo se corrigió y qué falta probar](continuidad-nas-2026-12-01.md)
+[Qué falló, qué se corrigió y qué falta probar](continuidad-nas-2026-12-03.md)
 
 ## El proyecto
 
@@ -27,9 +27,9 @@ Convertí una laptop reutilizada con Debian en un NAS doméstico con nube privad
 
 | Frente | Estado comprobado | Qué falta |
 |---|---|---|
-| **NAS y nube privada** | Nextcloud, Docker y acceso privado verificados. | Completar validaciones de permisos de clientes SMB/NFS. |
+| **NAS y nube privada** | Nextcloud y Docker operativos por LAN al corte; acceso VPN de Windows pendiente. | Recuperar la ruta VPN de Windows y completar validaciones de permisos de clientes SMB/NFS. |
 | **Respaldos** | Nextcloud restaurado en aislamiento; Hosting recibido con SHA-256 coincidente; backend restaurado con 9/9 rutas HTTP. | Probar restauración de la nueva copia de Hosting y verificar ciclos completos por horario. |
-| **Control Center** | HTTPS privado, diagnóstico SMART y eléctrico ampliado, **5/5 rutas** comprobadas desde otra red autorizada. | Comprobar recuperación después de otro arranque. |
+| **Control Center** | HTTPS privado, diagnóstico SMART y eléctrico ampliado, retorno tras reinicio de Debian comprobado. | Recuperar acceso remoto de Windows y validar el próximo ciclo por horario. |
 | **Hosting** | Primera portada pública recuperada; el panel reemplazó el sitio privado de prueba. | Ensayar la restauración específica de la nueva copia de Hosting. |
 
 ## Control Center
@@ -42,7 +42,7 @@ El panel se sirve desde Debian, sin depender del entorno de desarrollo. El [cort
 
 ## Resultados verificables
 
-**Última verificación · 1 de diciembre de 2026.** Backend: 11/11 archivos, con SSD, USB y Windows correlacionados. Hosting: recepción verificada y 7/7 archivos web localizados. [Ver pruebas, incidentes y límites](continuidad-nas-2026-12-01.md).
+**Verificación de copias · 1 de diciembre de 2026.** Backend: 11/11 archivos, con SSD, USB y Windows correlacionados. Hosting: recepción verificada y 7/7 archivos web localizados. [Ver pruebas, incidentes y límites](continuidad-nas-2026-12-01.md).
 
 **Operación y recuperación · 26 y 27 de noviembre de 2026.** El primer respaldo diario de Nextcloud tras los ajustes se ejecutó automáticamente. En hosting, verifiqué una recuperación de muestra, una copia independiente recibida en Windows y la salida HTTPS de la primera portada de terceros. [Ver portada provisional](https://mukien.jokxer.dev/).
 
@@ -90,7 +90,7 @@ Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. 
 
 ## Siguiente etapa
 
-- **Control Center:** comprobar un nuevo arranque y distinguir en el tablero una ejecución por horario de una iniciada a petición.
+- **Control Center:** distinguir en el tablero el estado del cliente remoto de la disponibilidad local y una ejecución por horario de una iniciada a petición.
 - **Continuidad:** registrar cada disparo automático y la recepción de su copia por separado. Ensayar restauración desde el formato reproducible y medir el tiempo de recuperación.
 
 ## Documentación y alcance

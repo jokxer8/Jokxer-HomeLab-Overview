@@ -8,6 +8,10 @@
 
 Amplié el panel con diagnóstico de discos, protección eléctrica, resiliencia del servidor web y búsqueda de servicios. Las alertas distinguen una falla confirmada de un dato no evaluable. La versión pasó 8/8 verificaciones visuales y 5/5 consultas API desde otra red autorizada. [Cambios y límites](continuidad-nas-2026-12-01.md#qué-cambió-en-el-aplicativo). Las capturas existentes ilustran la versión anterior con datos simulados.
 
+## Validación operativa · 3 de diciembre de 2026
+
+El panel volvió tras el reinicio controlado y el histórico siguió creciendo. La recuperación posterior de los servicios principales fue 9/9 y el histórico alcanzó 3.055.535 registros por conteo. No se desplegó una nueva interfaz en este corte: las capturas que siguen conservan el alcance declarado. [Caso y límites](continuidad-nas-2026-12-03.md).
+
 ## Vista del aplicativo
 
 ![Panel general del Jokxer NAS Control Center con indicadores de CPU, RAM y temperatura, gráfica de CPU y centro de alertas.](assets/control-center/panel-general.png)

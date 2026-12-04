@@ -10,7 +10,7 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 
 ## Estado actual
 
-**Corte del 01/12/2026:** acceso privado desde otra red validado; panel revisado y respaldado. La copia nueva del backend quedó verificada en tres medios y la copia web en Windows. [Caso de continuidad](continuidad-nas-2026-12-01.md).
+**Corte del 03/12/2026:** reinicio Debian y apagado preventivo probados; 7/7 generaciones del Control Center cotejadas en tres medios. Operación local disponible; VPN de Windows pendiente. El RTC solo se comprobó con corriente externa y no se automatiza ante cortes. [Caso de continuidad](continuidad-nas-2026-12-03.md).
 
 ## Historia y decisiones por fase
 
@@ -20,7 +20,8 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 | Nube privada | Desplegué Nextcloud, probé acceso autorizado y ejercité la sincronización en un escenario acotado. | Completar pruebas con más clientes de compartición. |
 | Respaldo y recuperación | Incorporé controles de integridad, una copia independiente y restauraciones aisladas. Corregí una colisión de tareas y observé un disparo diario de Nextcloud tras el ajuste. | Verificar exportación y recepción semanales en su horario y ensayar la recuperación con el formato reproducible. |
 | Hosting ligero | Portada pública recuperada y copia inspeccionada verificada en Windows. | Restaurar la generación entregada y verificar sus siguientes ejecuciones programadas. |
-| Control Center (monitorización) | HTTPS privado validado desde otra red; SMART, energía, Nginx y 21 servicios supervisados; recuperación de referencia en laboratorio. | Validar el retorno tras un nuevo arranque y el ciclo natural con una generación nueva. |
+| Control Center (monitorización) | HTTPS privado comprobado en el corte anterior; retorno del panel y del histórico confirmado tras reinicio. | Recuperar acceso remoto de Windows y validar el ciclo natural con una generación nueva. |
+| Energía | Apagado preventivo validado físicamente, RTC verificado con suministro externo. | No automatizar el encendido tras cortes sin una prueba física favorable. |
 | Nuevos servicios | Definí un [catálogo por estado](README.md#catálogo-de-servicios). | Priorizar y probar antes de desplegar. No se ha trasladado Jokxer.dev al NAS. |
 
 ## Tecnologías y para qué las uso
@@ -48,7 +49,7 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 
 1. **Medir la automatización real.** Distinguir inicio, generación, recepción, integridad y restauración. Observar una generación nueva por horario.
 2. **Ampliar las pruebas de recuperación.** Recuperar el sitio provisional y repetir la prueba de Nextcloud con la copia reproducible, en un entorno aislado.
-3. **Probar continuidad del panel desplegado.** Nuevo arranque y recuperación de servicios; distinguir recibos activos e históricos en el tablero.
+3. **Recuperar la ruta remota de Windows.** Validar desde fuera de la LAN; distinguir en el panel estado del agente, alcance real y recibos activos o históricos.
 4. **Evaluar la expansión.** Revisar capacidad, acceso, copia independiente y reversión antes de activar cualquier nuevo servicio.
 
 ## Sugerencias

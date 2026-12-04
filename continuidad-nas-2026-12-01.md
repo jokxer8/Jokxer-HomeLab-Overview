@@ -4,6 +4,8 @@
 
 **Corte: 1 de diciembre de 2026.** Después de [recuperar tres servicios tras un fallo de arranque](continuidad-nas-2026-11-30.md), trabajé en tres cosas: reducir la dependencia entre servicios al arrancar, hacer más claro el diagnóstico del panel y comprobar que la nueva versión quedara respaldada.
 
+> **Actualización:** el [corte del 3 de diciembre](continuidad-nas-2026-12-03.md) documenta el reinicio que aquí seguía pendiente y la recuperación por LAN. Los resultados de esta página conservan su fecha.
+
 ## Qué quedó funcionando
 
 | Frente | Evidencia | Límite de la prueba |

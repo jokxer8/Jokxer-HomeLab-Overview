@@ -32,3 +32,12 @@ En la restauración documentada de este HomeLab, la aplicación escaneó 142 arc
 - **¿Para qué?** Para distinguir cobertura de comportamiento: el gráfico puede representar bien los datos que sí recibió sin contar toda la historia.
 - **¿Cómo?** Imagina que pides 24 horas y solo hay 36 de 288 bloques de cinco minutos con datos. Describe la tendencia solo dentro de los bloques observados y anota que el resto está sin evaluar. [Ver cómo se agrupan las lecturas](control-center.md#cómo-se-lee-el-histórico).
 - **¿Cuándo usarlo?** Cuando acabas de encender un monitor, detienes la captura o eliges un período mayor que el histórico disponible.
+
+## Cuando algo parece caído, ¿qué reviso primero?
+
+- **¿Por qué?** Si falla el camino de entrada, una aplicación que sigue funcionando puede parecer apagada.
+- **¿Para qué?** Para no reiniciar el servidor por un problema de un solo equipo.
+- **¿Cómo?** Distingue aplicación, red local y acceso remoto autorizado. Anota cuál respondió y desde dónde.
+- **¿Cuándo usarlo?** Cuando dos equipos ven resultados distintos o el cliente VPN figura abierto pero no conecta.
+
+**Ejemplo:** en el [corte del 3 de diciembre](continuidad-nas-2026-12-03.md), Windows recibió copias por LAN. Eso no validó la ruta remota ni restauró los datos.

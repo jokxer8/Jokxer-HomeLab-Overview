@@ -25,6 +25,10 @@ El HomeLab tiene dos equipos. **Debian** concentra almacenamiento, Nextcloud, re
 | Red | Ethernet y firewall nftables | Validados; reglas de acceso mínimas |
 | Laboratorio web | Páginas sencillas para pruebas | Activas para experimentación |
 
+## Cómo interpretar el acceso privado
+
+Tailscale es un canal autorizado, no una medida de disponibilidad. En el [corte del 3 de diciembre](continuidad-nas-2026-12-03.md), la nube y el panel funcionaron por LAN, aunque Windows no tenía acceso por VPN. La portada pública del portal es independiente. El catálogo describe el propósito y el nivel de cada servicio, no su estado en tiempo real.
+
 ## Catálogo de servicios
 
 El catálogo reúne **16 iniciativas: 3 operativas, 1 implementada, 2 en validación, 1 en desarrollo y 9 planificadas**. Este recuento se limita al catálogo y no reemplaza el inventario técnico.

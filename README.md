@@ -11,11 +11,17 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 ![Imágenes Docker: 3 protegidas](https://img.shields.io/badge/Docker-3%20im%C3%A1genes%20protegidas-176754?style=for-the-badge)
 ![Automatización: Programada](https://img.shields.io/badge/Automatizaci%C3%B3n-Programada-94520B?style=for-the-badge)
 
-[📊 Aplicativo](control-center.md#vista-del-aplicativo) · [✅ Resultados](#resultados-verificables) · [🧰 Infraestructura](infraestructura.md) · [💾 Respaldos](resultados-de-respaldo.md) · [🌐 Hosting](hosting-web.md) · [Último caso de continuidad](continuidad-nas-2026-12-03.md) · [🗺️ Plan Maestro](PLAN-MAESTRO.md) · [🎓 En palabras simples](EN-PALABRAS-SIMPLES.md)
+[📊 Aplicativo](control-center.md#vista-del-aplicativo) · [✅ Resultados](#resultados-verificables) · [🧰 Infraestructura](infraestructura.md) · [💾 Respaldos](resultados-de-respaldo.md) · [🌐 Hosting](hosting-web.md) · [Último caso de continuidad](continuidad-nas-2026-12-04.md) · [🗺️ Plan Maestro](PLAN-MAESTRO.md) · [🎓 En palabras simples](EN-PALABRAS-SIMPLES.md)
 
 </div>
 
-## Lo último · 3 de diciembre de 2026
+## Lo último · 4 de diciembre de 2026
+
+**Red local comprobada, acceso remoto manual en Windows y producción protegida.** El panel privado respondió por HTTPS en LAN. Se auditaron **29 scripts y 5 tareas** y se prepararon **8 adaptaciones** para el respaldo de Windows. El despliegue se detuvo preventivamente y quedaron **8/8 originales intactos**. La recuperación va por **14 de 16 fases**, no el ecosistema completo.
+
+[Qué probé, por qué se detuvo el cambio y qué falta](continuidad-nas-2026-12-04.md)
+
+## Corte anterior · 3 de diciembre de 2026
 
 **El NAS recuperó sus servicios tras un reinicio controlado.** La prueba posterior de recuperación eléctrica comprobó **9/9 servicios principales**. Windows recibió **dos respaldos pendientes** por LAN y se cotejaron **7/7 generaciones** del Control Center en tres medios. El apagado preventivo funcionó en un corte controlado; el encendido RTC solo quedó comprobado con alimentación externa. El cliente VPN de Windows sigue pendiente.
 
@@ -27,9 +33,9 @@ Convertí una laptop reutilizada con Debian en un NAS doméstico con nube privad
 
 | Frente | Estado comprobado | Qué falta |
 |---|---|---|
-| **NAS y nube privada** | Nextcloud y Docker operativos por LAN al corte; acceso VPN de Windows pendiente. | Recuperar la ruta VPN de Windows y completar validaciones de permisos de clientes SMB/NFS. |
+| **NAS y nube privada** | Nextcloud y Docker operativos por LAN al corte; acceso remoto Windows comprobado en ensayo controlado. | Cerrar prueba de acceso remoto manual desde fuera de casa y revisar permisos de clientes SMB/NFS. |
 | **Respaldos** | Nextcloud restaurado en aislamiento; Hosting recibido con SHA-256 coincidente; backend restaurado con 9/9 rutas HTTP. | Probar restauración de la nueva copia de Hosting y verificar ciclos completos por horario. |
-| **Control Center** | HTTPS privado, diagnóstico SMART y eléctrico ampliado, retorno tras reinicio de Debian comprobado. | Recuperar acceso remoto de Windows y validar el próximo ciclo por horario. |
+| **Control Center** | HTTPS privado, diagnóstico SMART y eléctrico ampliado, retorno tras reinicio de Debian comprobado. | Completar la adaptación de respaldos y validar el próximo ciclo por horario. |
 | **Hosting** | Primera portada pública recuperada; el panel reemplazó el sitio privado de prueba. | Ensayar la restauración específica de la nueva copia de Hosting. |
 
 ## Control Center

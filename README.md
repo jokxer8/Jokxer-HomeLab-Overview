@@ -11,11 +11,17 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 ![Imágenes Docker: 3 protegidas](https://img.shields.io/badge/Docker-3%20im%C3%A1genes%20protegidas-176754?style=for-the-badge)
 ![Automatización: Programada](https://img.shields.io/badge/Automatizaci%C3%B3n-Programada-94520B?style=for-the-badge)
 
-[📊 Aplicativo](control-center.md#vista-del-aplicativo) · [✅ Resultados](#resultados-verificables) · [🧰 Infraestructura](infraestructura.md) · [💾 Respaldos](resultados-de-respaldo.md) · [🌐 Hosting](hosting-web.md) · [Último caso de continuidad](continuidad-nas-2026-12-04.md) · [🗺️ Plan Maestro](PLAN-MAESTRO.md) · [🎓 En palabras simples](EN-PALABRAS-SIMPLES.md)
+[📊 Aplicativo](control-center.md#vista-del-aplicativo) · [✅ Resultados](#resultados-verificables) · [🧰 Infraestructura](infraestructura.md) · [💾 Respaldos](resultados-de-respaldo.md) · [🌐 Hosting](hosting-web.md) · [Recuperación](recuperacion-nas-2026-12-05.md) · [File Transfer](jokxer-file-transfer.md) · [🗺️ Plan Maestro](PLAN-MAESTRO.md) · [🎓 En palabras simples](EN-PALABRAS-SIMPLES.md)
 
 </div>
 
-## Lo último · 4 de diciembre de 2026
+## Lo último · 5 de diciembre de 2026
+
+**Recuperé tres sistemas en aislamiento:** Control Center, Hosting y Nextcloud. La evaluación integrada pasó **27/27 comprobaciones**; **15/16 fases** cerradas, con R.16 aún abierta. En paralelo, [Jokxer File Transfer](jokxer-file-transfer.md) reservó **2 TB** para una biblioteca única y mostró su página de acceso HTTPS. La descarga externa y los permisos desde Internet aún no están certificados.
+
+[Resultados, dificultades y límites de la recuperación](recuperacion-nas-2026-12-05.md)
+
+## Corte anterior · 4 de diciembre de 2026
 
 **Red local comprobada, acceso remoto manual en Windows y producción protegida.** El panel privado respondió por HTTPS en LAN. Se auditaron **29 scripts y 5 tareas** y se prepararon **8 adaptaciones** para el respaldo de Windows. El despliegue se detuvo preventivamente y quedaron **8/8 originales intactos**. La recuperación va por **14 de 16 fases**, no el ecosistema completo.
 
@@ -34,9 +40,9 @@ Convertí una laptop reutilizada con Debian en un NAS doméstico con nube privad
 | Frente | Estado comprobado | Qué falta |
 |---|---|---|
 | **NAS y nube privada** | Nextcloud y Docker operativos por LAN al corte; acceso remoto Windows comprobado en ensayo controlado. | Cerrar prueba de acceso remoto manual desde fuera de casa y revisar permisos de clientes SMB/NFS. |
-| **Respaldos** | Nextcloud restaurado en aislamiento; Hosting recibido con SHA-256 coincidente; backend restaurado con 9/9 rutas HTTP. | Probar restauración de la nueva copia de Hosting y verificar ciclos completos por horario. |
+| **Respaldos** | Nextcloud restaurado en aislamiento; Hosting recibido con SHA-256 coincidente; backend restaurado con 9/9 rutas HTTP. | Observar los ciclos externos semanales y ensayar la reconstrucción desde un equipo vacío. |
 | **Control Center** | HTTPS privado, diagnóstico SMART y eléctrico ampliado, retorno tras reinicio de Debian comprobado. | Completar la adaptación de respaldos y validar el próximo ciclo por horario. |
-| **Hosting** | Primera portada pública recuperada; el panel reemplazó el sitio privado de prueba. | Ensayar la restauración específica de la nueva copia de Hosting. |
+| **Hosting** | Primera portada pública recuperada; el panel reemplazó el sitio privado de prueba. | Probar la infraestructura original y la apariencia en navegador; el ensayo aislado sirvió dos proyectos. |
 
 ## Control Center
 

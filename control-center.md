@@ -12,6 +12,10 @@ Amplié el panel con diagnóstico de discos, protección eléctrica, resiliencia
 
 El panel volvió tras el reinicio controlado y el histórico siguió creciendo. La recuperación posterior de los servicios principales fue 9/9 y el histórico alcanzó 3.055.535 registros por conteo. No se desplegó una nueva interfaz en este corte: las capturas que siguen conservan el alcance declarado. [Caso y límites](continuidad-nas-2026-12-03.md).
 
+## Recuperación y lectura del histórico · 5 de diciembre de 2026
+
+El Control Center pasó **32 comprobaciones técnicas**, con **29/29 servicios** y **9/9 recolectores** observados en el corte integrado. El histórico alcanzó **4.038.319 muestras**. De las 369 métricas catalogadas, 78 correspondían a contenedores temporales de restauración: se conservaron como histórico, no se contaron como nuevos indicadores de producción. [Recuperación integrada y límites](recuperacion-nas-2026-12-05.md).
+
 ## Vista del aplicativo
 
 ![Panel general del Jokxer NAS Control Center con indicadores de CPU, RAM y temperatura, gráfica de CPU y centro de alertas.](assets/control-center/panel-general.png)

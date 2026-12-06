@@ -4,6 +4,10 @@
 
 [Volver al proyecto](README.md) · [Resultados de respaldo](resultados-de-respaldo.md) · [Caso del portal](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview)
 
+## Restauración aislada · 5 de diciembre de 2026
+
+El Control Center y la portada de Mu-kien se sirvieron desde el mismo respaldo en una instancia temporal de Nginx: **2/2 proyectos**, **9/9 archivos con SHA-256 coincidente** y **2/2 recursos inexistentes rechazados**. La prueba no recuperó la configuración productiva ni incluyó una revisión visual en navegador. [Caso de recuperación](recuperacion-nas-2026-12-05.md#recuperar-un-nas-sin-tocar-producción).
+
 | Hito | Evidencia registrada al 26 de noviembre |
 |---|---|
 | Sitio de muestra | Nginx sirvió la página en local; se validaron rotación forzada, compresión y continuidad de la bitácora activa. |

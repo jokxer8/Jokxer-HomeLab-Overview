@@ -41,7 +41,7 @@ El catálogo reúne **16 iniciativas: 3 operativas, 1 implementada, 2 en validac
 | Docker | Infraestructura de contenedores | 🟢 Operativo |
 | Hosting web multiproyecto | Alojar páginas web propias y de terceros | 🟡 Piloto validado |
 | [Primer sitio web de terceros](https://mukien.jokxer.dev/) | Portal académico alojado en el NAS | 🟡 Portada provisional publicada |
-| Servidor SFTP | Transferencia segura de archivos | 🔵 Planificado |
+| [Jokxer File Transfer](jokxer-file-transfer.md) | Biblioteca única; listado y descarga con permisos | 🟡 Implementado; autenticación externa pendiente |
 | Biblioteca de videojuegos | Catálogo y descarga privada | 🔵 Planificado |
 | Servidor multimedia | Películas, música y fotografías  (AnduinOS) | 🔵 Planificado |
 | Gestor de documentos | Digitalización y clasificación | 🔵 Planificado |

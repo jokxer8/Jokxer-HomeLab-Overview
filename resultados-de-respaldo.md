@@ -2,7 +2,11 @@
 
 [Volver al proyecto](README.md) · [Arquitectura pública](README.md#infraestructura-desplegada)
 
-Cortes del 26 al 30 de noviembre de 2026. Resultados observados durante las pruebas, no una comprobación en vivo.
+Resultados observados durante las pruebas, no una comprobación en vivo.
+
+## Recuperación integrada · 5 de diciembre de 2026
+
+Una copia del Control Center conservada en Windows se verificó por SHA-256 antes y después de devolverla a Debian para el ensayo. La consolidación comprobó **27/27 controles** para Control Center, Hosting y Nextcloud. Los **15/15 controles del ciclo matutino** no acreditan el siguiente envío semanal externo. [Método, resultados y límites por sistema](recuperacion-nas-2026-12-05.md).
 
 ## Recepción recuperada por red local · 3 de diciembre de 2026
 

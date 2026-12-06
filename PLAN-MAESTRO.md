@@ -10,7 +10,7 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 
 ## Estado actual
 
-**Corte del 04/12/2026:** LAN directa y HTTPS privado comprobados; acceso remoto manual en Windows, probado en un ensayo controlado. La adaptación de ocho scripts de respaldo quedó preparada, no instalada. Se mantienen **14/16 fases de recuperación completadas**. [Caso de continuidad](continuidad-nas-2026-12-04.md). Se actualiza el estado observado, no las fases ni el alcance.
+**Corte del 05/12/2026:** cerraron **15/16 fases**. Control Center, Nextcloud y Hosting pasaron un ensayo integrado de recuperación. File Transfer tiene un portal HTTPS visible; la autenticación y descarga externas siguen pendientes. [Pruebas de recuperación](recuperacion-nas-2026-12-05.md) · [File Transfer](jokxer-file-transfer.md). Se actualiza el estado observado, no las fases ni el alcance.
 
 ## Historia y decisiones por fase
 
@@ -19,7 +19,7 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 | Base y almacenamiento | Reutilicé un equipo con Debian y reservé otro para cargas intensivas. | Revisar capacidad y continuidad antes de sumar servicios. |
 | Nube privada | Desplegué Nextcloud, probé acceso autorizado y ejercité la sincronización en un escenario acotado. | Completar pruebas con más clientes de compartición. |
 | Respaldo y recuperación | Incorporé controles de integridad, una copia independiente y restauraciones aisladas. Corregí una colisión de tareas y observé un disparo diario de Nextcloud tras el ajuste. | Verificar exportación y recepción semanales en su horario y ensayar la recuperación con el formato reproducible. |
-| Hosting ligero | Portada pública recuperada y copia inspeccionada verificada en Windows. | Restaurar la generación entregada y verificar sus siguientes ejecuciones programadas. |
+| Hosting ligero | Portada pública recuperada y copia inspeccionada verificada en Windows. | Observar los siguientes ciclos externos programados y probar la configuración original; ya se sirvieron dos proyectos desde la copia del 5 de diciembre en laboratorio. |
 | Control Center (monitorización) | HTTPS privado comprobado en el corte anterior; retorno del panel y del histórico confirmado tras reinicio. | Cerrar la comprobación remota desde otra red y validar el ciclo natural con una generación nueva. |
 | Energía | Apagado preventivo validado físicamente, RTC verificado con suministro externo. | No automatizar el encendido tras cortes sin una prueba física favorable. |
 | Nuevos servicios | Definí un [catálogo por estado](README.md#catálogo-de-servicios). | Priorizar y probar antes de desplegar. No se ha trasladado Jokxer.dev al NAS. |
@@ -41,7 +41,7 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 - **Recuperación de Nextcloud:** 142 archivos en 24 carpetas escaneados sin errores. Se comprobó lectura, escritura y eliminación autenticadas usando un archivo de control; no se verificó cada archivo individualmente. [Resultados](resultados-de-respaldo.md).
 - **Imágenes Docker:** 3 de 3 imágenes y 36 de 36 capas verificadas; importadas en el equipo existente, sin demostrar una recuperación en un host vacío. [Resultados](resultados-de-respaldo.md).
 - **Programación:** un respaldo diario de Nextcloud completado en 41 segundos tras el ajuste. Es un evento observado, no una tasa de éxito ni evidencia de que los otros ciclos se hayan ejecutado en horario. [Resultados](resultados-de-respaldo.md).
-- **Hosting:** un sitio de muestra restaurado respondió HTTP 200 y devolvió el mismo contenido. La portada provisional se verificó por HTTPS; su restauración específica todavía no se dio por cerrada. [Hosting](hosting-web.md).
+- **Hosting:** un sitio de muestra restaurado respondió HTTP 200 y devolvió el mismo contenido. La portada provisional se verificó por HTTPS; su portada se sirvió también desde una copia en un servidor temporal; no se reconstruyó la infraestructura de producción. [Hosting](hosting-web.md).
 
 - **Monitorización:** 75 comprobaciones del contrato de inventario, 133 del seguimiento adaptativo, 20 de integración y 19 de capacidad, superadas en suites separadas. Son resultados de laboratorio, no sensores desplegados ni disponibilidad medida. [Resultados y límites del Control Center](control-center.md).
 

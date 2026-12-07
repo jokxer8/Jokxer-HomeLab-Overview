@@ -54,9 +54,9 @@ Convertí una laptop reutilizada con Debian en un NAS doméstico con nube privad
 
 El panel se sirve desde Debian, sin depender del entorno de desarrollo. El [corte anterior](continuidad-nas-2026-11-30.md) explica la recuperación de tres servicios. La [actualización de diciembre](continuidad-nas-2026-12-01.md#qué-cambió-en-el-aplicativo) añade diagnóstico de almacenamiento, protección eléctrica, resiliencia web e inventario de servicios.
 
-[![Panel general del Control Center con indicadores de recursos, gráfica de CPU y alertas.](assets/control-center/panel-general.png)](control-center.md#vista-del-aplicativo)
+[![Panel general real del NAS Control Center con el emblema V2, el menú de supervisión y las tarjetas de disponibilidad](assets/control-center/panel-general-v2-2026-12-07.png)](assets/control-center/panel-general-v2-2026-12-07.png)
 
-*Captura de la interfaz real con datos simulados.* [Ver capturas, alcance y próximos hitos](control-center.md#vista-del-aplicativo).
+*Captura real del 7 de diciembre de 2026. Muestra el panel conectado al servicio de datos del NAS, en modo de solo lectura; los indicadores corresponden a ese momento.* [Ver la evolución del aplicativo](control-center.md#identidad-visual-v2--7-de-diciembre-de-2026).
 
 ## Resultados verificables
 

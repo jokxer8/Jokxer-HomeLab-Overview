@@ -15,7 +15,13 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 
 </div>
 
-## Lo último · 5 de diciembre de 2026
+## Identidad visual y transferencia · 7 de diciembre de 2026
+
+[![Tres identidades visuales de Jokxer y captura de sus favicons.](assets/diagramas/tres-identidades-jokxer.svg)](assets/diagramas/tres-identidades-jokxer.svg)
+
+El [Control Center](control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) adoptó la J con servidores en dorado. [File Transfer](jokxer-file-transfer.md) distingue tres portales por color y ya comprobó una descarga autenticada externa de **512 MiB**. El enlace sin sesión solo quedó verificado hasta el inicio de la descarga. [Retoma la evolución de Jokxer.dev](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/docs/sitio-web.md).
+
+## Corte anterior · 5 de diciembre de 2026
 
 **Recuperé tres sistemas en aislamiento:** Control Center, Hosting y Nextcloud. La evaluación integrada pasó **27/27 comprobaciones**; **15/16 fases** cerradas, con R.16 aún abierta. En paralelo, [Jokxer File Transfer](jokxer-file-transfer.md) reservó **2 TB** para una biblioteca única y mostró su página de acceso HTTPS. La descarga externa y los permisos desde Internet aún no están certificados.
 

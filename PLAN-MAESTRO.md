@@ -10,7 +10,9 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 
 ## Estado actual
 
-**Corte del 05/12/2026:** cerraron **15/16 fases**. Control Center, Nextcloud y Hosting pasaron un ensayo integrado de recuperación. File Transfer tiene un portal HTTPS visible; la autenticación y descarga externas siguen pendientes. [Pruebas de recuperación](recuperacion-nas-2026-12-05.md) · [File Transfer](jokxer-file-transfer.md). Se actualiza el estado observado, no las fases ni el alcance.
+**Corte del 05/12/2026:** cerraron **15/16 fases**. Control Center, Nextcloud y Hosting pasaron un ensayo integrado de recuperación. File Transfer tenía un portal HTTPS visible; aún no se habían probado la autenticación y la descarga externas. [Pruebas de recuperación](recuperacion-nas-2026-12-05.md) · [File Transfer](jokxer-file-transfer.md). Se actualiza el estado observado, no las fases ni el alcance.
+
+**Corte visual y operativo del 07/12/2026:** [Control Center](control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) pasó del diseño anterior a la identidad V2. [File Transfer](jokxer-file-transfer.md) documenta las versiones claro V5 y oscuro V7, los tres favicons y una descarga autenticada externa verificada por SHA-256. La descarga completa del enlace sin sesión sigue sin certificar. No cambia el cierre de R.16.
 
 ## Historia y decisiones por fase
 

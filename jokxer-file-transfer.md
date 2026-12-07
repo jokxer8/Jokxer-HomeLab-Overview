@@ -4,7 +4,7 @@
 
 ## Reseña: de SFTPGo a una biblioteca con tres portales
 
-![Comparación ilustrada de la J ámbar de Jokxer.dev, la J dorada con servidores del NAS y la J esmeralda con carpeta de File Transfer; incluye la captura original de las tres pestañas.](./assets/diagramas/tres-identidades-jokxer.svg)
+[Ver los tres diseños originales](tres-identidades-jokxer.md).
 
 Jokxer File Transfer se apoya en [**SFTPGo 2.7.6**](https://github.com/drakkan/sftpgo/releases/tag/v2.7.6), ejecutado en contenedores. No reescribí su motor: adapté la interfaz, la localización y la forma de acceder a los archivos. El problema era ofrecer **una sola biblioteca**, sin duplicar archivos y sin dar a un colaborador los permisos de quien la administra.
 
@@ -13,6 +13,16 @@ Jokxer File Transfer se apoya en [**SFTPGo 2.7.6**](https://github.com/drakkan/s
 | Administración | Administra el servicio y sus recursos. Su acceso es privado. | Fondo negro azulado; acento azul eléctrico. |
 | Gestor | Organiza la biblioteca y sube archivos. Su acceso es privado. | Fondo negro verdoso; acento esmeralda. |
 | Colaboradores | Consultan y descargan con los permisos concedidos. | Fondo petróleo oscuro; acento turquesa. |
+
+### Del acceso predeterminado a una pantalla propia
+
+[![Portal del Gestor: pantalla de acceso dividida en dos paneles, con fondo verde oscuro y botón esmeralda](assets/identidad/file-transfer-acceso-gestor.png)](assets/identidad/file-transfer-acceso-gestor.png)
+
+*Captura real del acceso del Gestor. A la izquierda, la marca y el propósito del servicio; a la derecha, el formulario vacío. No es un enlace al portal ni muestra una sesión iniciada.*
+
+<img src="assets/identidad/favicon-file-transfer-colaboradores.png" alt="Diseño del favicon de Colaboradores: J dentro de una carpeta turquesa, con flechas y dos figuras" width="112">
+
+*Diseño original del favicon de Colaboradores. El turquesa distingue ese rol del esmeralda del Gestor que se ve en la captura.*
 
 **Diseño y evolución visual.** La J se integra con una carpeta y flechas de transferencia, en lugar de los servidores del Control Center. Los tres portales usan una pantalla de acceso de dos paneles y favicons propios de 64 × 64. Se comprobaron los tres recursos por HTTPS y sus huellas. Las iteraciones aprobadas fueron **V5 en claro** y **V7 en oscuro**: son versiones del diseño local, no del motor SFTPGo. Se registraron **1.040 claves** en el diccionario en español, lo que no garantiza la traducción de todos los mensajes dinámicos.
 

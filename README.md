@@ -17,7 +17,7 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 
 ## Identidad visual y transferencia · 7 de diciembre de 2026
 
-[![Tres identidades visuales de Jokxer y captura de sus favicons.](assets/diagramas/tres-identidades-jokxer.svg)](assets/diagramas/tres-identidades-jokxer.svg)
+[Ver los diseños originales y las reseñas de las tres aplicaciones](tres-identidades-jokxer.md).
 
 El [Control Center](control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) adoptó la J con servidores en dorado. [File Transfer](jokxer-file-transfer.md) distingue tres portales por color y ya comprobó una descarga autenticada externa de **512 MiB**. El enlace sin sesión solo quedó verificado hasta el inicio de la descarga. [Retoma la evolución de Jokxer.dev](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/docs/sitio-web.md).
 

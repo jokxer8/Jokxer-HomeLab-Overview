@@ -4,15 +4,17 @@
 
 ## Reseña: de un tablero de estado a una consola de diagnóstico
 
-![Comparación ilustrada de la J ámbar de Jokxer.dev, la J dorada con servidores del NAS y la J esmeralda con carpeta de File Transfer; incluye la captura original de las tres pestañas.](./assets/diagramas/tres-identidades-jokxer.svg)
+[Ver los tres diseños originales](tres-identidades-jokxer.md).
 
 El punto de partida fue un tablero para ver si el NAS respondía. Construí la interfaz en React, TypeScript y Vite, con gráficas en Recharts; una API de solo lectura alimenta el panel y SQLite conserva el historial. El salto más importante fue pasar de **ver un estado** a poder explicar si se trata de una falla, de un dato no evaluable o de un cambio que solo se aprecia en el histórico. El panel no administra ni modifica el servidor.
 
 ### Identidad visual V2 · 7 de diciembre de 2026
 
-La marca combina **una J y servidores**, en dorado y ámbar sobre negro carbón, con detalles en rojo, blanco y gris. El favicon de 64 × 64 resume ese símbolo; el logotipo de 384 × 384 tiene espacio para mostrarlo completo. En la cabecera, el logotipo pasó de 48 a 64 px, con menos relleno y borde dorado para separarlo visualmente del emblema verde de File Transfer.
+<img src="assets/identidad/emblema-control-center-v2.png" alt="Emblema V2 original: J blanca, arco rojo, tres servidores y borde dorado" width="128">
 
-El despliegue de marca pasó **9/9 comprobaciones de integridad de archivos**. El ajuste de cabecera pasó **3/3 verificaciones de huellas de CSS** y se comprobó el acceso HTTPS privado. **V2 designa la identidad gráfica**, no una versión nueva de la API ni del panel completo. La marca se observó en el entorno desplegado; todavía falta reflejar esos mismos recursos en el código fuente que se usa para reconstruirlo. Las capturas históricas de abajo conservan datos simulados y no muestran esta marca nueva.
+El emblema original reúne **una J blanca y tres servidores**, rodeados por trazos rojo y ámbar y un marco dorado sobre negro carbón. El favicon de 64 × 64 resume ese símbolo; el logotipo de 384 × 384 tiene espacio para mostrarlo completo. En la cabecera, el logotipo pasó de 48 a 64 px, con menos relleno y borde dorado para separarlo visualmente del emblema verde de File Transfer.
+
+El despliegue de marca pasó **9/9 comprobaciones de integridad de archivos**. El ajuste de cabecera pasó **3/3 verificaciones de huellas de CSS** y se comprobó el acceso HTTPS privado. **V2 designa la identidad gráfica**, no una versión nueva de la API ni del panel completo. La marca se observó en el entorno desplegado; todavía falta reflejar esos mismos recursos en el código fuente que se usa para reconstruirlo. En la captura del despliegue se ve la marca en la cabecera, una navegación lateral y tarjetas que separan alertas de disponibilidad. Esa captura está en el repositorio privado porque muestra el estado operativo del NAS. Las imágenes históricas de abajo usan datos simulados y no muestran la marca nueva.
 
 ## Evolución funcional
 

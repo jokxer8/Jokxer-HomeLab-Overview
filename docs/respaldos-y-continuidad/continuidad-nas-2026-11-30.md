@@ -1,10 +1,10 @@
 # Recuperar un NAS después de un arranque fallido
 
-[Inicio](README.md) · [Control Center](control-center.md) · [Resultados de respaldo](resultados-de-respaldo.md) · [Plan Maestro](PLAN-MAESTRO.md)
+[Inicio](../../README.md) · [Control Center](../control-center/control-center.md) · [Resultados de respaldo](resultados-de-respaldo.md) · [Plan Maestro](../../PLAN-MAESTRO.md)
 
 **Caso real · 30 de noviembre de 2026.** Registro de un corte operativo, no un monitor en vivo. La arquitectura pública omite direcciones privadas, registros crudos y material de autenticación.
 
-![Flujo de evidencia: recuperar el acceso, confirmar la alerta del disco, cotejar las copias y probar la restauración.](assets/diagramas/continuidad-nas.svg)
+![Flujo de evidencia: recuperar el acceso, confirmar la alerta del disco, cotejar las copias y probar la restauración.](../../assets/diagramas/continuidad-nas.svg)
 
 ## Del despliegue a la recuperación
 

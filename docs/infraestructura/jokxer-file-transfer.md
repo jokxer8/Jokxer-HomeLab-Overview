@@ -1,10 +1,10 @@
 # Jokxer File Transfer: una biblioteca, dos formas de acceso
 
-[Inicio](README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Infraestructura](infraestructura.md)
+[Inicio](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Infraestructura](infraestructura.md)
 
 ## Reseña: de SFTPGo a una biblioteca con tres portales
 
-[Ver los tres diseños originales](tres-identidades-jokxer.md).
+[Ver los tres diseños originales](../diseno/tres-identidades-jokxer.md).
 
 Jokxer File Transfer se apoya en [**SFTPGo 2.7.6**](https://github.com/drakkan/sftpgo/releases/tag/v2.7.6), ejecutado en contenedores. No reescribí su motor: adapté la interfaz, la localización y la forma de acceder a los archivos. El problema era ofrecer **una sola biblioteca**, sin duplicar archivos y sin dar a un colaborador los permisos de quien la administra.
 
@@ -16,11 +16,11 @@ Jokxer File Transfer se apoya en [**SFTPGo 2.7.6**](https://github.com/drakkan/s
 
 ### Del acceso predeterminado a una pantalla propia
 
-[![Portal del Gestor: pantalla de acceso dividida en dos paneles, con fondo verde oscuro y botón esmeralda](assets/identidad/file-transfer-acceso-gestor.png)](assets/identidad/file-transfer-acceso-gestor.png)
+[![Portal del Gestor: pantalla de acceso dividida en dos paneles, con fondo verde oscuro y botón esmeralda](../../assets/identidad/file-transfer-acceso-gestor.png)](../../assets/identidad/file-transfer-acceso-gestor.png)
 
 *Captura real del acceso del Gestor. A la izquierda, la marca y el propósito del servicio; a la derecha, el formulario vacío. No es un enlace al portal ni muestra una sesión iniciada.*
 
-<img src="assets/identidad/favicon-file-transfer-colaboradores.png" alt="Diseño del favicon de Colaboradores: J dentro de una carpeta turquesa, con flechas y dos figuras" width="112">
+<img src="../../assets/identidad/favicon-file-transfer-colaboradores.png" alt="Diseño del favicon de Colaboradores: J dentro de una carpeta turquesa, con flechas y dos figuras" width="112">
 
 *Diseño original del favicon de Colaboradores. El turquesa distingue ese rol del esmeralda del Gestor que se ve en la captura.*
 

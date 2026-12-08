@@ -1,6 +1,6 @@
 # Jokxer NAS Control Center
 
-[Inicio](README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Respaldos](resultados-de-respaldo.md) · [Hosting](hosting-web.md)
+[Inicio](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Respaldos](../respaldos-y-continuidad/resultados-de-respaldo.md) · [Hosting](../infraestructura/hosting-web.md)
 
 ## Nuevo enfoque de arquitectura
 
@@ -8,37 +8,37 @@
 
 ## Reseña: de un tablero de estado a una consola de diagnóstico
 
-[Ver los tres diseños originales](tres-identidades-jokxer.md).
+[Ver los tres diseños originales](../diseno/tres-identidades-jokxer.md).
 
 El punto de partida fue un tablero para ver si el NAS respondía. Construí la interfaz en React, TypeScript y Vite, con gráficas en Recharts; una API de solo lectura alimenta el panel y SQLite conserva el historial. El salto más importante fue pasar de **ver un estado** a poder explicar si se trata de una falla, de un dato no evaluable o de un cambio que solo se aprecia en el histórico. El panel no administra ni modifica el servidor.
 
 ### Identidad visual V2 · 7 de diciembre de 2026
 
-<img src="assets/identidad/emblema-control-center-v2.png" alt="Emblema V2 original: J blanca, arco rojo, tres servidores y borde dorado" width="128">
+<img src="../../assets/identidad/emblema-control-center-v2.png" alt="Emblema V2 original: J blanca, arco rojo, tres servidores y borde dorado" width="128">
 
 El emblema original reúne **una J blanca y tres servidores**, rodeados por trazos rojo y ámbar y un marco dorado sobre negro carbón. El favicon de 64 × 64 resume ese símbolo; el logotipo de 384 × 384 tiene espacio para mostrarlo completo. En la cabecera, el logotipo pasó de 48 a 64 px, con menos relleno y borde dorado para separarlo visualmente del emblema verde de File Transfer.
 
-El despliegue de marca pasó **9/9 comprobaciones de integridad de archivos**. El ajuste de cabecera pasó **3/3 verificaciones de huellas de CSS** y se comprobó el acceso HTTPS privado. **V2 designa la identidad gráfica**, no una versión nueva de la API ni del panel completo. La marca se observó en el entorno desplegado; todavía falta reflejar esos mismos recursos en el código fuente que se usa para reconstruirlo. En la captura del despliegue se ve la marca en la cabecera, una navegación lateral y tarjetas que separan alertas de disponibilidad. La captura real aparece en la [portada de HomeLab](README.md#control-center). Los indicadores corresponden al momento de la captura. Las imágenes históricas de abajo usan datos simulados y muestran el diseño anterior.
+El despliegue de marca pasó **9/9 comprobaciones de integridad de archivos**. El ajuste de cabecera pasó **3/3 verificaciones de huellas de CSS** y se comprobó el acceso HTTPS privado. **V2 designa la identidad gráfica**, no una versión nueva de la API ni del panel completo. La marca se observó en el entorno desplegado; todavía falta reflejar esos mismos recursos en el código fuente que se usa para reconstruirlo. En la captura del despliegue se ve la marca en la cabecera, una navegación lateral y tarjetas que separan alertas de disponibilidad. La captura real aparece en la [portada de HomeLab](../../README.md#control-center). Los indicadores corresponden al momento de la captura. Las imágenes históricas de abajo usan datos simulados y muestran el diseño anterior.
 
 ## Evolución funcional
 
-**Corte del 30 de noviembre:** 11 vistas iniciales; explorador y diagnósticos avanzados; panel desplegado por HTTPS privado, con 5/5 rutas de solo lectura comprobadas. En ese corte todavía no se habían probado el acceso desde otra red ni un nuevo arranque. [Caso de continuidad](continuidad-nas-2026-11-30.md).
+**Corte del 30 de noviembre:** 11 vistas iniciales; explorador y diagnósticos avanzados; panel desplegado por HTTPS privado, con 5/5 rutas de solo lectura comprobadas. En ese corte todavía no se habían probado el acceso desde otra red ni un nuevo arranque. [Caso de continuidad](../respaldos-y-continuidad/continuidad-nas-2026-11-30.md).
 
 ## Versión revisada · 1 de diciembre de 2026
 
-Amplié el panel con diagnóstico de discos, protección eléctrica, resiliencia del servidor web y búsqueda de servicios. Las alertas distinguen una falla confirmada de un dato no evaluable. La versión pasó 8/8 verificaciones visuales y 5/5 consultas API desde otra red autorizada. [Cambios y límites](continuidad-nas-2026-12-01.md#qué-cambió-en-el-aplicativo). Las capturas existentes ilustran la versión anterior con datos simulados.
+Amplié el panel con diagnóstico de discos, protección eléctrica, resiliencia del servidor web y búsqueda de servicios. Las alertas distinguen una falla confirmada de un dato no evaluable. La versión pasó 8/8 verificaciones visuales y 5/5 consultas API desde otra red autorizada. [Cambios y límites](../respaldos-y-continuidad/continuidad-nas-2026-12-01.md#qué-cambió-en-el-aplicativo). Las capturas existentes ilustran la versión anterior con datos simulados.
 
 ## Validación operativa · 3 de diciembre de 2026
 
-El panel volvió tras el reinicio controlado y el histórico siguió creciendo. La recuperación posterior de los servicios principales fue 9/9 y el histórico alcanzó 3.055.535 registros por conteo. No se desplegó una nueva interfaz en este corte: las capturas que siguen conservan el alcance declarado. [Caso y límites](continuidad-nas-2026-12-03.md).
+El panel volvió tras el reinicio controlado y el histórico siguió creciendo. La recuperación posterior de los servicios principales fue 9/9 y el histórico alcanzó 3.055.535 registros por conteo. No se desplegó una nueva interfaz en este corte: las capturas que siguen conservan el alcance declarado. [Caso y límites](../respaldos-y-continuidad/continuidad-nas-2026-12-03.md).
 
 ## Recuperación y lectura del histórico · 5 de diciembre de 2026
 
-El Control Center pasó **32 comprobaciones técnicas**, con **29/29 servicios** y **9/9 recolectores** observados en el corte integrado. El histórico alcanzó **4.038.319 muestras**. De las 369 métricas catalogadas, 78 correspondían a contenedores temporales de restauración: se conservaron como histórico, no se contaron como nuevos indicadores de producción. [Recuperación integrada y límites](recuperacion-nas-2026-12-05.md).
+El Control Center pasó **32 comprobaciones técnicas**, con **29/29 servicios** y **9/9 recolectores** observados en el corte integrado. El histórico alcanzó **4.038.319 muestras**. De las 369 métricas catalogadas, 78 correspondían a contenedores temporales de restauración: se conservaron como histórico, no se contaron como nuevos indicadores de producción. [Recuperación integrada y límites](../respaldos-y-continuidad/recuperacion-nas-2026-12-05.md).
 
 ## Vista del aplicativo
 
-![Panel general del Jokxer NAS Control Center con indicadores de CPU, RAM y temperatura, gráfica de CPU y centro de alertas.](assets/control-center/panel-general.png)
+![Panel general del Jokxer NAS Control Center con indicadores de CPU, RAM y temperatura, gráfica de CPU y centro de alertas.](../../assets/control-center/panel-general.png)
 
 *Captura de la interfaz real, ejecutada en un entorno local con respuestas simuladas. La curva y los valores no son telemetría del NAS.*
 
@@ -48,11 +48,11 @@ El Control Center pasó **32 comprobaciones técnicas**, con **29/29 servicios**
 | Nube privada (Nextcloud) | ¿Responde la nube? ¿Qué puedo revisar sin entrar a administrarla? | La interfaz muestra estado y tiempo de respuesta. La API privada también devolvió el inventario administrativo previsto sin correos, directorios de usuario, contraseñas ni tokens en la respuesta comprobada. |
 | Histórico | ¿Hubo un pico o se mantiene en el tiempo? | En la prueba del NAS respondieron las consultas de estado, alertas y serie de CPU. El motor registró siete ciclos en ese corte sin errores de captura, alertas ni mantenimiento. No es una prueba de operación sostenida. |
 
-![Vista de nube privada con estado de Nextcloud, latencia y código de respuesta.](assets/control-center/nube-privada.png)
+![Vista de nube privada con estado de Nextcloud, latencia y código de respuesta.](../../assets/control-center/nube-privada.png)
 
 *La segunda captura también usa datos simulados. Ninguna imagen contiene cuentas, rutas ni direcciones del NAS real.*
 
-![Explorador de métricas del Control Center con filtros, período de seis horas y gráfico en intervalos de cinco minutos.](assets/control-center/historial-demo.png)
+![Explorador de métricas del Control Center con filtros, período de seis horas y gráfico en intervalos de cinco minutos.](../../assets/control-center/historial-demo.png)
 
 *Explorador real con una sola métrica de demostración. La curva, sus huecos y el recuento de la imagen son simulados; las pruebas del catálogo real se describen abajo.*
 
@@ -112,4 +112,4 @@ No se publican endpoints privados, configuraciones internas ni registros sin dep
 
 ## Despliegue y operación real
 
-Las pruebas y capturas anteriores describen el desarrollo. Para el despliegue, el fallo de arranque, el histórico SMART y la prueba de recuperación del backend, consulta el [corte del 30 de noviembre](continuidad-nas-2026-11-30.md).
+Las pruebas y capturas anteriores describen el desarrollo. Para el despliegue, el fallo de arranque, el histórico SMART y la prueba de recuperación del backend, consulta el [corte del 30 de noviembre](../respaldos-y-continuidad/continuidad-nas-2026-11-30.md).

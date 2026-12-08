@@ -1,8 +1,8 @@
 # Control Center: de supervisar el NAS a integrar HomeLab
 
-[Inicio](README.md) · [Control Center](control-center.md) · [Plan Maestro](PLAN-MAESTRO.md)
+[Inicio](../../README.md) · [Control Center](control-center.md) · [Plan Maestro](../../PLAN-MAESTRO.md)
 
-![Arquitectura conceptual: Control Center conecta la aplicación propia con servicios especializados sin sustituirlos. Los servicios en uso y los de la hoja de ruta aparecen separados.](assets/diagramas/control-center-arquitectura-conceptual.svg)
+![Arquitectura conceptual: Control Center conecta la aplicación propia con servicios especializados sin sustituirlos. Los servicios en uso y los de la hoja de ruta aparecen separados.](../../assets/diagramas/control-center-arquitectura-conceptual.svg)
 
 **Decisión publicada el 8 de diciembre de 2026 (UTC).** Jokxer NAS Control Center será la aplicación principal de desarrollo propio. El objetivo pasa de ver el estado de un equipo a reunir, en un solo lugar, el estado, las alertas y la evidencia de los servicios del HomeLab. **Centralizar la información no significa centralizar el control ni sustituir las aplicaciones especializadas.**
 

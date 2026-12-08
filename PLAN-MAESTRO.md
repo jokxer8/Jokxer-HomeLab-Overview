@@ -2,7 +2,7 @@
 
 [Vista visual: Resultados de recuperación a simple vista](README.md#resultados-de-recuperación-a-simple-vista)
 
-[Inicio](README.md) · [Infraestructura](infraestructura.md) · [Resultados de respaldo](resultados-de-respaldo.md) · [Hosting](hosting-web.md) · [Control Center](control-center.md) · [En palabras simples](EN-PALABRAS-SIMPLES.md)
+[Inicio](README.md) · [Infraestructura](docs/infraestructura/infraestructura.md) · [Resultados de respaldo](docs/respaldos-y-continuidad/resultados-de-respaldo.md) · [Hosting](docs/infraestructura/hosting-web.md) · [Control Center](docs/control-center/control-center.md) · [En palabras simples](docs/EN-PALABRAS-SIMPLES.md)
 
 ## Propósito y alcance
 
@@ -10,13 +10,13 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 
 ## Estado actual
 
-**Corte del 05/12/2026:** cerraron **15/16 fases**. Control Center, Nextcloud y Hosting pasaron un ensayo integrado de recuperación. File Transfer tenía un portal HTTPS visible; aún no se habían probado la autenticación y la descarga externas. [Pruebas de recuperación](recuperacion-nas-2026-12-05.md) · [File Transfer](jokxer-file-transfer.md). Se actualiza el estado observado, no las fases ni el alcance.
+**Corte del 05/12/2026:** cerraron **15/16 fases**. Control Center, Nextcloud y Hosting pasaron un ensayo integrado de recuperación. File Transfer tenía un portal HTTPS visible; aún no se habían probado la autenticación y la descarga externas. [Pruebas de recuperación](docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md) · [File Transfer](docs/infraestructura/jokxer-file-transfer.md). Se actualiza el estado observado, no las fases ni el alcance.
 
-**Corte visual y operativo del 07/12/2026:** [Control Center](control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) pasó del diseño anterior a la identidad V2. [File Transfer](jokxer-file-transfer.md) documenta las versiones claro V5 y oscuro V7, los tres favicons y una descarga autenticada externa verificada por SHA-256. La descarga completa del enlace sin sesión sigue sin certificar. No cambia el cierre de R.16.
+**Corte visual y operativo del 07/12/2026:** [Control Center](docs/control-center/control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) pasó del diseño anterior a la identidad V2. [File Transfer](docs/infraestructura/jokxer-file-transfer.md) documenta las versiones claro V5 y oscuro V7, los tres favicons y una descarga autenticada externa verificada por SHA-256. La descarga completa del enlace sin sesión sigue sin certificar. No cambia el cierre de R.16.
 
 ## Decisión transversal · Control Center
 
-**Nuevo enfoque:** Control Center será la aplicación principal de desarrollo propio. Integrará estados, alertas y evidencia de servicios independientes mediante API y colectores, sin reemplazar sus interfaces ni ampliar los permisos del panel. [Arquitectura conceptual y alcance](enfoque-control-center.md). Se conservan la distribución Debian/AnduinOS y la distinción entre servicios operativos, integración comprobada y módulos previstos.
+**Nuevo enfoque:** Control Center será la aplicación principal de desarrollo propio. Integrará estados, alertas y evidencia de servicios independientes mediante API y colectores, sin reemplazar sus interfaces ni ampliar los permisos del panel. [Arquitectura conceptual y alcance](docs/control-center/enfoque-control-center.md). Se conservan la distribución Debian/AnduinOS y la distinción entre servicios operativos, integración comprobada y módulos previstos.
 
 ## Historia y decisiones por fase
 
@@ -36,7 +36,7 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 |---|---|
 | Debian, Docker Compose, Nextcloud, MariaDB y Redis | Administrar la nube personal y mantener separados el servicio web, la base de datos y la caché. |
 | Tailscale | Entrar a Nextcloud por una red privada desde equipos autorizados. No es la vía para visitar la portada pública. |
-| Nginx y Cloudflare Tunnel | Servir páginas aisladas y publicar por HTTPS solo la portada provisional del portal académico, sin hacer pública la nube privada. [Caso de hosting](hosting-web.md). |
+| Nginx y Cloudflare Tunnel | Servir páginas aisladas y publicar por HTTPS solo la portada provisional del portal académico, sin hacer pública la nube privada. [Caso de hosting](docs/infraestructura/hosting-web.md). |
 | Resend | Enviar correo transaccional desde Nextcloud; consta una prueba de envío, no una medición sostenida de entregabilidad. |
 | SQLite (Control Center) | Guardar y consultar el histórico. Se probó primero en laboratorio y después respondió el estado del motor en el NAS; aún falta comprobar operación sostenida. |
 | React, TypeScript, Vite y Recharts | Presentar indicadores, vistas de servicios y series de tiempo en un tablero de solo lectura. |
@@ -44,12 +44,12 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 
 ## Resultados y evidencia
 
-- **Recuperación de Nextcloud:** 142 archivos en 24 carpetas escaneados sin errores. Se comprobó lectura, escritura y eliminación autenticadas usando un archivo de control; no se verificó cada archivo individualmente. [Resultados](resultados-de-respaldo.md).
-- **Imágenes Docker:** 3 de 3 imágenes y 36 de 36 capas verificadas; importadas en el equipo existente, sin demostrar una recuperación en un host vacío. [Resultados](resultados-de-respaldo.md).
-- **Programación:** un respaldo diario de Nextcloud completado en 41 segundos tras el ajuste. Es un evento observado, no una tasa de éxito ni evidencia de que los otros ciclos se hayan ejecutado en horario. [Resultados](resultados-de-respaldo.md).
-- **Hosting:** un sitio de muestra restaurado respondió HTTP 200 y devolvió el mismo contenido. La portada provisional se verificó por HTTPS; su portada se sirvió también desde una copia en un servidor temporal; no se reconstruyó la infraestructura de producción. [Hosting](hosting-web.md).
+- **Recuperación de Nextcloud:** 142 archivos en 24 carpetas escaneados sin errores. Se comprobó lectura, escritura y eliminación autenticadas usando un archivo de control; no se verificó cada archivo individualmente. [Resultados](docs/respaldos-y-continuidad/resultados-de-respaldo.md).
+- **Imágenes Docker:** 3 de 3 imágenes y 36 de 36 capas verificadas; importadas en el equipo existente, sin demostrar una recuperación en un host vacío. [Resultados](docs/respaldos-y-continuidad/resultados-de-respaldo.md).
+- **Programación:** un respaldo diario de Nextcloud completado en 41 segundos tras el ajuste. Es un evento observado, no una tasa de éxito ni evidencia de que los otros ciclos se hayan ejecutado en horario. [Resultados](docs/respaldos-y-continuidad/resultados-de-respaldo.md).
+- **Hosting:** un sitio de muestra restaurado respondió HTTP 200 y devolvió el mismo contenido. La portada provisional se verificó por HTTPS; su portada se sirvió también desde una copia en un servidor temporal; no se reconstruyó la infraestructura de producción. [Hosting](docs/infraestructura/hosting-web.md).
 
-- **Monitorización:** 75 comprobaciones del contrato de inventario, 133 del seguimiento adaptativo, 20 de integración y 19 de capacidad, superadas en suites separadas. Son resultados de laboratorio, no sensores desplegados ni disponibilidad medida. [Resultados y límites del Control Center](control-center.md).
+- **Monitorización:** 75 comprobaciones del contrato de inventario, 133 del seguimiento adaptativo, 20 de integración y 19 de capacidad, superadas en suites separadas. Son resultados de laboratorio, no sensores desplegados ni disponibilidad medida. [Resultados y límites del Control Center](docs/control-center/control-center.md).
 
 ## Pendientes priorizados y próximos hitos
 

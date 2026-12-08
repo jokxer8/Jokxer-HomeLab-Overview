@@ -1,6 +1,6 @@
 # Continuidad del NAS · despliegue, respaldos y lecciones
 
-[Inicio](README.md) · [Control Center](control-center.md) · [Respaldos](resultados-de-respaldo.md) · [Hosting](hosting-web.md) · [Plan Maestro](PLAN-MAESTRO.md)
+[Inicio](../../README.md) · [Control Center](../control-center/control-center.md) · [Respaldos](resultados-de-respaldo.md) · [Hosting](../infraestructura/hosting-web.md) · [Plan Maestro](../../PLAN-MAESTRO.md)
 
 **Corte: 1 de diciembre de 2026.** Después de [recuperar tres servicios tras un fallo de arranque](continuidad-nas-2026-11-30.md), trabajé en tres cosas: reducir la dependencia entre servicios al arrancar, hacer más claro el diagnóstico del panel y comprobar que la nueva versión quedara respaldada.
 
@@ -43,7 +43,7 @@ Durante una activación, la verificación productiva no encontró las nuevas reg
 
 ## Qué cambió en el aplicativo
 
-El panel ahora distingue un disco con alerta confirmada de otro cuyo diagnóstico SMART no se puede leer. El disco de laboratorio con fallo sigue aislado; la copia del disco USB se verificó por integridad, lo que no certifica su salud física. La vista eléctrica muestra vigencia y decisiones registradas, sin botones de apagado. La vista de Nginx separa pruebas históricas y estado actual, y el inventario de servicios añade búsqueda, filtros y recomendaciones. [Recorrido del aplicativo](control-center.md).
+El panel ahora distingue un disco con alerta confirmada de otro cuyo diagnóstico SMART no se puede leer. El disco de laboratorio con fallo sigue aislado; la copia del disco USB se verificó por integridad, lo que no certifica su salud física. La vista eléctrica muestra vigencia y decisiones registradas, sin botones de apagado. La vista de Nginx separa pruebas históricas y estado actual, y el inventario de servicios añade búsqueda, filtros y recomendaciones. [Recorrido del aplicativo](../control-center/control-center.md).
 
 ## Qué falta comprobar
 

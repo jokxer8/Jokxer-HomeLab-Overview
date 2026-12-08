@@ -1,14 +1,14 @@
 # Infraestructura y catálogo de servicios
 
-**Actualización del 30/11:** [Caso de continuidad](continuidad-nas-2026-11-30.md).
+**Actualización del 30/11:** [Caso de continuidad](../respaldos-y-continuidad/continuidad-nas-2026-11-30.md).
 
-[Inicio](README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Control Center](control-center.md) · [Respaldos](resultados-de-respaldo.md)
+[Inicio](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Control Center](../control-center/control-center.md) · [Respaldos](../respaldos-y-continuidad/resultados-de-respaldo.md)
 
 Este documento reúne la plataforma, los servicios y las decisiones que permiten entender el HomeLab sin confundir el estado del NAS con el del aplicativo.
 
 ## Continuidad del acceso privado · 1 de diciembre de 2026
 
-La configuración web se probó sin la interfaz privada en aislamiento. La recarga en producción se confirmó con pruebas externas autorizadas; el portal público y Nextcloud siguieron respondiendo. No se amplió la exposición del NAS y queda por probar un reinicio. [Caso y decisiones](continuidad-nas-2026-12-01.md#dificultades-y-decisiones).
+La configuración web se probó sin la interfaz privada en aislamiento. La recarga en producción se confirmó con pruebas externas autorizadas; el portal público y Nextcloud siguieron respondiendo. No se amplió la exposición del NAS y queda por probar un reinicio. [Caso y decisiones](../respaldos-y-continuidad/continuidad-nas-2026-12-01.md#dificultades-y-decisiones).
 
 ## Infraestructura desplegada
 
@@ -27,7 +27,7 @@ El HomeLab tiene dos equipos. **Debian** concentra almacenamiento, Nextcloud, re
 
 ## Cómo interpretar el acceso privado
 
-Tailscale es un canal autorizado, no una medida de disponibilidad. En el [corte del 3 de diciembre](continuidad-nas-2026-12-03.md), la nube y el panel funcionaron por LAN, aunque Windows no tenía acceso por VPN. La portada pública del portal es independiente. El catálogo describe el propósito y el nivel de cada servicio, no su estado en tiempo real.
+Tailscale es un canal autorizado, no una medida de disponibilidad. En el [corte del 3 de diciembre](../respaldos-y-continuidad/continuidad-nas-2026-12-03.md), la nube y el panel funcionaron por LAN, aunque Windows no tenía acceso por VPN. La portada pública del portal es independiente. El catálogo describe el propósito y el nivel de cada servicio, no su estado en tiempo real.
 
 ## Catálogo de servicios
 
@@ -49,7 +49,7 @@ El catálogo reúne **16 iniciativas: 3 operativas, 1 implementada, 2 en validac
 | Bases de datos | Aplicaciones y proyectos de desarrollo | 🔵 Planificado |
 | Inteligencia artificial local | Modelos y asistentes privados  (AnduinOS) | 🔵 Planificado |
 | Máquinas virtuales | Laboratorios y experimentación  (AnduinOS) | 🔵 Planificado |
-| [Monitorización centralizada](control-center.md) | Rendimiento, disponibilidad e historial | 🟢 Panel desplegado por HTTPS privado; ensayos de continuidad pendientes |
+| [Monitorización centralizada](../control-center/control-center.md) | Rendimiento, disponibilidad e historial | 🟢 Panel desplegado por HTTPS privado; ensayos de continuidad pendientes |
 | Portal de servicios Jokxer | Administración y acceso centralizado | 🔵 Planificado |
 
 El primer respaldo diario de Nextcloud ya está validado. El hosting multiproyecto tiene un piloto y una primera portada provisional de terceros; aún no representa una plataforma multiproyecto en producción. MariaDB ya funciona para Nextcloud; ofrecer bases de datos a otros proyectos sigue planificado. El portal central Jokxer sigue planificado y no es la portada académica.

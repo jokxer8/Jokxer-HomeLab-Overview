@@ -1,6 +1,6 @@
 # Respaldos y recuperación del Jokxer HomeLab
 
-[Volver al proyecto](README.md) · [Arquitectura pública](README.md#infraestructura-desplegada)
+[Volver al proyecto](../../README.md) · [Arquitectura pública](../../README.md#infraestructura-desplegada)
 
 Resultados observados durante las pruebas, no una comprobación en vivo.
 
@@ -39,7 +39,7 @@ Los resultados de la tabla inferior corresponden a la revisión anterior.
 | Hosting diario | Disparo programado observado el 27 de noviembre; éxito del servicio reportado | La consulta no recalculó hashes ni verificó recepción externa |
 | Hosting: copia integral | Recepción independiente en Windows con SHA-256 coincidente durante el ensayo asistido | No equivale a una recepción por horario natural ni a probar la recuperación integral |
 
-Los registros diario, semanal y mensual del primer archivo local de hosting compartían un mismo archivo físico mediante enlaces duros. [Alcance del hosting](hosting-web.md).
+Los registros diario, semanal y mensual del primer archivo local de hosting compartían un mismo archivo físico mediante enlaces duros. [Alcance del hosting](../infraestructura/hosting-web.md).
 
 ## Qué falta validar
 
@@ -60,9 +60,9 @@ Registra estos puntos para **la misma ejecución**. Un servicio puede mostrar é
 | Integridad del archivo | Identificador de la copia y coincidencia de SHA-256 con su manifiesto. | Que se puede restaurar un servicio. |
 | Recepción en Windows, si aplica | Hora de recepción, archivo local verificado y si hubo ayuda para autenticarse. | Que la recepción fue desatendida cuando se necesitó intervención. |
 
-Si falta una evidencia, marca ese punto como **sin comprobar**. Este criterio complementa los estados de solo lectura del [Control Center](control-center.md); no cambia el corte de los resultados anteriores.
+Si falta una evidencia, marca ese punto como **sin comprobar**. Este criterio complementa los estados de solo lectura del [Control Center](../control-center/control-center.md); no cambia el corte de los resultados anteriores.
 
-[Volver a resultados en la portada](README.md#resultados-verificables)
+[Volver a resultados en la portada](../../README.md#resultados-verificables)
 
 ## Qué se puede concluir de cada comprobación
 

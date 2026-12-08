@@ -11,39 +11,41 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 ![Imágenes Docker: 3 protegidas](https://img.shields.io/badge/Docker-3%20im%C3%A1genes%20protegidas-176754?style=for-the-badge)
 ![Automatización: Programada](https://img.shields.io/badge/Automatizaci%C3%B3n-Programada-94520B?style=for-the-badge)
 
-[📊 Aplicativo](control-center.md#vista-del-aplicativo) · [✅ Resultados](#resultados-verificables) · [🧰 Infraestructura](infraestructura.md) · [💾 Respaldos](resultados-de-respaldo.md) · [🌐 Hosting](hosting-web.md) · [Recuperación](recuperacion-nas-2026-12-05.md) · [File Transfer](jokxer-file-transfer.md) · [🗺️ Plan Maestro](PLAN-MAESTRO.md) · [🎓 En palabras simples](EN-PALABRAS-SIMPLES.md)
+[📊 Aplicativo](docs/control-center/control-center.md#vista-del-aplicativo) · [✅ Resultados](#resultados-verificables) · [🧰 Infraestructura](docs/infraestructura/infraestructura.md) · [💾 Respaldos](docs/respaldos-y-continuidad/resultados-de-respaldo.md) · [🌐 Hosting](docs/infraestructura/hosting-web.md) · [Recuperación](docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md) · [File Transfer](docs/infraestructura/jokxer-file-transfer.md) · [🗺️ Plan Maestro](PLAN-MAESTRO.md) · [🎓 En palabras simples](docs/EN-PALABRAS-SIMPLES.md)
 
 </div>
 
+**Encuentra lo que buscas:** [Índice por tema](docs/README.md) · [Control Center](docs/control-center/README.md) · [Infraestructura y servicios](docs/infraestructura/README.md) · [Respaldos y continuidad](docs/respaldos-y-continuidad/README.md) · [Diseño e interfaces](docs/diseno/README.md)
+
 ## Nuevo enfoque · Control Center como núcleo de supervisión
 
-[![Arquitectura conceptual de Control Center y los servicios del HomeLab](assets/diagramas/control-center-arquitectura-conceptual.svg)](enfoque-control-center.md)
+[![Arquitectura conceptual de Control Center y los servicios del HomeLab](assets/diagramas/control-center-arquitectura-conceptual.svg)](docs/control-center/enfoque-control-center.md)
 
-**Nuevo enfoque:** Control Center será la aplicación principal de desarrollo propio. Integrará estados, alertas y evidencia de servicios independientes mediante API y colectores, sin reemplazar sus interfaces ni ampliar los permisos del panel. [Ver la decisión, los servicios en uso y la hoja de ruta](enfoque-control-center.md).
+**Nuevo enfoque:** Control Center será la aplicación principal de desarrollo propio. Integrará estados, alertas y evidencia de servicios independientes mediante API y colectores, sin reemplazar sus interfaces ni ampliar los permisos del panel. [Ver la decisión, los servicios en uso y la hoja de ruta](docs/control-center/enfoque-control-center.md).
 
 ## Identidad visual y transferencia · 7 de diciembre de 2026
 
-[Ver los diseños originales y las reseñas de las tres aplicaciones](tres-identidades-jokxer.md).
+[Ver los diseños originales y las reseñas de las tres aplicaciones](docs/diseno/tres-identidades-jokxer.md).
 
-El [Control Center](control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) adoptó la J con servidores en dorado. [File Transfer](jokxer-file-transfer.md) distingue tres portales por color y ya comprobó una descarga autenticada externa de **512 MiB**. El enlace sin sesión solo quedó verificado hasta el inicio de la descarga. [Retoma la evolución de Jokxer.dev](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/docs/sitio-web.md).
+El [Control Center](docs/control-center/control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) adoptó la J con servidores en dorado. [File Transfer](docs/infraestructura/jokxer-file-transfer.md) distingue tres portales por color y ya comprobó una descarga autenticada externa de **512 MiB**. El enlace sin sesión solo quedó verificado hasta el inicio de la descarga. [Retoma la evolución de Jokxer.dev](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/docs/sitio-web.md).
 
 ## Corte anterior · 5 de diciembre de 2026
 
-**Recuperé tres sistemas en aislamiento:** Control Center, Hosting y Nextcloud. La evaluación integrada pasó **27/27 comprobaciones**; **15/16 fases** cerradas, con R.16 aún abierta. En paralelo, [Jokxer File Transfer](jokxer-file-transfer.md) reservó **2 TB** para una biblioteca única y mostró su página de acceso HTTPS. La descarga externa y los permisos desde Internet aún no están certificados.
+**Recuperé tres sistemas en aislamiento:** Control Center, Hosting y Nextcloud. La evaluación integrada pasó **27/27 comprobaciones**; **15/16 fases** cerradas, con R.16 aún abierta. En paralelo, [Jokxer File Transfer](docs/infraestructura/jokxer-file-transfer.md) reservó **2 TB** para una biblioteca única y mostró su página de acceso HTTPS. La descarga externa y los permisos desde Internet aún no están certificados.
 
-[Resultados, dificultades y límites de la recuperación](recuperacion-nas-2026-12-05.md)
+[Resultados, dificultades y límites de la recuperación](docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md)
 
 ## Corte anterior · 4 de diciembre de 2026
 
 **Red local comprobada, acceso remoto manual en Windows y producción protegida.** El panel privado respondió por HTTPS en LAN. Se auditaron **29 scripts y 5 tareas** y se prepararon **8 adaptaciones** para el respaldo de Windows. El despliegue se detuvo preventivamente y quedaron **8/8 originales intactos**. La recuperación va por **14 de 16 fases**, no el ecosistema completo.
 
-[Qué probé, por qué se detuvo el cambio y qué falta](continuidad-nas-2026-12-04.md)
+[Qué probé, por qué se detuvo el cambio y qué falta](docs/respaldos-y-continuidad/continuidad-nas-2026-12-04.md)
 
 ## Corte anterior · 3 de diciembre de 2026
 
 **El NAS recuperó sus servicios tras un reinicio controlado.** La prueba posterior de recuperación eléctrica comprobó **9/9 servicios principales**. Windows recibió **dos respaldos pendientes** por LAN y se cotejaron **7/7 generaciones** del Control Center en tres medios. El apagado preventivo funcionó en un corte controlado; el encendido RTC solo quedó comprobado con alimentación externa. El cliente VPN de Windows sigue pendiente.
 
-[Qué falló, qué se corrigió y qué falta probar](continuidad-nas-2026-12-03.md)
+[Qué falló, qué se corrigió y qué falta probar](docs/respaldos-y-continuidad/continuidad-nas-2026-12-03.md)
 
 ## El proyecto
 
@@ -58,15 +60,15 @@ Convertí una laptop reutilizada con Debian en un NAS doméstico con nube privad
 
 ## Control Center
 
-El panel se sirve desde Debian, sin depender del entorno de desarrollo. El [corte anterior](continuidad-nas-2026-11-30.md) explica la recuperación de tres servicios. La [actualización de diciembre](continuidad-nas-2026-12-01.md#qué-cambió-en-el-aplicativo) añade diagnóstico de almacenamiento, protección eléctrica, resiliencia web e inventario de servicios.
+El panel se sirve desde Debian, sin depender del entorno de desarrollo. El [corte anterior](docs/respaldos-y-continuidad/continuidad-nas-2026-11-30.md) explica la recuperación de tres servicios. La [actualización de diciembre](docs/respaldos-y-continuidad/continuidad-nas-2026-12-01.md#qué-cambió-en-el-aplicativo) añade diagnóstico de almacenamiento, protección eléctrica, resiliencia web e inventario de servicios.
 
 [![Panel general real del NAS Control Center con el emblema V2, el menú de supervisión y las tarjetas de disponibilidad](assets/control-center/panel-general-v2-2026-12-07.png)](assets/control-center/panel-general-v2-2026-12-07.png)
 
-*Captura real del 7 de diciembre de 2026. Muestra el panel conectado al servicio de datos del NAS, en modo de solo lectura; los indicadores corresponden a ese momento.* [Ver la evolución del aplicativo](control-center.md#identidad-visual-v2--7-de-diciembre-de-2026).
+*Captura real del 7 de diciembre de 2026. Muestra el panel conectado al servicio de datos del NAS, en modo de solo lectura; los indicadores corresponden a ese momento.* [Ver la evolución del aplicativo](docs/control-center/control-center.md#identidad-visual-v2--7-de-diciembre-de-2026).
 
 ## Resultados verificables
 
-**Verificación de copias · 1 de diciembre de 2026.** Backend: 11/11 archivos, con SSD, USB y Windows correlacionados. Hosting: recepción verificada y 7/7 archivos web localizados. [Ver pruebas, incidentes y límites](continuidad-nas-2026-12-01.md).
+**Verificación de copias · 1 de diciembre de 2026.** Backend: 11/11 archivos, con SSD, USB y Windows correlacionados. Hosting: recepción verificada y 7/7 archivos web localizados. [Ver pruebas, incidentes y límites](docs/respaldos-y-continuidad/continuidad-nas-2026-12-01.md).
 
 **Operación y recuperación · 26 y 27 de noviembre de 2026.** El primer respaldo diario de Nextcloud tras los ajustes se ejecutó automáticamente. En hosting, verifiqué una recuperación de muestra, una copia independiente recibida en Windows y la salida HTTPS de la primera portada de terceros. [Ver portada provisional](https://mukien.jokxer.dev/).
 
@@ -76,7 +78,7 @@ El panel se sirve desde Debian, sin depender del entorno de desarrollo. El [cort
 | Protección de dependencias Docker | **3 de 3 imágenes** respaldadas e importadas; **36 de 36 capas únicas** verificadas con SHA-256 | Importación en el host existente, no recuperación desde cero |
 | Respaldo programado | Primer respaldo diario de Nextcloud validado tras los ajustes; tarea de Windows ensayada de forma asistida | En hosting se observó el disparo del 27/11 y se reportó éxito, sin revalidar integridad; siguen pendientes las exportaciones semanales |
 
-[Ver las pruebas de respaldo y sus límites](resultados-de-respaldo.md). Para el ensayo funcional de referencia, consulta el [caso de noviembre](continuidad-nas-2026-11-30.md).
+[Ver las pruebas de respaldo y sus límites](docs/respaldos-y-continuidad/resultados-de-respaldo.md). Para el ensayo funcional de referencia, consulta el [caso de noviembre](docs/respaldos-y-continuidad/continuidad-nas-2026-11-30.md).
 
 ## Resultados de recuperación a simple vista
 
@@ -84,19 +86,19 @@ El panel se sirve desde Debian, sin depender del entorno de desarrollo. El [cort
 
 El escaneo no comprueba el contenido de cada archivo; la lectura y escritura usaron archivos de control. La importación de imágenes se hizo en el host existente, no en un equipo vacío.
 
-[Método y límites de las pruebas](resultados-de-respaldo.md#qué-se-comprobó)
+[Método y límites de las pruebas](docs/respaldos-y-continuidad/resultados-de-respaldo.md#qué-se-comprobó)
 
 ## Infraestructura desplegada
 
-Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. AnduinOS está reservado para juegos, virtualización, IA y multimedia; esa asignación no significa que todo esté instalado. [Ver arquitectura, servicios y decisiones](infraestructura.md#infraestructura-desplegada).
+Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. AnduinOS está reservado para juegos, virtualización, IA y multimedia; esa asignación no significa que todo esté instalado. [Ver arquitectura, servicios y decisiones](docs/infraestructura/infraestructura.md#infraestructura-desplegada).
 
 ## Catálogo de servicios
 
-[Consultar las 16 iniciativas y su estado](infraestructura.md#catálogo-de-servicios). Se distingue entre servicio en operación, piloto y trabajo planificado.
+[Consultar las 16 iniciativas y su estado](docs/infraestructura/infraestructura.md#catálogo-de-servicios). Se distingue entre servicio en operación, piloto y trabajo planificado.
 
 ## Avances que ya se realizaron
 
-[Consultar los hitos de instalación, sincronización, recuperación y hosting](infraestructura.md#avances-que-ya-se-realizaron).
+[Consultar los hitos de instalación, sincronización, recuperación y hosting](docs/infraestructura/infraestructura.md#avances-que-ya-se-realizaron).
 
 ## Cómo verifico los respaldos
 
@@ -106,11 +108,11 @@ Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. 
 2. **Exportación:** al regenerar la misma instantánea en la prueba, el archivo conservó su SHA-256.
 3. **Windows:** recibe la copia con autenticación asistida, verifica su integridad y aplica la retención.
 
-**Pruebas por separado:** la restauración de datos se hizo en un entorno aislado con una copia anterior. Las tres imágenes Docker se importaron en el host existente y se verificaron 36 capas. [Ver resultados y límites](resultados-de-respaldo.md).
+**Pruebas por separado:** la restauración de datos se hizo en un entorno aislado con una copia anterior. Las tres imágenes Docker se importaron en el host existente y se verificaron 36 capas. [Ver resultados y límites](docs/respaldos-y-continuidad/resultados-de-respaldo.md).
 
 ## Decisiones de seguridad y estabilidad
 
-[Ver las decisiones y límites de publicación](infraestructura.md#decisiones-de-seguridad-y-estabilidad). El panel y Nextcloud son privados; la publicación externa de la portada provisional del portal es independiente.
+[Ver las decisiones y límites de publicación](docs/infraestructura/infraestructura.md#decisiones-de-seguridad-y-estabilidad). El panel y Nextcloud son privados; la publicación externa de la portada provisional del portal es independiente.
 
 ## Siguiente etapa
 

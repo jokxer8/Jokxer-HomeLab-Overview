@@ -1,6 +1,6 @@
 # Continuidad del NAS · qué sobrevivió a un reinicio y a un corte
 
-[Inicio](README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Panel](control-center.md) · [Respaldos](resultados-de-respaldo.md) · [Corte anterior](continuidad-nas-2026-12-01.md)
+[Inicio](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Panel](../control-center/control-center.md) · [Respaldos](resultados-de-respaldo.md) · [Corte anterior](continuidad-nas-2026-12-01.md)
 
 **Corte: 3 de diciembre de 2026.** Probé tres cosas por separado: si los servicios volvían tras reiniciar Debian, qué podía hacer la batería ante un corte y cómo recibir respaldos si un cliente perdía acceso a la VPN. El NAS quedó operativo por red local, sin exponer Nextcloud ni el panel al público.
 

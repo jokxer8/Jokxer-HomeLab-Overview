@@ -1,6 +1,6 @@
 # Recuperar un NAS sin tocar producción
 
-[Inicio](README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Respaldos](resultados-de-respaldo.md)
+[Inicio](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Respaldos](resultados-de-respaldo.md)
 
 **Corte: 5 de diciembre de 2026, Santo Domingo.** R.15 cerró con limitaciones documentadas. La certificación integrada de R.16 pasó **27/27 comprobaciones** en tres sistemas; el cierre global de R.16 sigue pendiente (**15/16 fases**).
 

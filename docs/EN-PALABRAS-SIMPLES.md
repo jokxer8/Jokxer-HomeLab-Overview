@@ -1,6 +1,6 @@
 # En palabras simples · HomeLab
 
-[Inicio](README.md) · [Plan maestro](PLAN-MAESTRO.md) · [Resultados](resultados-de-respaldo.md)
+[Inicio](../README.md) · [Plan maestro](../PLAN-MAESTRO.md) · [Resultados](respaldos-y-continuidad/resultados-de-respaldo.md)
 
 ## 1. Integridad de una copia y prueba de restauración
 
@@ -15,7 +15,7 @@ En la restauración documentada de este HomeLab, la aplicación escaneó 142 arc
 
 - **¿Por qué?** Un ensayo manual no prueba que la tarea se inicie sola.
 - **¿Para qué?** Para distinguir qué produjo el trabajo y si el horario configurado realmente lo activó.
-- **¿Cómo?** Compara la hora del disparo programado con el resultado registrado y el archivo que produjo. [Ver los dos tipos de prueba](resultados-de-respaldo.md).
+- **¿Cómo?** Compara la hora del disparo programado con el resultado registrado y el archivo que produjo. [Ver los dos tipos de prueba](respaldos-y-continuidad/resultados-de-respaldo.md).
 - **¿Cuándo usarlo?** Al configurar un horario nuevo o investigar si se ejecutó un respaldo concreto.
 
 
@@ -23,14 +23,14 @@ En la restauración documentada de este HomeLab, la aplicación escaneó 142 arc
 
 - **¿Por qué?** Un dispositivo puede funcionar aunque no haya enviado una lectura reciente.
 - **¿Para qué?** Para decidir si hace falta atender un fallo o confirmar la lectura antes de actuar.
-- **¿Cómo?** Abre la [captura de demostración](control-center.md#vista-del-aplicativo). Ubica la hora de captura y compara una advertencia con un estado desconocido. La advertencia aporta una señal que puedes investigar; el estado desconocido pide comprobar la fuente y su antigüedad antes de sacar conclusiones.
+- **¿Cómo?** Abre la [captura de demostración](control-center/control-center.md#vista-del-aplicativo). Ubica la hora de captura y compara una advertencia con un estado desconocido. La advertencia aporta una señal que puedes investigar; el estado desconocido pide comprobar la fuente y su antigüedad antes de sacar conclusiones.
 - **¿Cuándo usarlo?** Cuando falte un dato en el panel o aparezca una alerta que no sabes interpretar. La captura es un ejercicio: no necesitas acceder al NAS.
 
 ## 4. Leer una tendencia con huecos
 
 - **¿Por qué?** Un intervalo sin lectura no dice si el valor fue alto, bajo o cero.
 - **¿Para qué?** Para distinguir cobertura de comportamiento: el gráfico puede representar bien los datos que sí recibió sin contar toda la historia.
-- **¿Cómo?** Imagina que pides 24 horas y solo hay 36 de 288 bloques de cinco minutos con datos. Describe la tendencia solo dentro de los bloques observados y anota que el resto está sin evaluar. [Ver cómo se agrupan las lecturas](control-center.md#cómo-se-lee-el-histórico).
+- **¿Cómo?** Imagina que pides 24 horas y solo hay 36 de 288 bloques de cinco minutos con datos. Describe la tendencia solo dentro de los bloques observados y anota que el resto está sin evaluar. [Ver cómo se agrupan las lecturas](control-center/control-center.md#cómo-se-lee-el-histórico).
 - **¿Cuándo usarlo?** Cuando acabas de encender un monitor, detienes la captura o eliges un período mayor que el histórico disponible.
 
 ## Cuando algo parece caído, ¿qué reviso primero?
@@ -40,4 +40,4 @@ En la restauración documentada de este HomeLab, la aplicación escaneó 142 arc
 - **¿Cómo?** Distingue aplicación, red local y acceso remoto autorizado. Anota cuál respondió y desde dónde.
 - **¿Cuándo usarlo?** Cuando dos equipos ven resultados distintos o el cliente VPN figura abierto pero no conecta.
 
-**Ejemplo:** en el [corte del 3 de diciembre](continuidad-nas-2026-12-03.md), Windows recibió copias por LAN. Eso no validó la ruta remota ni restauró los datos.
+**Ejemplo:** en el [corte del 3 de diciembre](respaldos-y-continuidad/continuidad-nas-2026-12-03.md), Windows recibió copias por LAN. Eso no validó la ruta remota ni restauró los datos.

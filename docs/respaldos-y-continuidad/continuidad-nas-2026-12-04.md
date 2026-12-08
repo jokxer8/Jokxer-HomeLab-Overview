@@ -1,6 +1,6 @@
 # Continuidad del NAS · dos rutas y un despliegue detenido a tiempo
 
-[Inicio](README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Aplicativo](control-center.md) · [Caso anterior](continuidad-nas-2026-12-03.md)
+[Inicio](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Aplicativo](../control-center/control-center.md) · [Caso anterior](continuidad-nas-2026-12-03.md)
 
 **Corte: 4 de diciembre de 2026.** El NAS siguió disponible por red local en las pruebas del corte. El centro de control respondió por conexión privada y la API permaneció en modo de solo lectura. Este es un caso de verificación y protección, no un anuncio de despliegue.
 

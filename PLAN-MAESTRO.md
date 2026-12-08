@@ -14,6 +14,10 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 
 **Corte visual y operativo del 07/12/2026:** [Control Center](control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) pasó del diseño anterior a la identidad V2. [File Transfer](jokxer-file-transfer.md) documenta las versiones claro V5 y oscuro V7, los tres favicons y una descarga autenticada externa verificada por SHA-256. La descarga completa del enlace sin sesión sigue sin certificar. No cambia el cierre de R.16.
 
+## Decisión transversal · Control Center
+
+**Nuevo enfoque:** Control Center será la aplicación principal de desarrollo propio. Integrará estados, alertas y evidencia de servicios independientes mediante API y colectores, sin reemplazar sus interfaces ni ampliar los permisos del panel. [Arquitectura conceptual y alcance](enfoque-control-center.md). Se conservan la distribución Debian/AnduinOS y la distinción entre servicios operativos, integración comprobada y módulos previstos.
+
 ## Historia y decisiones por fase
 
 | Fase | Qué hice | Qué queda abierto |

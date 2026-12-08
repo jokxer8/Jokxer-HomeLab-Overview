@@ -15,6 +15,12 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 
 </div>
 
+## Nuevo enfoque · Control Center como núcleo de supervisión
+
+[![Arquitectura conceptual de Control Center y los servicios del HomeLab](assets/diagramas/control-center-arquitectura-conceptual.svg)](enfoque-control-center.md)
+
+**Nuevo enfoque:** Control Center será la aplicación principal de desarrollo propio. Integrará estados, alertas y evidencia de servicios independientes mediante API y colectores, sin reemplazar sus interfaces ni ampliar los permisos del panel. [Ver la decisión, los servicios en uso y la hoja de ruta](enfoque-control-center.md).
+
 ## Identidad visual y transferencia · 7 de diciembre de 2026
 
 [Ver los diseños originales y las reseñas de las tres aplicaciones](tres-identidades-jokxer.md).

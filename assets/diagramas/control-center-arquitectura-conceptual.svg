@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="title desc">
+<title id="title">Jokxer NAS Control Center: una consola, servicios independientes</title>
+<desc id="desc">Aplicación propia de supervisión conectada por API y colectores a servicios independientes. Nextcloud y File Transfer están en uso, sin que eso certifique su integración completa. Los módulos Media Center, Document Center, Bases de datos, Game Library, DNS Shield y Security Center son parte de la hoja de ruta.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#151922"/><stop offset="1" stop-color="#090c12"/></linearGradient>
+  <linearGradient id="gold" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f5d98a"/><stop offset="1" stop-color="#ae7529"/></linearGradient>
+  <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#34415b" stroke-opacity=".26"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="698" rx="29" fill="url(#bg)" stroke="#39435a" stroke-width="2"/>
+<rect x="18" y="18" width="1164" height="664" rx="21" fill="url(#grid)"/>
+<g font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+<path d="M42 50h28" stroke="#e9b85e" stroke-width="4" stroke-linecap="round"/>
+<text x="84" y="56" font-size="17" font-weight="700" letter-spacing="2.2" fill="#edc674">JOKXER HOMELAB / DECISIÓN DE ARQUITECTURA</text>
+<text x="42" y="113" fill="#f5f7fb" font-weight="800" font-size="49">Una consola, servicios independientes</text>
+<text x="44" y="153" fill="#b7c3d7" font-size="22">Control Center amplía su función: del estado del NAS a la supervisión del ecosistema.</text>
+<rect x="42" y="194" width="352" height="425" rx="22" fill="#141923" stroke="#e0a84d" stroke-width="2"/>
+<rect x="65" y="219" width="60" height="60" rx="15" fill="url(#gold)"/>
+<text x="95" y="261" text-anchor="middle" font-weight="900" font-size="38" fill="#231507">J</text>
+<text x="144" y="245" fill="#eac579" font-size="14" letter-spacing="1.2" font-weight="700">DESARROLLO PROPIO</text>
+<text x="144" y="270" fill="#f4f7fa" font-size="25" font-weight="800">Control Center</text>
+<path d="M64 304h308" stroke="#424051"/>
+<text x="67" y="341" fill="#fff3da" font-weight="700" font-size="21">Lo que centraliza</text>
+<g font-size="20" fill="#d6deec">
+<text x="85" y="381">Monitorización</text><text x="85" y="418">Seguridad</text><text x="85" y="455">Integración</text><text x="85" y="492">Alertas</text>
+</g><g fill="#e9b85e"><circle cx="71" cy="374" r="4"/><circle cx="71" cy="411" r="4"/><circle cx="71" cy="448" r="4"/><circle cx="71" cy="485" r="4"/></g>
+<rect x="64" y="535" width="307" height="57" rx="12" fill="#251f18" stroke="#705a39"/>
+<text x="82" y="560" fill="#f0ce8e" font-size="16" font-weight="700">API · COLECTORES</text>
+<text x="82" y="580" fill="#d9cdb7" font-size="14">Comunicación autenticada y controlada</text>
+<path d="M394 403h51" stroke="#e9b85e" stroke-width="2" stroke-dasharray="5 5"/><path d="m444 397 8 6-8 6" fill="none" stroke="#e9b85e" stroke-width="2"/>
+<rect x="461" y="194" width="696" height="425" rx="22" fill="#121923" stroke="#425472"/>
+<text x="488" y="240" fill="#eff5ff" font-weight="750" font-size="25">Servicios especializados</text>
+<text x="488" y="266" fill="#b7c3d7" font-size="16">Software abierto personalizado · Cada servicio conserva su función</text>
+<text x="488" y="307" fill="#8ee2bd" font-weight="750" font-size="15" letter-spacing="1.2">EN USO · NO IMPLICA INTEGRACIÓN COMPLETA</text>
+<g fill="#173029" stroke="#36775d"><rect x="488" y="324" width="311" height="47" rx="10"/><rect x="817" y="324" width="311" height="47" rx="10"/></g>
+<g fill="#e0fff0" font-size="19" font-weight="700"><text x="507" y="354">Nextcloud</text><text x="836" y="354">File Transfer</text></g>
+<path d="M488 398h640" stroke="#35445a"/>
+<text x="488" y="430" fill="#afc4f0" font-weight="750" font-size="15" letter-spacing="1.2">HOJA DE RUTA · INTEGRACIÓN POR ETAPAS</text>
+<g fill="#1a2536" stroke="#4a6084">
+<rect x="488" y="448" width="203" height="48" rx="9"/><rect x="706" y="448" width="203" height="48" rx="9"/><rect x="924" y="448" width="204" height="48" rx="9"/>
+<rect x="488" y="512" width="203" height="48" rx="9"/><rect x="706" y="512" width="203" height="48" rx="9"/><rect x="924" y="512" width="204" height="48" rx="9"/>
+</g><g fill="#dce7f9" font-size="18" font-weight="650">
+<text x="504" y="478">Media Center</text><text x="722" y="478">Document Center</text><text x="940" y="478">Bases de datos</text>
+<text x="504" y="542">Game Library</text><text x="722" y="542">DNS Shield</text><text x="940" y="542">Security Center</text></g>
+<text x="488" y="592" fill="#b7c3d7" font-size="15">No representa equipos, rutas de red ni funciones ya desplegadas.</text>
+<path d="M42 647h1115" stroke="#48546a"/>
+<text x="42" y="674" fill="#b7c3d7" font-size="15" font-weight="600">ARQUITECTURA CONCEPTUAL</text><text x="1157" y="674" text-anchor="end" fill="#d8bd82" font-size="15" font-weight="600">JOKXER NAS / CONTROL CENTER</text>
+</g></svg>

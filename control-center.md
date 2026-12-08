@@ -2,6 +2,10 @@
 
 [Inicio](README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Respaldos](resultados-de-respaldo.md) · [Hosting](hosting-web.md)
 
+## Nuevo enfoque de arquitectura
+
+**Nuevo enfoque:** Control Center será la aplicación principal de desarrollo propio. Integrará estados, alertas y evidencia de servicios independientes mediante API y colectores, sin reemplazar sus interfaces ni ampliar los permisos del panel. [Ver el mapa de servicios y el alcance aprobado](enfoque-control-center.md). El panel actual sigue siendo privado y de solo lectura.
+
 ## Reseña: de un tablero de estado a una consola de diagnóstico
 
 [Ver los tres diseños originales](tres-identidades-jokxer.md).

@@ -2,62 +2,68 @@
 
 [Inicio de HomeLab](../../README.md) · [Perfil de Kelvin](https://github.com/jokxer8)
 
-El portafolio y los cuatro servicios de HomeLab comparten la J, pero cada uno tiene su propia paleta. Aquí puedes ver los iconos y las interfaces sin confundir un recurso gráfico con una captura de la instalación.
+La J conecta el portafolio con los cuatro servicios de HomeLab. Cada aplicación conserva su propia paleta y se presenta con el mismo formato: símbolo, función, identidad y una captura real de la interfaz.
 
-## Primer registro de pestañas
-
-![Captura real de tres pestañas: Jokxer.dev, NAS Control Center y Jokxer File Transfer](../../assets/identidad/favicon-en-pestanas.png)
-
-*Registro anterior a la incorporación de Cloud y Database Center: portafolio, centro de control y transferencia de archivos.*
+[Portafolio](#jokxerdev) · [Control Center](#nas-control-center) · [File Transfer](#jokxer-file-transfer-sftp) · [Cloud](#jokxer-cloud) · [Database Center](#jokxer-database-center)
 
 ## Jokxer.dev
 
-[<img src="https://raw.githubusercontent.com/jokxer8/Jokxer-Portfolio-Showcase/main/assets/identidad/favicon-jokxer.png" width="104" alt="J ornamental ámbar sobre negro">](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/assets/identidad/favicon-jokxer.png)
+[<img src="https://raw.githubusercontent.com/jokxer8/Jokxer-Portfolio-Showcase/main/assets/identidad/favicon-jokxer.png" width="96" alt="J ornamental ámbar sobre negro">](https://raw.githubusercontent.com/jokxer8/Jokxer-Portfolio-Showcase/main/assets/identidad/favicon-jokxer.png)
 
-La J ámbar se mantiene aunque cambie el color de cada sección.
+**Función:** Portafolio personal, profesional y gamer.  
+**Identidad:** La J ámbar sobre negro se mantiene mientras cambia el color de cada sección.
 
-[![Portada Personal: retrato, presentación y navegación superior](https://raw.githubusercontent.com/jokxer8/Jokxer-Portfolio-Showcase/main/assets/identidad/jokxer-dev-vista-personal.png)](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/assets/identidad/jokxer-dev-vista-personal.png)
+[<img src="https://raw.githubusercontent.com/jokxer8/Jokxer-Portfolio-Showcase/main/assets/identidad/jokxer-dev-vista-personal.png" width="850" alt="Portada Personal con retrato, presentación y navegación superior">](https://raw.githubusercontent.com/jokxer8/Jokxer-Portfolio-Showcase/main/assets/identidad/jokxer-dev-vista-personal.png)
 
-[Ver la reseña y la evolución del diseño](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/docs/sitio-web.md#la-portada-y-su-marca-en-el-navegador)
+**Vista:** Portada Personal del sitio.  
+[Ver la reseña y la evolución del diseño](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/docs/sitio-web.md#la-portada-y-su-marca-en-el-navegador).
 
 ## NAS Control Center
 
-[<img src="../../assets/identidad/emblema-control-center-v2.png" width="104" alt="J blanca con servidores y marco dorado">](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/assets/identidad/emblema-control-center-v2.png)
+[<img src="../../assets/identidad/emblema-control-center-v2.png" width="96" alt="J blanca con servidores y marco dorado">](../../assets/identidad/emblema-control-center-v2.png)
 
-El marco dorado y los servidores identifican el panel de supervisión. Los indicadores son del 7 de diciembre de 2026, no datos en vivo.
+**Función:** Supervisar servicios, almacenamiento y respaldos del NAS.  
+**Identidad:** Marco dorado y servidores estilizados sobre una interfaz oscura.
 
-[![Panel general del NAS con la marca V2, la navegación lateral y las tarjetas de supervisión](../../assets/control-center/panel-general-v2-2026-12-07.png)](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/assets/control-center/panel-general-v2-2026-12-07.png)
+[<img src="../../assets/control-center/panel-general-v2-2026-12-07.png" width="850" alt="Panel general del NAS con navegación lateral y tarjetas de supervisión">](../../assets/control-center/panel-general-v2-2026-12-07.png)
 
-[Ver la reseña y la evolución del diseño](../control-center/control-center.md#identidad-visual-v2--7-de-diciembre-de-2026)
+**Vista:** Panel general; los indicadores corresponden al 7 de diciembre de 2026.  
+[Ver la reseña y la evolución del diseño](../control-center/control-center.md#identidad-visual-v2--7-de-diciembre-de-2026).
 
 ## Jokxer File Transfer (SFTP)
 
-[<img src="../../assets/identidad/favicon-file-transfer-colaboradores.png" width="104" alt="J turquesa con carpeta, flechas y figuras de colaboradores">](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/assets/identidad/favicon-file-transfer-colaboradores.png)
+[<img src="../../assets/identidad/favicon-file-transfer-colaboradores.png" width="96" alt="J turquesa con carpeta y flechas de transferencia">](../../assets/identidad/favicon-file-transfer-colaboradores.png)
 
-El icono turquesa corresponde a Colaboradores. En la captura se ve el acceso del Gestor y su variante esmeralda, sin iniciar sesión.
+**Función:** Organizar y transferir archivos mediante accesos por rol.  
+**Identidad:** La carpeta y las flechas identifican el servicio; el icono mostrado es el turquesa de Colaboradores.
 
-[![Acceso del Gestor con fondo verde oscuro y un formulario vacío](../../assets/identidad/file-transfer-acceso-gestor.png)](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/assets/identidad/file-transfer-acceso-gestor.png)
+[<img src="../../assets/identidad/file-transfer-acceso-gestor.png" width="850" alt="Pantalla de acceso del Gestor en dos paneles con acento esmeralda">](../../assets/identidad/file-transfer-acceso-gestor.png)
 
-[Ver la reseña y la evolución del diseño](../infraestructura/jokxer-file-transfer.md#del-acceso-predeterminado-a-una-pantalla-propia)
+**Vista:** Pantalla de acceso del Gestor, en esmeralda y sin iniciar sesión.  
+[Ver la reseña y la evolución del diseño](../infraestructura/jokxer-file-transfer.md#del-acceso-predeterminado-a-una-pantalla-propia).
 
 ## Jokxer Cloud
 
-[<img src="../../assets/identidad/cloud/favicon.png" width="96" alt="Favicon verde de Jokxer Cloud">](../../assets/identidad/cloud/favicon.png) · [Logotipo original](../../assets/identidad/cloud/logotipo.png)
+[<img src="../../assets/identidad/cloud/favicon.png" width="96" alt="J verde dentro de una nube">](../../assets/identidad/cloud/favicon.png)
 
-La nube privada usa una J verde dentro de una nube. Su pantalla de archivos combina tonos oscuros, acentos verdes y una bienvenida en español.
+**Función:** Guardar, organizar y sincronizar archivos en la nube privada.  
+**Identidad:** La J está enmarcada por una nube; el verde destaca sobre un fondo azul oscuro.
 
-[![Cabecera, navegación y bienvenida de Jokxer Cloud](../../assets/identidad/cloud/bienvenida.png)](../../assets/identidad/cloud/bienvenida.png)
+[<img src="../../assets/identidad/cloud/pantalla-acceso.webp" width="850" alt="Pantalla completa de acceso a Jokxer Cloud, con fondo azul y verde y formulario centrado">](../../assets/identidad/cloud/pantalla-acceso.webp)
 
-*Captura real recortada: solo se muestra la bienvenida, sin la lista de archivos ni el perfil de la cuenta.* [Ver evolución de Jokxer Cloud](../infraestructura/jokxer-cloud.md).
+**Vista:** Pantalla completa de acceso a Nextcloud, con el formulario en español y los campos vacíos.  
+[Ver la reseña y la evolución del diseño](../infraestructura/jokxer-cloud.md).
 
 ## Jokxer Database Center
 
-[<img src="../../assets/identidad/database-center/logo-compacto.svg" width="85" alt="J blanca sobre un cilindro carmesí y grafito">](../../assets/identidad/database-center/logo-compacto.svg) · [Logotipo para fondo claro](../../assets/identidad/database-center/product-logo-light.svg)
+[<img src="../../assets/identidad/database-center/logo-compacto.svg" width="96" alt="J blanca sobre un cilindro carmesí y grafito">](../../assets/identidad/database-center/logo-compacto.svg)
 
-**Crimson Graphite v1.1** combina carmesí, blanco y grafito. Su formulario de acceso aprobado conserva la atribución a CloudBeaver y presenta los campos en español.
+**Función:** Administrar PostgreSQL y MariaDB desde una consola privada.  
+**Identidad:** Crimson Graphite v1.1 combina carmesí, grafito y blanco; el cilindro representa el almacenamiento de datos.
 
-[<img src="../../assets/identidad/database-center/acceso-v1-1.png" width="340" alt="Formulario de acceso de Database Center, centrado y con los campos vacíos">](../../assets/identidad/database-center/acceso-v1-1.png)
+[<img src="../../assets/identidad/database-center/pantalla-acceso.webp" width="850" alt="Pantalla completa de Database Center con formulario carmesí centrado y campos vacíos">](../../assets/identidad/database-center/pantalla-acceso.webp)
 
-[Vista de inicio de la consola](../../assets/identidad/database-center/inicio.png), recortada para no mostrar la cuenta ni el árbol de conexiones. [Ver la reseña de Crimson Graphite](crimson-graphite.md).
+**Vista:** Pantalla completa de acceso de CloudBeaver, con el formulario en español y los campos vacíos.  
+[Ver la reseña y la evolución del diseño](crimson-graphite.md).
 
-Los perfiles autenticados y las capturas completas con datos de la cuenta no forman parte de la galería pública.
+[Registro inicial de pestañas](../../assets/identidad/favicon-en-pestanas.png) · [Volver al inicio de la galería](#cinco-aplicaciones-cinco-identidades)

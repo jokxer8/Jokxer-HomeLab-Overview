@@ -8,7 +8,60 @@
 
 Reutilizar equipos para aprender a operar una nube privada, recuperar datos y alojar proyectos web pequeños. Debian atiende almacenamiento y servicios ligeros; otro equipo con AnduinOS se reserva para juegos, virtualización, IA local y multimedia intensiva. La documentación pública explica el método sin exponer accesos ni configuraciones privadas.
 
+## Actualización autorizada · 9 de diciembre de 2026
+
+### Arquitectura y alcance
+
+Todos los nuevos servicios del HomeLab se autoalojarán exclusivamente en las dos laptops disponibles: NAS Debian 13 para almacenamiento y servicios centrales, y AnduinOS para procesamiento, cargas intensivas y supervisión independiente. No se contratará alojamiento externo para Sentinel ni se adquirirán equipos o suscripciones adicionales. Se conserva la distribución física SSD/LVM existente. Control Center sigue siendo la aplicación propia central, con integraciones de lectura, identidad Jokxer, licencias respetadas y evidencias verificables.
+
+### Inventario e integración de dispositivos
+
+| Equipo | Función prevista | Estado |
+|---|---|---|
+| NAS Debian 13 | Datos, nube, hosting, bases de datos, DNS, documentos, catálogo de juegos, cámaras y Observer | Operativo; expansión pendiente |
+| AnduinOS | Multimedia, juegos, virtualización, IA local, Sentinel y Pulse | Plataforma existente; servicios previstos |
+| iPhone 13 mini | Acceso remoto, nube, documentos y notificaciones | Modelo confirmado; integración pendiente |
+| Samsung Galaxy Note9 | PhoneBox, panel táctil y controles rápidos | Modelo confirmado; integración pendiente |
+| iPad | Administración portátil, documentos, multimedia y supervisión | Modelo, generación y sistema pendientes de inventario |
+| Amazon Fire Tablet | Panel fijo doméstico, cámaras y acceso rápido | Modelo, generación y sistema pendientes de inventario |
+
+Los usos móviles son propuestas aprobadas para evaluación, no pruebas de compatibilidad. Se preservará el funcionamiento habitual de los dispositivos. No se publicarán identificadores, números de serie ni datos de acceso.
+
+### Secuencia vigente (sin reordenar las fases anteriores)
+
+| Orden de ejecución pendiente | Servicio | Plataforma / tecnología |
+|---:|---|---|
+| 1 | Jokxer DNS Shield (fase actual) | Debian / AdGuard Home |
+| 2 | Jokxer Media Center | AnduinOS / Jellyfin; archivos en NAS |
+| 3 | Jokxer Document Center | Debian / Paperless-ngx |
+| 4 | Sistema de cámaras | NAS; inventario y aislamiento previos |
+| 5 | Jokxer Game Library | Debian / RomM |
+| 6 | PhoneBox | Note9 como cliente; servicio en infraestructura propia |
+| 7 | Integración del ecosistema móvil | iPad, Fire, iPhone 13 mini y Note9 |
+| 8 | Jokxer Sentinel | AnduinOS / Healthchecks autoalojado |
+| 9 | Jokxer Pulse | AnduinOS / Uptime Kuma |
+| 10 | Jokxer Observer | Debian / ChangeDetection.io |
+| 11 | Consolidación integral | Ambos servidores y clientes |
+
+Esta tabla expresa el orden de trabajo restante, no una renumeración de las fases existentes. Los pendientes de recuperación, seguridad, documentación y supervisión siguen siendo transversales; no bloquean por defecto la expansión autorizada. Cada servicio tendrá evaluación de recursos, aislamiento, respaldo, reversión y validación antes de ampliar su uso.
+
+### Ampliación aprobada
+
+- **Sentinel:** detectar ausencia de señales de tareas programadas; éxito únicamente después de las verificaciones correspondientes. Identidad preliminar: azul negro `#101820`, dorado `#D5B46C`, blanco `#F3F3F3`.
+- **Pulse:** comprobar disponibilidad desde AnduinOS; no equivale a supervisión desde Internet. Identidad preliminar: azul oscuro `#111A24`, cian `#39D5E6`, gris claro `#E7ECEF`.
+- **Observer:** seguimiento espaciado de cambios en fuentes públicas, inicialmente sin navegador pesado. Identidad preliminar: verde oscuro `#152520`, ámbar `#D7A55B`, blanco cálido `#F5F1E8`.
+
+Los tres están aprobados, no desplegados. Sentinel y Pulse dependen de que AnduinOS esté disponible; un fallo eléctrico común puede dejar ambos servidores sin supervisión. No se sustituye una restauración por una señal de éxito. La identidad definitiva y presupuestos se validarán al implementar cada servicio.
+
+### Corte operativo del 9 de diciembre
+
+Database Center: cierre operativo con PostgreSQL y MariaDB, restauraciones lógicas aisladas de ambos motores, respaldo automático observado, CloudBeaver Crimson Graphite v1.1 y acceso HTTPS privado. Control Center integra la vista de bases de datos y clasificación diferenciada de alertas; seis de seis recursos desplegados se verificaron por HTTPS. El colector reportó estado disponible, sin incidencias, y temporizador activo. La comprobación remota de Database Center es evidencia histórica manual, no monitorización continua. Jokxer Cloud cuenta con dominio HTTPS propio; el usuario confirmó acceso remoto a los cinco portales privados.
+
+Pendientes conservados: restauración de CloudBeaver, comprobación específica de la pantalla de Database Center, persistencia de las nuevas configuraciones Nginx tras reinicio, conmutación LAN/Tailscale y seguimiento de ciclos de respaldo. No se declara cerrado R.16 por este corte. Los cortes anteriores se conservan como antecedentes.
+
 ## Estado actual
+
+> Los cortes siguientes son antecedentes históricos; prevalece la actualización autorizada del 9 de diciembre de 2026.
 
 **Corte del 8 de diciembre de 2026 (Santo Domingo).** File Transfer cerró la integración de lectura y su respaldo de infraestructura; queda observar los ciclos por horario. Jokxer Cloud opera con UI v2.3; falta confirmar los recursos de marca en una copia programada. Database Center conectó ambos motores y obtuvo aprobación del acceso Crimson Graphite v1.1. Se mantienen pendientes la consolidación del paquete gráfico, la recuperación de ambos motores y la integración con Control Center. Este avance no cierra R.16.
 

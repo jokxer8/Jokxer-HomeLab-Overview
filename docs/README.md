@@ -7,4 +7,4 @@
 | [Control Center](control-center/README.md) | Qué hace el panel, el enfoque de integración y la identidad V2. |
 | [Infraestructura y servicios](infraestructura/README.md) | Cómo se organiza el NAS y qué funciones cumplen sus servicios. |
 | [Respaldos y continuidad](respaldos-y-continuidad/README.md) | Resultados de recuperación y registros en orden del más reciente al más antiguo. |
-| [Diseño e interfaces](diseno/README.md) | Favicons originales y capturas reales de los tres proyectos, reunidos en una galería. |
+| [Diseño e interfaces](diseno/README.md) | Favicons originales y capturas reales de las cinco aplicaciones, reunidos en una galería. |

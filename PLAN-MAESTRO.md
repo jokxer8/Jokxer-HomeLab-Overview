@@ -10,6 +10,10 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 
 ## Estado actual
 
+**Corte del 8 de diciembre de 2026 (Santo Domingo).** File Transfer cerró la integración de lectura y su respaldo de infraestructura; queda observar los ciclos por horario. Jokxer Cloud opera con UI v2.3; falta confirmar los recursos de marca en una copia programada. Database Center conectó ambos motores y obtuvo aprobación del acceso Crimson Graphite v1.1. Se mantienen pendientes la consolidación del paquete gráfico, la recuperación de ambos motores y la integración con Control Center. Este avance no cierra R.16.
+
+[File Transfer](docs/respaldos-y-continuidad/file-transfer-respaldo-y-telemetria.md) · [Jokxer Cloud](docs/infraestructura/jokxer-cloud.md) · [Database Center](docs/infraestructura/jokxer-database-center.md).
+
 **Corte del 05/12/2026:** cerraron **15/16 fases**. Control Center, Nextcloud y Hosting pasaron un ensayo integrado de recuperación. File Transfer tenía un portal HTTPS visible; aún no se habían probado la autenticación y la descarga externas. [Pruebas de recuperación](docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md) · [File Transfer](docs/infraestructura/jokxer-file-transfer.md). Se actualiza el estado observado, no las fases ni el alcance.
 
 **Corte visual y operativo del 07/12/2026:** [Control Center](docs/control-center/control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) pasó del diseño anterior a la identidad V2. [File Transfer](docs/infraestructura/jokxer-file-transfer.md) documenta las versiones claro V5 y oscuro V7, los tres favicons y una descarga autenticada externa verificada por SHA-256. La descarga completa del enlace sin sesión sigue sin certificar. No cambia el cierre de R.16.

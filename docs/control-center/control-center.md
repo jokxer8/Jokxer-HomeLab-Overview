@@ -8,7 +8,7 @@
 
 ## Reseña: de un tablero de estado a una consola de diagnóstico
 
-[Ver los tres diseños originales](../diseno/tres-identidades-jokxer.md).
+[Ver la galería de identidades](../diseno/identidades-jokxer.md).
 
 El punto de partida fue un tablero para ver si el NAS respondía. Construí la interfaz en React, TypeScript y Vite, con gráficas en Recharts; una API de solo lectura alimenta el panel y SQLite conserva el historial. El salto más importante fue pasar de **ver un estado** a poder explicar si se trata de una falla, de un dato no evaluable o de un cambio que solo se aprecia en el histórico. El panel no administra ni modifica el servidor.
 

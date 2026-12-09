@@ -2,9 +2,9 @@
 
 [Índice documental](../README.md) · [Inicio del repositorio](../../README.md)
 
-Favicons originales y capturas reales de los tres proyectos, reunidos en una galería.
+Favicons originales y capturas reales de las cinco aplicaciones, reunidos en una galería.
 
-- [Galería de las tres aplicaciones](tres-identidades-jokxer.md)
+- [Galería de las cinco aplicaciones](identidades-jokxer.md)
 
 - [Línea visual de HomeLab](linea-visual-homelab.md): cuatro servicios y sus decisiones de diseño.
 - [Crimson Graphite](crimson-graphite.md): paleta, lámina, favicon y variantes del logotipo de Database Center.

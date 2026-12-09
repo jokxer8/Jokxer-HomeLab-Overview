@@ -13,4 +13,4 @@ Jokxer Database Center permite administrar PostgreSQL y MariaDB desde [CloudBeav
 
 **Qué se corrigió.** La primera comprobación visual pedía el archivo de estilos por HTTP y recibía una redirección, no el CSS esperado. El intento se revirtió. Se verificó el despliegue por HTTPS y se compararon los archivos servidos con los originales del paquete, sin relajar la política de transporte.
 
-**Siguiente comprobación:** persistencia de la conexión guardada tras cerrar sesión, aislamiento de futuras cuentas por proyecto, respaldo y restauración funcional de ambos motores. La integración de su telemetría con Control Center y la revisión visual v1.1 no se dan por hechas.
+**Siguiente comprobación:** persistencia de la conexión guardada tras cerrar sesión, aislamiento de futuras cuentas por proyecto, respaldo y restauración funcional de ambos motores. La integración de su telemetría con Control Center no se da por hecha. La identidad [Crimson Graphite v1.1](../diseno/crimson-graphite.md) fue aprobada en la pantalla de acceso; eso no certifica las pruebas funcionales pendientes.

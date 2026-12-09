@@ -14,3 +14,5 @@ Jokxer Cloud es la nube privada de HomeLab. [Nextcloud](https://docs.nextcloud.c
 El corte operativo del 8 de diciembre confirmó Nextcloud 34.0.6 en servicio. Queda por comprobar el contenido de una generación programada que incluya los nuevos recursos y revisar visualmente los últimos ajustes de cabecera y bienvenida. **UI v2.3** identifica la personalización, no una versión de Nextcloud.
 
 **Qué me dejó el incidente del CSS:** comprobar primero que el archivo se puede leer y no está vacío, y conservar la última versión funcional antes de aplicar un cambio visual.
+
+[Ver el logotipo, el favicon y la bienvenida de Jokxer Cloud](../diseno/identidades-jokxer.md#jokxer-cloud).

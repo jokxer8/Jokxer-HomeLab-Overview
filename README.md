@@ -25,7 +25,7 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 |---|---|---|
 | [Jokxer File Transfer](docs/respaldos-y-continuidad/file-transfer-respaldo-y-telemetria.md) | Respaldo de infraestructura verificado en dos ubicaciones e integración de solo lectura en Control Center. 9/9 colectores disponibles en el corte. | Observar los primeros ciclos naturales, completar la integridad progresiva y validar una copia independiente del contenido masivo. Retención efectiva y purga deshabilitadas. |
 | [Jokxer Cloud](docs/infraestructura/jokxer-cloud.md) | Nextcloud operativo con UI v2.3 y recursos propios incorporados al mecanismo de copia. | Confirmar el contenido de la primera copia programada con los nuevos recursos y revisar los últimos cambios visuales. |
-| [Jokxer Database Center](docs/infraestructura/jokxer-database-center.md) | PostgreSQL y MariaDB conectados desde CloudBeaver; nueva identidad Crimson Graphite v1.0 aplicada parcialmente. | Verificar persistencia de conexión, recuperación de los motores, integración con el panel y revisión visual v1.1. |
+| [Jokxer Database Center](docs/infraestructura/jokxer-database-center.md) | PostgreSQL y MariaDB conectados desde CloudBeaver; acceso Crimson Graphite v1.1 aprobado. | Verificar persistencia de conexión, recuperación de los motores, integración con el panel y consolidación del paquete gráfico. |
 
 [Línea gráfica y decisiones de diseño](docs/diseno/linea-visual-homelab.md) · [Plan Maestro](PLAN-MAESTRO.md). Estos avances no cierran el plan de recuperación general R.16.
 
@@ -37,7 +37,7 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 
 ## Identidad visual y transferencia · 7 de diciembre de 2026
 
-[Ver los diseños originales y las reseñas de las tres aplicaciones](docs/diseno/tres-identidades-jokxer.md).
+[Ver los diseños originales y las reseñas de las cinco aplicaciones](docs/diseno/identidades-jokxer.md).
 
 El [Control Center](docs/control-center/control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) adoptó la J con servidores en dorado. [File Transfer](docs/infraestructura/jokxer-file-transfer.md) distingue tres portales por color y ya comprobó una descarga autenticada externa de **512 MiB**. El enlace sin sesión solo quedó verificado hasta el inicio de la descarga. [Retoma la evolución de Jokxer.dev](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/docs/sitio-web.md).
 

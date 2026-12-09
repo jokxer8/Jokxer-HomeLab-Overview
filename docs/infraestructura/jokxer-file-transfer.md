@@ -4,7 +4,7 @@
 
 ## Reseña: de SFTPGo a una biblioteca con tres portales
 
-[Ver los tres diseños originales](../diseno/tres-identidades-jokxer.md).
+[Ver la galería de identidades](../diseno/identidades-jokxer.md).
 
 Jokxer File Transfer se apoya en [**SFTPGo 2.7.6**](https://github.com/drakkan/sftpgo/releases/tag/v2.7.6), ejecutado en contenedores. No reescribí su motor: adapté la interfaz, la localización y la forma de acceder a los archivos. El problema era ofrecer **una sola biblioteca**, sin duplicar archivos y sin dar a un colaborador los permisos de quien la administra.
 

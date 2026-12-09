@@ -35,18 +35,18 @@ El catálogo reúne **16 iniciativas: 3 operativas, 1 implementada, 2 en validac
 
 | Servicio | Propósito | Estado |
 |---|---|---|
-| Nube privada Nextcloud | Archivos y sincronización | 🟢 Operativo |
+| [Jokxer Cloud · Nextcloud](jokxer-cloud.md) | Archivos y sincronización | 🟢 Operativo; UI v2.3 |
 | Sistema de respaldos | Protección y recuperación | 🟢 Implementado |
 | Acceso remoto Tailscale | Conectividad privada segura | 🟢 Operativo |
 | Docker | Infraestructura de contenedores | 🟢 Operativo |
 | Hosting web multiproyecto | Alojar páginas web propias y de terceros | 🟡 Piloto validado |
 | [Primer sitio web de terceros](https://mukien.jokxer.dev/) | Portal académico alojado en el NAS | 🟡 Portada provisional publicada |
-| [Jokxer File Transfer](jokxer-file-transfer.md) | Biblioteca única; listado y descarga con permisos | 🟡 Implementado; autenticación externa pendiente |
+| [Jokxer File Transfer](jokxer-file-transfer.md) | Biblioteca única, transferencias y supervisión | 🟢 Operativo; copia masiva e historial específico pendientes |
 | Biblioteca de videojuegos | Catálogo y descarga privada | 🔵 Planificado |
 | Servidor multimedia | Películas, música y fotografías  (AnduinOS) | 🔵 Planificado |
 | Gestor de documentos | Digitalización y clasificación | 🔵 Planificado |
 | Servidores de videojuegos | Minecraft y otros juegos compatibles  (AnduinOS) | 🔵 Planificado |
-| Bases de datos | Aplicaciones y proyectos de desarrollo | 🔵 Planificado |
+| [Jokxer Database Center](jokxer-database-center.md) | PostgreSQL y MariaDB para proyectos | 🟡 Operativo en pruebas iniciales; consolidación pendiente |
 | Inteligencia artificial local | Modelos y asistentes privados  (AnduinOS) | 🔵 Planificado |
 | Máquinas virtuales | Laboratorios y experimentación  (AnduinOS) | 🔵 Planificado |
 | [Monitorización centralizada](../control-center/control-center.md) | Rendimiento, disponibilidad e historial | 🟢 Panel desplegado por HTTPS privado; ensayos de continuidad pendientes |

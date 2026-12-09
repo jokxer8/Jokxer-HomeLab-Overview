@@ -17,6 +17,18 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 
 **Encuentra lo que buscas:** [Índice por tema](docs/README.md) · [Control Center](docs/control-center/README.md) · [Infraestructura y servicios](docs/infraestructura/README.md) · [Respaldos y continuidad](docs/respaldos-y-continuidad/README.md) · [Diseño e interfaces](docs/diseno/README.md)
 
+## Corte operativo · 8 de diciembre de 2026
+
+![Resumen del avance de File Transfer, Jokxer Cloud y Database Center, con su próxima comprobación](assets/diagramas/avance-homelab-2026-12-08.svg)
+
+| Servicio | Avance comprobado | Qué falta |
+|---|---|---|
+| [Jokxer File Transfer](docs/respaldos-y-continuidad/file-transfer-respaldo-y-telemetria.md) | Respaldo de infraestructura verificado en dos ubicaciones e integración de solo lectura en Control Center. 9/9 colectores disponibles en el corte. | Observar los primeros ciclos naturales, completar la integridad progresiva y validar una copia independiente del contenido masivo. Retención efectiva y purga deshabilitadas. |
+| [Jokxer Cloud](docs/infraestructura/jokxer-cloud.md) | Nextcloud operativo con UI v2.3 y recursos propios incorporados al mecanismo de copia. | Confirmar el contenido de la primera copia programada con los nuevos recursos y revisar los últimos cambios visuales. |
+| [Jokxer Database Center](docs/infraestructura/jokxer-database-center.md) | PostgreSQL y MariaDB conectados desde CloudBeaver; nueva identidad Crimson Graphite v1.0 aplicada parcialmente. | Verificar persistencia de conexión, recuperación de los motores, integración con el panel y revisión visual v1.1. |
+
+[Línea gráfica y decisiones de diseño](docs/diseno/linea-visual-homelab.md) · [Plan Maestro](PLAN-MAESTRO.md). Estos avances no cierran el plan de recuperación general R.16.
+
 ## Nuevo enfoque · Control Center como núcleo de supervisión
 
 [![Arquitectura conceptual de Control Center y los servicios del HomeLab](assets/diagramas/control-center-arquitectura-conceptual.svg)](docs/control-center/enfoque-control-center.md)

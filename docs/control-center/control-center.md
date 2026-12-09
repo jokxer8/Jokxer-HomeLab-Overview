@@ -113,3 +113,7 @@ No se publican endpoints privados, configuraciones internas ni registros sin dep
 ## Despliegue y operación real
 
 Las pruebas y capturas anteriores describen el desarrollo. Para el despliegue, el fallo de arranque, el histórico SMART y la prueba de recuperación del backend, consulta el [corte del 30 de noviembre](../respaldos-y-continuidad/continuidad-nas-2026-11-30.md).
+
+## File Transfer integrado · 8 de diciembre de 2026
+
+Se añadió la supervisión de File Transfer sin trasladar la administración de SFTPGo al panel. La última comprobación del corte mostró **9/9 colectores disponibles** y el servicio operativo. La interfaz volvió a la presentación de unidades común del Control Center; la telemetría siguió disponible. [Pruebas y pendientes](../respaldos-y-continuidad/file-transfer-respaldo-y-telemetria.md). El histórico específico de File Transfer no está validado en ese corte.

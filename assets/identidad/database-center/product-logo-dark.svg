@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="361" height="74" viewBox="0 0 361 74">
+
+    <g transform="translate(4 4) scale(.59)">
+        
+<path d="M3 23V83C3 106 97 106 97 83V23"
+      fill="#222226" stroke="#A1A1AA" stroke-width="3"/>
+<path d="M3 45C3 68 97 68 97 45
+         M3 65C3 88 97 88 97 65"
+      fill="none" stroke="#777780" stroke-width="2"/>
+<ellipse cx="50" cy="23" rx="47" ry="20"
+         fill="#A6192E" stroke="#DC3545" stroke-width="2"/>
+<path d="M64 39H47V72Q47 90 29 90H19"
+      fill="none" stroke="#F4F4F5" stroke-width="9"
+      stroke-linejoin="miter"/>
+
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+        <text x="80" y="33"
+              font-size="29"
+              font-weight="700"
+              letter-spacing="4"
+              fill="#F4F4F5">JOKXER</text>
+        <path d="M80 40H345"
+              stroke="#A6192E" stroke-width="1.5"/>
+        <text x="80" y="59"
+              font-size="16"
+              font-weight="700"
+              letter-spacing="1.8"
+              fill="#EF6476">DATABASE CENTER</text>
+    </g>
+    
+</svg>

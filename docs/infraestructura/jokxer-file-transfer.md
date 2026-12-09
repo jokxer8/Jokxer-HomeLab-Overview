@@ -32,6 +32,10 @@ Jokxer File Transfer se apoya en [**SFTPGo 2.7.6**](https://github.com/drakkan/s
 | 7 de diciembre · Personalización y transferencia | Panel avanzado de subida activo. Una subida de **512 MiB** y la descarga autenticada externa del archivo de prueba se verificaron con SHA-256. |
 | 7 de diciembre · Enlace puntual | El enlace sin sesión abrió y el navegador inició la descarga. No apareció el panel avanzado con velocidad y tiempo restante; esta prueba no certifica la transferencia completa por esa vía. |
 
+## Cierre operativo · 8 de diciembre
+
+Se probó la recuperación de infraestructura en aislamiento y se consolidó el respaldo de la configuración, el inventario y el colector del panel. **La descarga nativa quedó como vía oficial**; se retiró el panel avanzado de descarga. La descarga autenticada de control sigue siendo evidencia válida, no una prueba de la transferencia completa con enlace sin sesión. [Respaldo, telemetría y pendientes](../respaldos-y-continuidad/file-transfer-respaldo-y-telemetria.md).
+
 ## Evidencia anterior · 5 de diciembre
 
 **Corte: 5 de diciembre de 2026, Santo Domingo.** SFTPGo se instaló sobre almacenamiento dedicado y ya se observó la pantalla de acceso del portal HTTPS. Que cargue el portal no significa que los archivos sean públicos ni que el acceso externo completo esté certificado.

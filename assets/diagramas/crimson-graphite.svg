@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 502" width="960" height="502" role="img" aria-labelledby="title desc">
+<title id="title">Crimson Graphite · Jokxer Database Center</title><desc id="desc">Lámina de identidad con variantes clara y oscura, favicon y cinco muestras de color.</desc>
+<rect width="960" height="502" rx="24" fill="#101012"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<path d="M40 42h48" stroke="#EF6476" stroke-width="5"/><text x="104" y="49" font-size="16" letter-spacing="3" fill="#D4D4D8">JOKXER HOMELAB / DISEÑO DE SERVICIOS</text>
+<text x="40" y="113" fill="#F4F4F5" font-size="49" font-weight="bold">Crimson Graphite</text>
+<text x="42" y="153" fill="#C2C2C9" font-size="20">Identidad de Database Center · Revisión 1.0</text>
+<rect x="40" y="180" width="337" height="137" rx="14" fill="#222226" stroke="#62626C"/>
+<rect x="393" y="180" width="337" height="137" rx="14" fill="#F4F4F5"/>
+<rect x="746" y="180" width="174" height="137" rx="14" fill="#222226" stroke="#62626C"/>
+<g transform="translate(63 201) scale(.81)">
+
+    <g transform="translate(4 4) scale(.59)">
+        
+<path d="M3 23V83C3 106 97 106 97 83V23"
+      fill="#222226" stroke="#A1A1AA" stroke-width="3"/>
+<path d="M3 45C3 68 97 68 97 45
+         M3 65C3 88 97 88 97 65"
+      fill="none" stroke="#777780" stroke-width="2"/>
+<ellipse cx="50" cy="23" rx="47" ry="20"
+         fill="#A6192E" stroke="#DC3545" stroke-width="2"/>
+<path d="M64 39H47V72Q47 90 29 90H19"
+      fill="none" stroke="#F4F4F5" stroke-width="9"
+      stroke-linejoin="miter"/>
+
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+        <text x="80" y="33"
+              font-size="29"
+              font-weight="700"
+              letter-spacing="4"
+              fill="#F4F4F5">JOKXER</text>
+        <path d="M80 40H345"
+              stroke="#A6192E" stroke-width="1.5"/>
+        <text x="80" y="59"
+              font-size="16"
+              font-weight="700"
+              letter-spacing="1.8"
+              fill="#EF6476">DATABASE CENTER</text>
+    </g>
+    
+</g>
+<g transform="translate(416 201) scale(.81)">
+
+    <g transform="translate(4 4) scale(.59)">
+        
+<path d="M3 23V83C3 106 97 106 97 83V23"
+      fill="#222226" stroke="#A1A1AA" stroke-width="3"/>
+<path d="M3 45C3 68 97 68 97 45
+         M3 65C3 88 97 88 97 65"
+      fill="none" stroke="#777780" stroke-width="2"/>
+<ellipse cx="50" cy="23" rx="47" ry="20"
+         fill="#A6192E" stroke="#DC3545" stroke-width="2"/>
+<path d="M64 39H47V72Q47 90 29 90H19"
+      fill="none" stroke="#F4F4F5" stroke-width="9"
+      stroke-linejoin="miter"/>
+
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+        <text x="80" y="33"
+              font-size="29"
+              font-weight="700"
+              letter-spacing="4"
+              fill="#222226">JOKXER</text>
+        <path d="M80 40H345"
+              stroke="#A6192E" stroke-width="1.5"/>
+        <text x="80" y="59"
+              font-size="16"
+              font-weight="700"
+              letter-spacing="1.8"
+              fill="#A6192E">DATABASE CENTER</text>
+    </g>
+    
+</g>
+<g transform="translate(805 193) scale(.57)">
+<path d="M3 23V83C3 106 97 106 97 83V23"
+      fill="#222226" stroke="#A1A1AA" stroke-width="3"/>
+<path d="M3 45C3 68 97 68 97 45
+         M3 65C3 88 97 88 97 65"
+      fill="none" stroke="#777780" stroke-width="2"/>
+<ellipse cx="50" cy="23" rx="47" ry="20"
+         fill="#A6192E" stroke="#DC3545" stroke-width="2"/>
+<path d="M64 39H47V72Q47 90 29 90H19"
+      fill="none" stroke="#F4F4F5" stroke-width="9"
+      stroke-linejoin="miter"/>
+</g>
+<text x="62" y="291" fill="#D4D4D8" font-size="17">Versión sobre fondo oscuro</text>
+<text x="415" y="291" fill="#38383E" font-size="17">Versión sobre fondo claro</text>
+<text x="798" y="291" fill="#D4D4D8" font-size="17">Favicon</text>
+<rect x="40" y="355" width="164" height="47" rx="8" fill="#101012" stroke="#62626C"/><text x="48" y="429" fill="#F4F4F5" font-size="17">Obsidiana</text><text x="48" y="451" fill="#B9B9C0" font-size="14">#101012</text>
+<rect x="219" y="355" width="164" height="47" rx="8" fill="#222226" stroke="#62626C"/><text x="227" y="429" fill="#F4F4F5" font-size="17">Grafito</text><text x="227" y="451" fill="#B9B9C0" font-size="14">#222226</text>
+<rect x="398" y="355" width="164" height="47" rx="8" fill="#A6192E" stroke="#62626C"/><text x="406" y="429" fill="#F4F4F5" font-size="17">Carmesí</text><text x="406" y="451" fill="#B9B9C0" font-size="14">#A6192E</text>
+<rect x="577" y="355" width="164" height="47" rx="8" fill="#DC3545" stroke="#62626C"/><text x="585" y="429" fill="#F4F4F5" font-size="17">Rubí</text><text x="585" y="451" fill="#B9B9C0" font-size="14">#DC3545</text>
+<rect x="756" y="355" width="164" height="47" rx="8" fill="#F4F4F5" stroke="#62626C"/><text x="764" y="429" fill="#F4F4F5" font-size="17">Platino</text><text x="764" y="451" fill="#B9B9C0" font-size="14">#F4F4F5</text>
+<text x="41" y="483" fill="#B9B9C0" font-size="14">Lámina de identidad · No es una captura de CloudBeaver</text>
+</g></svg>

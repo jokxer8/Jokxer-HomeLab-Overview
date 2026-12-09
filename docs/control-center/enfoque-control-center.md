@@ -17,10 +17,10 @@ La personalización seguirá respetando las licencias y la atribución de cada p
 | Servicio | Qué aporta al ecosistema | Estado de este corte |
 |---|---|---|
 | Nextcloud | Nube privada, sincronización y archivos. | En uso, con información ya visible en el panel; no implica que toda su administración esté integrada. |
-| File Transfer | Gestión y transferencia de archivos con acceso por roles. | SFTPGo en uso; este anuncio no certifica su integración completa en el panel. |
+| File Transfer | Gestión y transferencia de archivos con acceso por roles. | SFTPGo en uso. Su integración de lectura ya fue comprobada; [histórico específico pendiente](../respaldos-y-continuidad/file-transfer-respaldo-y-telemetria.md). |
 | Media Center | Biblioteca y reproducción multimedia. | En hoja de ruta. El NAS aporta el almacenamiento; AnduinOS se reserva para el procesamiento intensivo. |
 | Document Center | Clasificación, consulta y digitalización documental. | En hoja de ruta. |
-| Bases de datos | Almacenamiento para aplicaciones y proyectos. | En hoja de ruta como servicio del ecosistema; no describe las bases que ya usan servicios existentes. |
+| Bases de datos | Almacenamiento para aplicaciones y proyectos. | [Database Center](../infraestructura/jokxer-database-center.md) conecta los dos motores en su propia consola. Integración con Control Center pendiente. |
 | Game Library | Catálogo y consulta de la biblioteca de juegos. | En hoja de ruta; no equivale a servidores de juegos. |
 | DNS Shield | Filtrado DNS con excepciones para aplicaciones que lo necesiten. | En hoja de ruta. |
 | Security Center | Vista consolidada de señales de seguridad y alertas. | En hoja de ruta como módulo; no sustituye las protecciones ni las alertas existentes. |

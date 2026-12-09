@@ -28,7 +28,7 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 | Hosting ligero | Portada pública recuperada y copia inspeccionada verificada en Windows. | Observar los siguientes ciclos externos programados y probar la configuración original; ya se sirvieron dos proyectos desde la copia del 5 de diciembre en laboratorio. |
 | Control Center (monitorización) | HTTPS privado comprobado en el corte anterior; retorno del panel y del histórico confirmado tras reinicio. | Cerrar la comprobación remota desde otra red y validar el ciclo natural con una generación nueva. |
 | Energía | Apagado preventivo validado físicamente, RTC verificado con suministro externo. | No automatizar el encendido tras cortes sin una prueba física favorable. |
-| Nuevos servicios | Definí un [catálogo por estado](README.md#catálogo-de-servicios). | Priorizar y probar antes de desplegar. No se ha trasladado Jokxer.dev al NAS. |
+| Nuevos servicios | File Transfer entró en operación y se integró al panel; Database Center pasó las pruebas iniciales con dos motores. | Consolidar respaldo e integración según el [catálogo por estado](README.md#catálogo-de-servicios). Jokxer.dev no se ha trasladado al NAS. |
 
 ## Tecnologías y para qué las uso
 
@@ -41,6 +41,7 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 | SQLite (Control Center) | Guardar y consultar el histórico. Se probó primero en laboratorio y después respondió el estado del motor en el NAS; aún falta comprobar operación sostenida. |
 | React, TypeScript, Vite y Recharts | Presentar indicadores, vistas de servicios y series de tiempo en un tablero de solo lectura. |
 | systemd y SHA-256 | Programar trabajos y comprobar la integridad de los archivos de respaldo. Una copia íntegra aún debe probarse en una restauración. |
+| CloudBeaver Community, PostgreSQL y MariaDB | Administrar desde una consola privada dos motores independientes para proyectos. |
 
 ## Resultados y evidencia
 

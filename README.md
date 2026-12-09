@@ -17,7 +17,13 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 
 **Encuentra lo que buscas:** [Índice por tema](docs/README.md) · [Control Center](docs/control-center/README.md) · [Infraestructura y servicios](docs/infraestructura/README.md) · [Respaldos y continuidad](docs/respaldos-y-continuidad/README.md) · [Diseño e interfaces](docs/diseno/README.md)
 
-## Corte operativo · 8 de diciembre de 2026
+## Corte operativo · 9 de diciembre de 2026
+
+**Database Center:** se restauraron PostgreSQL y MariaDB por separado en un entorno aislado. Se observó un respaldo automático y se integraron la vista y las alertas en Control Center. **No se ha cerrado R.16:** aún falta restaurar CloudBeaver y verificar la pantalla, la persistencia tras reinicio y el cambio entre red local y Tailscale.
+
+[Ver las pruebas de Database Center](docs/infraestructura/jokxer-database-center.md#corte-operativo--9-de-diciembre-de-2026) · [Consultar el corte vigente del Plan Maestro](PLAN-MAESTRO.md#corte-operativo-del-9-de-diciembre)
+
+## Corte histórico · 8 de diciembre de 2026
 
 ![Resumen del avance de File Transfer, Jokxer Cloud y Database Center, con su próxima comprobación](assets/diagramas/avance-homelab-2026-12-08.svg)
 

@@ -4,6 +4,19 @@
 
 Jokxer Database Center permite administrar PostgreSQL y MariaDB desde [CloudBeaver Community](https://dbeaver.com/docs/cloudbeaver/). Los motores son independientes de la base de datos interna de Nextcloud. La consola no publica los motores en Internet.
 
+## Corte operativo · 9 de diciembre de 2026
+
+| Comprobación | Resultado y alcance |
+|---|---|
+| Recuperación de datos | Se completó una restauración lógica aislada de PostgreSQL y otra de MariaDB. No incluye restaurar la consola CloudBeaver. |
+| Respaldo programado | Se observó una ejecución automática. Queda comprobar la continuidad de los próximos ciclos. |
+| Integración con Control Center | Se desplegó la vista de bases de datos con alertas diferenciadas. Se verificaron 6 de 6 recursos del despliegue por HTTPS; esta prueba no sustituye la revisión de la pantalla de Database Center. |
+| Acceso privado | Se comprobó de forma manual el acceso remoto; no equivale a monitorización continua. |
+
+**Qué falta verificar:** restaurar CloudBeaver, revisar específicamente la pantalla de Database Center, comprobar que los cambios de Nginx persisten tras reiniciar y probar el cambio entre red local y Tailscale. La recuperación general R.16 sigue abierta. [Ver el corte operativo del Plan Maestro](../../PLAN-MAESTRO.md#corte-operativo-del-9-de-diciembre).
+
+## Corte histórico · 8 de diciembre de 2026
+
 | Comprobación | Resultado al 8 de diciembre de 2026 (Santo Domingo) |
 |---|---|
 | Portal administrativo privado | Respondió por HTTPS con certificado válido. |
@@ -13,4 +26,4 @@ Jokxer Database Center permite administrar PostgreSQL y MariaDB desde [CloudBeav
 
 **Qué se corrigió.** La primera comprobación visual pedía el archivo de estilos por HTTP y recibía una redirección, no el CSS esperado. El intento se revirtió. Se verificó el despliegue por HTTPS y se compararon los archivos servidos con los originales del paquete, sin relajar la política de transporte.
 
-**Siguiente comprobación:** persistencia de la conexión guardada tras cerrar sesión, aislamiento de futuras cuentas por proyecto, respaldo y restauración funcional de ambos motores. La integración de su telemetría con Control Center no se da por hecha. La identidad [Crimson Graphite v1.1](../diseno/crimson-graphite.md) fue aprobada en la pantalla de acceso; eso no certifica las pruebas funcionales pendientes.
+**Pendientes registrados en ese corte:** persistencia de la conexión guardada tras cerrar sesión, aislamiento de futuras cuentas por proyecto, respaldo y restauración funcional de ambos motores. La integración de su telemetría con Control Center no se da por hecha. La identidad [Crimson Graphite v1.1](../diseno/crimson-graphite.md) fue aprobada en la pantalla de acceso; eso no certifica las pruebas funcionales pendientes.

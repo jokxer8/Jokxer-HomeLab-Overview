@@ -49,3 +49,7 @@ Se probó la recuperación de infraestructura en aislamiento y se consolidó el 
 **Lo que aprendí del almacenamiento:** ver una carpeta no basta para confiar en ella. El montaje se corrigió sin recrear el volumen y se verificó que, si el volumen no está montado, el servicio no puede usar un directorio alternativo. La reserva nominal de **2 TB** quedó comprobada, con **13/13 controles de estabilidad**. Una descarga de prueba coincidió por SHA-256 entre Debian y Windows.
 
 **Separación de acceso:** el túnel sirve el portal de descarga, no la administración. En las comprobaciones del proxy, la pantalla de acceso respondió y las rutas administrativas probadas no quedaron disponibles por ese camino. Falta probar desde fuera la sesión autenticada, los permisos, una descarga y la trazabilidad de extremo a extremo.
+
+## Sesión del gestor · 9 de diciembre de 2026
+
+Se desplegó **Jokxer KeepAlive V2** y pasó una primera comprobación autenticada. Queda observar una sesión prolongada. Los portales de gestión y administración respondieron por HTTPS en la validación LAN posterior. [Ver el cierre](../respaldos-y-continuidad/conectividad-nas-2026-12-09.md).

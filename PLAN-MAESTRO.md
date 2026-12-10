@@ -57,7 +57,15 @@ Los tres están aprobados, no desplegados. Sentinel y Pulse dependen de que Andu
 
 Database Center: cierre operativo con PostgreSQL y MariaDB, restauraciones lógicas aisladas de ambos motores, respaldo automático observado, CloudBeaver Crimson Graphite v1.1 y acceso HTTPS privado. Control Center integra la vista de bases de datos y clasificación diferenciada de alertas; seis de seis recursos desplegados se verificaron por HTTPS. El colector reportó estado disponible, sin incidencias, y temporizador activo. La comprobación remota de Database Center es evidencia histórica manual, no monitorización continua. Jokxer Cloud cuenta con dominio HTTPS propio; el usuario confirmó acceso remoto a los cinco portales privados.
 
-Pendientes conservados: restauración de CloudBeaver, comprobación específica de la pantalla de Database Center, persistencia de las nuevas configuraciones Nginx tras reinicio, conmutación LAN/Tailscale y seguimiento de ciclos de respaldo. No se declara cerrado R.16 por este corte. Los cortes anteriores se conservan como antecedentes.
+Pendientes conservados: restauración de CloudBeaver, comprobación específica de la pantalla de Database Center, persistencia de las nuevas configuraciones Nginx tras reinicio, repetición de la prueba externa tras la limpieza y seguimiento de ciclos de respaldo. No se declara cerrado R.16 por este corte. Los cortes anteriores se conservan como antecedentes.
+
+### Cierre de jornada: conectividad privada
+
+Se recuperó el acceso por red local a Database Center y Jokxer Cloud. Los **cinco portales privados** respondieron por HTTPS desde Windows tras retirar la redirección y los accesos temporales. En casa se usa red local directa; fuera, Tailscale se activa manualmente. La ruta por Tailscale se verificó antes de la limpieza, no desde otra red física después de ella.
+
+File Transfer pasó la primera comprobación de Jokxer KeepAlive V2 para el gestor; la duración de la sesión sigue en observación. Siguen pendientes las pruebas de reinicio y la recuperación general R.16. **Punto de reanudación: DNS Shield, paso 9.1.1 (inspección del DNS existente).** No cambia el orden aprobado.
+
+[Cierre de conectividad](docs/respaldos-y-continuidad/conectividad-nas-2026-12-09.md).
 
 ## Estado actual
 

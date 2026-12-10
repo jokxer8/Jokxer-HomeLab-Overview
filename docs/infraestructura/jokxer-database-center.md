@@ -13,7 +13,9 @@ Jokxer Database Center permite administrar PostgreSQL y MariaDB desde [CloudBeav
 | Integración con Control Center | Se desplegó la vista de bases de datos con alertas diferenciadas. Se verificaron 6 de 6 recursos del despliegue por HTTPS; esta prueba no sustituye la revisión de la pantalla de Database Center. |
 | Acceso privado | Se comprobó de forma manual el acceso remoto; no equivale a monitorización continua. |
 
-**Qué falta verificar:** restaurar CloudBeaver, revisar específicamente la pantalla de Database Center, comprobar que los cambios de Nginx persisten tras reiniciar y probar el cambio entre red local y Tailscale. La recuperación general R.16 sigue abierta. [Ver el corte operativo del Plan Maestro](../../PLAN-MAESTRO.md#corte-operativo-del-9-de-diciembre).
+**Qué falta verificar:** restaurar CloudBeaver, revisar específicamente la pantalla de Database Center, comprobar que los cambios de Nginx persisten tras reiniciar y repetir la comprobación externa tras la limpieza. La recuperación general R.16 sigue abierta. [Ver el corte operativo del Plan Maestro](../../PLAN-MAESTRO.md#corte-operativo-del-9-de-diciembre).
+
+La entrada respondió por HTTPS desde Windows tras recuperar la conexión local. La ruta Tailscale se comprobó antes de la limpieza. [Cierre de conectividad](../respaldos-y-continuidad/conectividad-nas-2026-12-09.md).
 
 ## Corte histórico · 8 de diciembre de 2026
 

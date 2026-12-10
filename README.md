@@ -19,9 +19,13 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 
 ## Corte operativo · 9 de diciembre de 2026
 
-**Database Center:** se restauraron PostgreSQL y MariaDB por separado en un entorno aislado. Se observó un respaldo automático y se integraron la vista y las alertas en Control Center. **No se ha cerrado R.16:** aún falta restaurar CloudBeaver y verificar la pantalla, la persistencia tras reinicio y el cambio entre red local y Tailscale.
+Se recuperó el acceso por red local a Database Center y Jokxer Cloud. Los **cinco portales privados** respondieron por HTTPS desde Windows tras retirar la redirección y los accesos temporales. En casa se usa red local directa; fuera, Tailscale se activa manualmente. La ruta por Tailscale se verificó antes de la limpieza, no desde otra red física después de ella.
 
-[Ver las pruebas de Database Center](docs/infraestructura/jokxer-database-center.md#corte-operativo--9-de-diciembre-de-2026) · [Consultar el corte vigente del Plan Maestro](PLAN-MAESTRO.md#corte-operativo-del-9-de-diciembre)
+**Database Center:** PostgreSQL y MariaDB se restauraron por separado en un entorno aislado. Se observó un respaldo automático y la vista de bases de datos se integró en Control Center. Quedan pendientes la restauración de CloudBeaver y la validación específica de la pantalla. **File Transfer:** KeepAlive V2 pasó su comprobación inicial; la duración de la sesión sigue en observación.
+
+**Siguiente:** inspeccionar el DNS existente para Jokxer DNS Shield (9.1.1). La recuperación general R.16 sigue abierta.
+
+[Cierre de conectividad](docs/respaldos-y-continuidad/conectividad-nas-2026-12-09.md) · [Pruebas de Database Center](docs/infraestructura/jokxer-database-center.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
 ## Corte histórico · 8 de diciembre de 2026
 

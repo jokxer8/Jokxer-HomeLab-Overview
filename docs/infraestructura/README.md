@@ -10,3 +10,4 @@ Cómo se organiza el NAS y qué funciones cumplen sus servicios.
 
 - [Jokxer Cloud](jokxer-cloud.md): personalización de Nextcloud y cobertura del respaldo.
 - [Jokxer Database Center](jokxer-database-center.md): dos motores, consola privada y validaciones pendientes.
+- [Conectividad LAN y Tailscale](../respaldos-y-continuidad/conectividad-nas-2026-12-09.md): correcciones, pruebas y límites.

@@ -16,3 +16,7 @@ El corte operativo del 8 de diciembre confirmó Nextcloud 34.0.6 en servicio. Qu
 **Qué me dejó el incidente del CSS:** comprobar primero que el archivo se puede leer y no está vacío, y conservar la última versión funcional antes de aplicar un cambio visual.
 
 [Ver el logotipo, el favicon y la bienvenida de Jokxer Cloud](../diseno/identidades-jokxer.md#jokxer-cloud).
+
+## Conectividad · 9 de diciembre de 2026
+
+Se recuperó el acceso directo en la red doméstica. La prueba final desde Windows devolvió 302 con TLS válido; confirmó la entrada web, no la sincronización. La ruta Tailscale se comprobó antes de la limpieza. [Ver pruebas y alcance](../respaldos-y-continuidad/conectividad-nas-2026-12-09.md).

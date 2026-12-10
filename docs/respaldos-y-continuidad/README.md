@@ -4,6 +4,7 @@
 
 Resultados de recuperación y registros en orden del más reciente al más antiguo.
 
+- [9 dic · Cierre de la conectividad privada](conectividad-nas-2026-12-09.md)
 - [Resultados de respaldo](resultados-de-respaldo.md)
 - [5 dic · Recuperación aislada](recuperacion-nas-2026-12-05.md)
 - [4 dic · Protección del despliegue](continuidad-nas-2026-12-04.md)

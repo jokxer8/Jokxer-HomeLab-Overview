@@ -4,6 +4,7 @@
 
 Resultados de recuperación y registros en orden del más reciente al más antiguo.
 
+- [10 dic · DNS Shield y prueba de continuidad del DNS](../infraestructura/jokxer-dns-shield.md) (no cierra el plan de recuperación R.16).
 - [9 dic · Cierre de la conectividad privada](conectividad-nas-2026-12-09.md)
 - [Resultados de respaldo](resultados-de-respaldo.md)
 - [5 dic · Recuperación aislada](recuperacion-nas-2026-12-05.md)

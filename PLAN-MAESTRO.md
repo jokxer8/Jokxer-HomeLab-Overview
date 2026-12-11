@@ -8,6 +8,20 @@
 
 Reutilizar equipos para aprender a operar una nube privada, recuperar datos y alojar proyectos web pequeños. Debian atiende almacenamiento y servicios ligeros; otro equipo con AnduinOS se reserva para juegos, virtualización, IA local y multimedia intensiva. La documentación pública explica el método sin exponer accesos ni configuraciones privadas.
 
+## Estado vigente · 10 de diciembre de 2026
+
+| Frente | Comprobado | Qué falta |
+|---|---|---|
+| [Jokxer DNS Shield](docs/infraestructura/jokxer-dns-shield.md) | Operativo en la LAN hasta **9.1.57**: Debian y AnduinOS, prueba controlada del secundario y distribución automática por DHCP. | **9.1.58:** compatibilidad y excepciones, identificación, sincronización, portal privado, identidad, telemetría y restauración del respaldo. |
+| [Energía y acceso local](docs/infraestructura/energia-dos-equipos-2026-12-10.md) | Administración desde Windows por LAN y ajuste de retroiluminación de ambos equipos sin suspender servicios. | Confirmación visual, persistencia tras un reinicio programado y medición real del consumo. |
+| [Continuidad](docs/respaldos-y-continuidad/README.md) | Cinco portales privados respondieron por HTTPS en LAN tras la limpieza del 9 de diciembre. Se conserva el uso manual de Tailscale fuera de casa. | Probar la configuración final desde otra red física y tras reinicio; observar respaldos programados y duración de KeepAlive V2. Validación específica de la vista de bases de datos y restauración de CloudBeaver pendientes. R.16 sigue abierta. |
+
+### Consolidación final autorizada, no implementada
+
+- Incorporar **selector NAS / AnduinOS** en Control Center, con hardware, métricas, servicios, alertas e históricos separados por equipo. Conservar el enfoque de solo lectura.
+- Ordenar la numeración del menú de forma consecutiva según su orden visual **después** de incorporar los módulos y pantallas. No cambiar identificadores internos ni rutas.
+- En AnduinOS, la intervención anticipada se limitó al DNS secundario y a sus requisitos indispensables. Firewall integral, actualizaciones generales y nuevas cargas conservan su fase. **No se reordenan fases ni se amplía el alcance.**
+
 ## Actualización autorizada · 9 de diciembre de 2026
 
 ### Arquitectura y alcance
@@ -19,7 +33,7 @@ Todos los nuevos servicios del HomeLab se autoalojarán exclusivamente en las do
 | Equipo | Función prevista | Estado |
 |---|---|---|
 | NAS Debian 13 | Datos, nube, hosting, bases de datos, DNS, documentos, catálogo de juegos, cámaras y Observer | Operativo; expansión pendiente |
-| AnduinOS | Multimedia, juegos, virtualización, IA local, Sentinel y Pulse | Plataforma existente; servicios previstos |
+| AnduinOS | DNS secundario; multimedia, juegos, virtualización, IA local, Sentinel y Pulse | DNS secundario operativo; demás ampliaciones según sus fases |
 | iPhone 13 mini | Acceso remoto, nube, documentos y notificaciones | Modelo confirmado; integración pendiente |
 | Samsung Galaxy Note9 | PhoneBox, panel táctil y controles rápidos | Modelo confirmado; integración pendiente |
 | iPad | Administración portátil, documentos, multimedia y supervisión | Modelo, generación y sistema pendientes de inventario |
@@ -31,7 +45,7 @@ Los usos móviles son propuestas aprobadas para evaluación, no pruebas de compa
 
 | Orden de ejecución pendiente | Servicio | Plataforma / tecnología |
 |---:|---|---|
-| 1 | Jokxer DNS Shield (fase actual) | Debian / AdGuard Home |
+| 1 | [Jokxer DNS Shield](docs/infraestructura/jokxer-dns-shield.md) · 9.1.58, consolidación | Debian primario y AnduinOS secundario / AdGuard Home |
 | 2 | Jokxer Media Center | AnduinOS / Jellyfin; archivos en NAS |
 | 3 | Jokxer Document Center | Debian / Paperless-ngx |
 | 4 | Sistema de cámaras | NAS; inventario y aislamiento previos |
@@ -63,13 +77,13 @@ Pendientes conservados: restauración de CloudBeaver, comprobación específica 
 
 Se recuperó el acceso por red local a Database Center y Jokxer Cloud. Los **cinco portales privados** respondieron por HTTPS desde Windows tras retirar la redirección y los accesos temporales. En casa se usa red local directa; fuera, Tailscale se activa manualmente. La ruta por Tailscale se verificó antes de la limpieza, no desde otra red física después de ella.
 
-File Transfer pasó la primera comprobación de Jokxer KeepAlive V2 para el gestor; la duración de la sesión sigue en observación. Siguen pendientes las pruebas de reinicio y la recuperación general R.16. **Punto de reanudación: DNS Shield, paso 9.1.1 (inspección del DNS existente).** No cambia el orden aprobado.
+File Transfer pasó la primera comprobación de Jokxer KeepAlive V2 para el gestor; la duración de la sesión sigue en observación. Siguen pendientes las pruebas de reinicio y la recuperación general R.16. **Punto de reanudación en ese corte: 9.1.1.** No cambia el orden aprobado.
 
 [Cierre de conectividad](docs/respaldos-y-continuidad/conectividad-nas-2026-12-09.md).
 
 ## Estado actual
 
-> Los cortes siguientes son antecedentes históricos; prevalece la actualización autorizada del 9 de diciembre de 2026.
+> Los cortes siguientes son antecedentes históricos; consulta el estado vigente al inicio del documento.
 
 **Corte del 8 de diciembre de 2026 (Santo Domingo).** File Transfer cerró la integración de lectura y su respaldo de infraestructura; queda observar los ciclos por horario. Jokxer Cloud opera con UI v2.3; falta confirmar los recursos de marca en una copia programada. Database Center conectó ambos motores y obtuvo aprobación del acceso Crimson Graphite v1.1. Se mantienen pendientes la consolidación del paquete gráfico, la recuperación de ambos motores y la integración con Control Center. Este avance no cierra R.16.
 
@@ -118,6 +132,8 @@ File Transfer pasó la primera comprobación de Jokxer KeepAlive V2 para el gest
 - **Monitorización:** 75 comprobaciones del contrato de inventario, 133 del seguimiento adaptativo, 20 de integración y 19 de capacidad, superadas en suites separadas. Son resultados de laboratorio, no sensores desplegados ni disponibilidad medida. [Resultados y límites del Control Center](docs/control-center/control-center.md).
 
 ## Pendientes priorizados y próximos hitos
+
+**Fase activa:** consolidar DNS Shield (9.1.58). En paralelo, la recuperación y la continuidad conservan estos controles:
 
 1. **Medir la automatización real.** Distinguir inicio, generación, recepción, integridad y restauración. Observar una generación nueva por horario.
 2. **Ampliar las pruebas de recuperación.** Recuperar el sitio provisional y repetir la prueba de Nextcloud con la copia reproducible, en un entorno aislado.

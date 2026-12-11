@@ -17,13 +17,23 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 
 **Encuentra lo que buscas:** [Índice por tema](docs/README.md) · [Control Center](docs/control-center/README.md) · [Infraestructura y servicios](docs/infraestructura/README.md) · [Respaldos y continuidad](docs/respaldos-y-continuidad/README.md) · [Diseño e interfaces](docs/diseno/README.md)
 
-## Corte operativo · 9 de diciembre de 2026
+## Estado actual · 10 de diciembre de 2026
+
+**Jokxer DNS Shield opera en la red doméstica.** Debian NAS funciona como DNS primario y AnduinOS como secundario. Al detener solo el DNS del NAS, el secundario respondió por UDP y TCP y mantuvo el bloqueo de prueba. Se restauró el primario y se validó la distribución automática por DHCP. La prueba no mide qué tarda cada dispositivo en cambiar de servidor.
+
+**Ambos equipos siguen prestando servicio con la tapa cerrada.** La retroiluminación se apagó en las pruebas y recuperó el brillo al abrir la tapa, según telemetría. El ajuste no es una medición del ahorro eléctrico ni una prueba tras reinicio.
+
+**Punto de reanudación: 9.1.58.** Quedan la compatibilidad con más aplicaciones, excepciones, sincronización de políticas, portal privado, identidad visual, integración con Control Center y respaldo probado. La recuperación general R.16 se sigue verificando por separado.
+
+[DNS Shield: pruebas y pendientes](docs/infraestructura/jokxer-dns-shield.md) · [Energía y administración local](docs/infraestructura/energia-dos-equipos-2026-12-10.md) · [Plan Maestro](PLAN-MAESTRO.md)
+
+## Corte histórico · 9 de diciembre de 2026
 
 Se recuperó el acceso por red local a Database Center y Jokxer Cloud. Los **cinco portales privados** respondieron por HTTPS desde Windows tras retirar la redirección y los accesos temporales. En casa se usa red local directa; fuera, Tailscale se activa manualmente. La ruta por Tailscale se verificó antes de la limpieza, no desde otra red física después de ella.
 
 **Database Center:** PostgreSQL y MariaDB se restauraron por separado en un entorno aislado. Se observó un respaldo automático y la vista de bases de datos se integró en Control Center. Quedan pendientes la restauración de CloudBeaver y la validación específica de la pantalla. **File Transfer:** KeepAlive V2 pasó su comprobación inicial; la duración de la sesión sigue en observación.
 
-**Siguiente:** inspeccionar el DNS existente para Jokxer DNS Shield (9.1.1). La recuperación general R.16 sigue abierta.
+**Punto al cerrar esa jornada:** inspeccionar el DNS antes de iniciar DNS Shield (9.1.1). El estado actual aparece al comienzo.
 
 [Cierre de conectividad](docs/respaldos-y-continuidad/conectividad-nas-2026-12-09.md) · [Pruebas de Database Center](docs/infraestructura/jokxer-database-center.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
@@ -112,11 +122,11 @@ El escaneo no comprueba el contenido de cada archivo; la lectura y escritura usa
 
 ## Infraestructura desplegada
 
-Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. AnduinOS está reservado para juegos, virtualización, IA y multimedia; esa asignación no significa que todo esté instalado. [Ver arquitectura, servicios y decisiones](docs/infraestructura/infraestructura.md#infraestructura-desplegada).
+Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. AnduinOS ya ofrece DNS de respaldo y sigue reservado para procesamiento, juegos, virtualización, IA y multimedia; esa asignación no significa que todo esté instalado. [Ver arquitectura, servicios y decisiones](docs/infraestructura/infraestructura.md#infraestructura-desplegada).
 
 ## Catálogo de servicios
 
-[Consultar las 16 iniciativas y su estado](docs/infraestructura/infraestructura.md#catálogo-de-servicios). Se distingue entre servicio en operación, piloto y trabajo planificado.
+[Consultar las 17 iniciativas y su estado](docs/infraestructura/infraestructura.md#catálogo-de-servicios). Se distingue entre servicio en operación, piloto y trabajo planificado.
 
 ## Avances que ya se realizaron
 

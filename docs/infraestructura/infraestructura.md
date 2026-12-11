@@ -12,7 +12,7 @@ La configuración web se probó sin la interfaz privada en aislamiento. La recar
 
 ## Infraestructura desplegada
 
-El HomeLab tiene dos equipos. **Debian** concentra almacenamiento, Nextcloud, respaldos, hosting y servicios ligeros. **AnduinOS** queda asignado a servidores de juegos, virtualización, IA local y multimedia; la asignación no equivale a que todos esos servicios estén desplegados.
+El HomeLab tiene dos equipos. **Debian** concentra almacenamiento, Nextcloud, respaldos, hosting y servicios ligeros. **AnduinOS** ya ofrece DNS secundario y conserva la asignación a servidores de juegos, virtualización, IA local y multimedia. Eso no equivale a que todos esos servicios estén desplegados.
 
 | Área | Implementación | Estado |
 |---|---|---|
@@ -31,7 +31,7 @@ Tailscale es un canal autorizado, no una medida de disponibilidad. En el [corte 
 
 ## Catálogo de servicios
 
-El catálogo reúne **16 iniciativas: 3 operativas, 1 implementada, 2 en validación, 1 en desarrollo y 9 planificadas**. Este recuento se limita al catálogo y no reemplaza el inventario técnico.
+El catálogo reúne **17 iniciativas**. El estado de cada fila distingue operación, validación y planificación; no reemplaza el inventario técnico.
 
 | Servicio | Propósito | Estado |
 |---|---|---|
@@ -46,13 +46,14 @@ El catálogo reúne **16 iniciativas: 3 operativas, 1 implementada, 2 en validac
 | Servidor multimedia | Películas, música y fotografías  (AnduinOS) | 🔵 Planificado |
 | Gestor de documentos | Digitalización y clasificación | 🔵 Planificado |
 | Servidores de videojuegos | Minecraft y otros juegos compatibles  (AnduinOS) | 🔵 Planificado |
-| [Jokxer Database Center](jokxer-database-center.md) | PostgreSQL y MariaDB para proyectos | 🟡 Operativo en pruebas iniciales; consolidación pendiente |
+| [Jokxer Database Center](jokxer-database-center.md) | PostgreSQL y MariaDB para proyectos | 🟡 Operativo; motores restaurados en aislamiento y consola pendiente de ensayo |
 | Inteligencia artificial local | Modelos y asistentes privados  (AnduinOS) | 🔵 Planificado |
 | Máquinas virtuales | Laboratorios y experimentación  (AnduinOS) | 🔵 Planificado |
 | [Monitorización centralizada](../control-center/control-center.md) | Rendimiento, disponibilidad e historial | 🟢 Panel desplegado por HTTPS privado; ensayos de continuidad pendientes |
+| [Jokxer DNS Shield](jokxer-dns-shield.md) | Resolución y filtrado DNS de la red doméstica | 🟢 Operativo; consolidación, respaldo e integración pendientes |
 | Portal de servicios Jokxer | Administración y acceso centralizado | 🔵 Planificado |
 
-El primer respaldo diario de Nextcloud ya está validado. El hosting multiproyecto tiene un piloto y una primera portada provisional de terceros; aún no representa una plataforma multiproyecto en producción. MariaDB ya funciona para Nextcloud; ofrecer bases de datos a otros proyectos sigue planificado. El portal central Jokxer sigue planificado y no es la portada académica.
+El primer respaldo diario de Nextcloud ya está validado. El hosting multiproyecto tiene un piloto y una primera portada provisional de terceros; aún no representa una plataforma multiproyecto en producción. Database Center opera en privado con PostgreSQL y MariaDB; la restauración de su consola CloudBeaver sigue pendiente. El portal central Jokxer sigue planificado y no es la portada académica.
 
 ## Avances que ya se realizaron
 

@@ -20,10 +20,12 @@ La personalización seguirá respetando las licencias y la atribución de cada p
 | File Transfer | Gestión y transferencia de archivos con acceso por roles. | SFTPGo en uso. Su integración de lectura ya fue comprobada; [histórico específico pendiente](../respaldos-y-continuidad/file-transfer-respaldo-y-telemetria.md). |
 | Media Center | Biblioteca y reproducción multimedia. | En hoja de ruta. El NAS aporta el almacenamiento; AnduinOS se reserva para el procesamiento intensivo. |
 | Document Center | Clasificación, consulta y digitalización documental. | En hoja de ruta. |
-| Bases de datos | Almacenamiento para aplicaciones y proyectos. | [Database Center](../infraestructura/jokxer-database-center.md) conecta los dos motores en su propia consola. Integración con Control Center pendiente. |
+| Bases de datos | Almacenamiento para aplicaciones y proyectos. | [Database Center](../infraestructura/jokxer-database-center.md) conecta los dos motores en su propia consola. Integrado en Control Center; falta validar específicamente la pantalla. |
 | Game Library | Catálogo y consulta de la biblioteca de juegos. | En hoja de ruta; no equivale a servidores de juegos. |
-| DNS Shield | Filtrado DNS con excepciones para aplicaciones que lo necesiten. | En hoja de ruta. |
+| [DNS Shield](../infraestructura/jokxer-dns-shield.md) | Filtrado DNS con excepciones para aplicaciones que lo necesiten. | Operativo en la red doméstica; integración en el panel pendiente. |
 | Security Center | Vista consolidada de señales de seguridad y alertas. | En hoja de ruta como módulo; no sustituye las protecciones ni las alertas existentes. |
+
+**Consolidación final:** se aprobó un selector para supervisar Debian NAS y AnduinOS sin mezclar datos, alertas ni históricos, y ordenar la numeración del menú una vez añadidos los módulos. Ninguno de estos dos cambios está implementado. El diagrama superior conserva el planteamiento conceptual original.
 
 ## Cómo se integrará cada servicio
 

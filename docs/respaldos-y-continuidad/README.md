@@ -1,5 +1,7 @@
 # Respaldos y continuidad
 
+- [12 dic · Respaldos DNS y alcance de la restauración](../infraestructura/jokxer-dns-shield.md#evidencia-del-corte). Las copias existentes siguen activas; R.16 continúa abierta.
+
 [Índice documental](../README.md) · [Inicio del repositorio](../../README.md)
 
 Resultados de recuperación y registros en orden del más reciente al más antiguo.

@@ -8,7 +8,17 @@
 
 Reutilizar equipos para aprender a operar una nube privada, recuperar datos y alojar proyectos web pequeños. Debian atiende almacenamiento y servicios ligeros; otro equipo con AnduinOS se reserva para juegos, virtualización, IA local y multimedia intensiva. La documentación pública explica el método sin exponer accesos ni configuraciones privadas.
 
-## Estado vigente · 10 de diciembre de 2026
+## Estado vigente · 12 de diciembre de 2026
+
+| Frente | Comprobado | Qué falta |
+|---|---|---|
+| [Jokxer DNS Shield](docs/infraestructura/jokxer-dns-shield.md) | Dos motores operativos, portal privado del motor validado y panel propio con nueve módulos. | Concluir validación del motor en modo de solo lectura. Luego, controles administrativos, proxy, despliegue definitivo e integración con Control Center. |
+| [Hosting](docs/infraestructura/hosting-web.md) | Dominio oficial y marca MKS en la portada, con supervisión actualizada. | Revisión móvil; mantener separado el desarrollo del portal editorial. |
+| [Continuidad](docs/respaldos-y-continuidad/README.md) | Cuatro paquetes DNS comprobados y restauración funcional del primario en aislamiento. | Restauración funcional del secundario y garantía integral de respaldos, automatización y retención en el cierre final. R.16 sigue abierta. |
+
+Se conserva el orden autorizado. Continúan los mecanismos de respaldo existentes; las revisiones manuales anticipadas se reservan para casos indispensables. La prueba de acceso remoto desde otra red física sigue pendiente.
+
+## Corte histórico · 10 de diciembre de 2026
 
 | Frente | Comprobado | Qué falta |
 |---|---|---|
@@ -45,7 +55,7 @@ Los usos móviles son propuestas aprobadas para evaluación, no pruebas de compa
 
 | Orden de ejecución pendiente | Servicio | Plataforma / tecnología |
 |---:|---|---|
-| 1 | [Jokxer DNS Shield](docs/infraestructura/jokxer-dns-shield.md) · 9.1.58, consolidación | Debian primario y AnduinOS secundario / AdGuard Home |
+| 1 | [Jokxer DNS Shield](docs/infraestructura/jokxer-dns-shield.md) · supervisión propia y operaciones administrativas | Debian primario y AnduinOS secundario / AdGuard Home |
 | 2 | Jokxer Media Center | AnduinOS / Jellyfin; archivos en NAS |
 | 3 | Jokxer Document Center | Debian / Paperless-ngx |
 | 4 | Sistema de cámaras | NAS; inventario y aislamiento previos |
@@ -81,7 +91,7 @@ File Transfer pasó la primera comprobación de Jokxer KeepAlive V2 para el gest
 
 [Cierre de conectividad](docs/respaldos-y-continuidad/conectividad-nas-2026-12-09.md).
 
-## Estado actual
+## Corte histórico · 8 de diciembre de 2026
 
 > Los cortes siguientes son antecedentes históricos; consulta el estado vigente al inicio del documento.
 
@@ -133,7 +143,7 @@ File Transfer pasó la primera comprobación de Jokxer KeepAlive V2 para el gest
 
 ## Pendientes priorizados y próximos hitos
 
-**Fase activa:** consolidar DNS Shield (9.1.58). En paralelo, la recuperación y la continuidad conservan estos controles:
+**Fase activa:** completar el desarrollo de DNS Shield. Se conservan los siguientes controles de recuperación para el cierre final:
 
 1. **Medir la automatización real.** Distinguir inicio, generación, recepción, integridad y restauración. Observar una generación nueva por horario.
 2. **Ampliar las pruebas de recuperación.** Recuperar el sitio provisional y repetir la prueba de Nextcloud con la copia reproducible, en un entorno aislado.

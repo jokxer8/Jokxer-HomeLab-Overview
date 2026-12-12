@@ -1,5 +1,11 @@
 # Jokxer NAS Control Center
 
+## Supervisión de hosting · 12 de diciembre de 2026
+
+Control Center ya consulta el dominio oficial de la portada de la Dra. Mu-Kien Sang Ben. El corte registró HTTP 200 en la ruta local y en la pública. Esto comprueba el acceso en ese momento, no la restauración desde una copia. [Migración y validaciones del portal](../infraestructura/hosting-web.md#migración-e-identidad-del-portal--12-de-diciembre-de-2026).
+
+La supervisión multiservidor de [Jokxer DNS Shield](../infraestructura/jokxer-dns-shield.md) funciona en su propia aplicación. Integrarla con NAS Control Center sigue pendiente; no equivale al selector global NAS/AnduinOS del Plan Maestro.
+
 [Inicio](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Respaldos](../respaldos-y-continuidad/resultados-de-respaldo.md) · [Hosting](../infraestructura/hosting-web.md)
 
 ## Nuevo enfoque de arquitectura

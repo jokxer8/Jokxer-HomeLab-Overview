@@ -53,3 +53,7 @@ Se probó la recuperación de infraestructura en aislamiento y se consolidó el 
 ## Sesión del gestor · 9 de diciembre de 2026
 
 Se desplegó **Jokxer KeepAlive V2** y pasó una primera comprobación autenticada. Queda observar una sesión prolongada. Los portales de gestión y administración respondieron por HTTPS en la validación LAN posterior. [Ver el cierre](../respaldos-y-continuidad/conectividad-nas-2026-12-09.md).
+
+## Alta de colaboradores · 12 de diciembre de 2026
+
+Se reutilizó el grupo de consulta y descarga validado anteriormente para incorporar una cuenta nueva. El alta quedó confirmada; el primer inicio de sesión no se registró en este corte. Así se distingue una política ya probada de la actividad de una cuenta nueva.

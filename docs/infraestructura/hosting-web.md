@@ -1,5 +1,11 @@
 # Hosting web · resultados y límites
 
+## Migración e identidad del portal · 12 de diciembre de 2026
+
+La [portada de la Dra. Mu-Kien Sang Ben](https://mukiensang.com/) pasó a su dominio oficial. El destino que supervisa Control Center se actualizó; en el corte de migración se registró HTTP 200 desde el alojamiento local y desde la ruta pública. También se comprobó la redirección de la variante con «www». El subdominio provisional se retiró.
+
+El monograma MKS se incorporó al encabezado y a la pestaña del navegador. Se generaron seis recursos gráficos y se registraron **11 respuestas HTTP 200** durante su validación (ocho locales y tres públicas). Ante un problema de lectura de los archivos nuevos, se ajustaron sus permisos sin dar permisos de escritura al servidor web. La apariencia se comprobó en escritorio; queda pendiente la revisión móvil. La biblioteca y el portal editorial completo siguen en desarrollo.
+
 **Actualización del 30/11:** [Caso de continuidad](../respaldos-y-continuidad/continuidad-nas-2026-11-30.md).
 
 [Volver al proyecto](../../README.md) · [Resultados de respaldo](../respaldos-y-continuidad/resultados-de-respaldo.md) · [Caso del portal](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview)
@@ -12,7 +18,7 @@ El Control Center y la portada de Mu-kien se sirvieron desde el mismo respaldo e
 |---|---|
 | Sitio de muestra | Nginx sirvió la página en local; se validaron rotación forzada, compresión y continuidad de la bitácora activa. |
 | Recuperación | Una instancia aislada devolvió HTTP 200 y el contenido coincidió por SHA-256 con el sitio de muestra. |
-| Primer proyecto de terceros | La [portada provisional](https://mukien.jokxer.dev/) devolvió HTTP 200 por HTTPS con TLS válido; HTML y CSS coincidieron con el origen. |
+| Primer proyecto de terceros | La portada provisional devolvió HTTP 200 por HTTPS con TLS válido; HTML y CSS coincidieron con el origen. |
 | Separación | Hosting público por túnel con origen local; nube y datos privados por separado. La actualización del firewall se probó en laboratorio antes de aplicarse sin cambiar las reglas de acceso. |
 | Copias | La recepción asistida del archivo integral en Windows coincidió por SHA-256. La retención local no sustituye la copia independiente. |
 

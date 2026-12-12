@@ -17,13 +17,26 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 
 **Encuentra lo que buscas:** [Índice por tema](docs/README.md) · [Control Center](docs/control-center/README.md) · [Infraestructura y servicios](docs/infraestructura/README.md) · [Respaldos y continuidad](docs/respaldos-y-continuidad/README.md) · [Diseño e interfaces](docs/diseno/README.md)
 
-## Estado actual · 10 de diciembre de 2026
+## Estado actual · 12 de diciembre de 2026
+
+| Frente | Qué avanzó |
+|---|---|
+| [Jokxer DNS Shield](docs/infraestructura/jokxer-dns-shield.md) | Los dos motores siguen operativos. El panel propio muestra telemetría autenticada de ambos equipos en nueve módulos; la interfaz definitiva todavía no está desplegada. |
+| [Recuperación DNS](docs/respaldos-y-continuidad/README.md) | Cuatro paquetes protegidos; restauración funcional del primario en laboratorio. En el secundario se comprobó la estructura, no el arranque desde su copia. |
+| [Alojamiento web](docs/infraestructura/hosting-web.md) | La portada de la Dra. Mu-Kien Sang Ben migró a [mukiensang.com](https://mukiensang.com/), estrenó la identidad MKS y ya se supervisa por su dominio oficial. |
+| [File Transfer](docs/infraestructura/jokxer-file-transfer.md#alta-de-colaboradores--12-de-diciembre-de-2026) | Alta de un colaborador en el grupo de consulta y descarga ya validado; no se ha comprobado el primer acceso de esa cuenta. |
+
+**Siguiente hito:** concluir la validación administrativa de DNS Shield; la escritura sigue deshabilitada. Quedan la revisión móvil, el despliegue definitivo, la integración con Control Center y la prueba de Split DNS desde otra red física. **R.16 continúa abierta** y los respaldos existentes siguen activos.
+
+[Plan Maestro](PLAN-MAESTRO.md) · [Diseño y resultados del panel](docs/infraestructura/jokxer-dns-shield.md#de-dos-motores-dns-a-un-panel-propio) · [Energía y administración local](docs/infraestructura/energia-dos-equipos-2026-12-10.md)
+
+## Corte histórico · 10 de diciembre de 2026
 
 **Jokxer DNS Shield opera en la red doméstica.** Debian NAS funciona como DNS primario y AnduinOS como secundario. Al detener solo el DNS del NAS, el secundario respondió por UDP y TCP y mantuvo el bloqueo de prueba. Se restauró el primario y se validó la distribución automática por DHCP. La prueba no mide qué tarda cada dispositivo en cambiar de servidor.
 
 **Ambos equipos siguen prestando servicio con la tapa cerrada.** La retroiluminación se apagó en las pruebas y recuperó el brillo al abrir la tapa, según telemetría. El ajuste no es una medición del ahorro eléctrico ni una prueba tras reinicio.
 
-**Punto de reanudación: 9.1.58.** Quedan la compatibilidad con más aplicaciones, excepciones, sincronización de políticas, portal privado, identidad visual, integración con Control Center y respaldo probado. La recuperación general R.16 se sigue verificando por separado.
+**Punto de reanudación en ese corte: 9.1.58.** Quedan la compatibilidad con más aplicaciones, excepciones, sincronización de políticas, portal privado, identidad visual, integración con Control Center y respaldo probado. La recuperación general R.16 se sigue verificando por separado.
 
 [DNS Shield: pruebas y pendientes](docs/infraestructura/jokxer-dns-shield.md) · [Energía y administración local](docs/infraestructura/energia-dos-equipos-2026-12-10.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
@@ -102,7 +115,7 @@ El panel se sirve desde Debian, sin depender del entorno de desarrollo. El [cort
 
 **Verificación de copias · 1 de diciembre de 2026.** Backend: 11/11 archivos, con SSD, USB y Windows correlacionados. Hosting: recepción verificada y 7/7 archivos web localizados. [Ver pruebas, incidentes y límites](docs/respaldos-y-continuidad/continuidad-nas-2026-12-01.md).
 
-**Operación y recuperación · 26 y 27 de noviembre de 2026.** El primer respaldo diario de Nextcloud tras los ajustes se ejecutó automáticamente. En hosting, verifiqué una recuperación de muestra, una copia independiente recibida en Windows y la salida HTTPS de la primera portada de terceros. [Ver portada provisional](https://mukien.jokxer.dev/).
+**Operación y recuperación · 26 y 27 de noviembre de 2026.** El primer respaldo diario de Nextcloud tras los ajustes se ejecutó automáticamente. En hosting, verifiqué una recuperación de muestra, una copia independiente recibida en Windows y la salida HTTPS de la primera portada de terceros. [Ver portada provisional](https://mukiensang.com/).
 
 | Hito | Resultado comprobado | Alcance |
 |---|---|---|
@@ -148,6 +161,7 @@ Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. 
 
 ## Siguiente etapa
 
+- **DNS Shield:** completar la [validación administrativa](docs/infraestructura/jokxer-dns-shield.md#siguiente-paso) antes de habilitar cambios y desplegar la interfaz propia.
 - **Control Center:** distinguir en el tablero el estado del cliente remoto de la disponibilidad local y una ejecución por horario de una iniciada a petición.
 - **Continuidad:** registrar cada disparo automático y la recepción de su copia por separado. Ensayar restauración desde el formato reproducible y medir el tiempo de recuperación.
 

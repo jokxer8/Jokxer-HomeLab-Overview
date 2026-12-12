@@ -67,3 +67,7 @@ La J conecta el portafolio con los cuatro servicios de HomeLab. Cada aplicación
 [Ver la reseña y la evolución del diseño](crimson-graphite.md).
 
 [Registro inicial de pestañas](../../assets/identidad/favicon-en-pestanas.png) · [Volver al inicio de la galería](#cinco-aplicaciones-cinco-identidades)
+
+## Jokxer DNS Shield · identidad en desarrollo
+
+El nuevo panel comparte una marca vectorial entre inicio de sesión, encabezado e icono de pestaña. Mantiene la base oscura y los acentos dorados de Jokxer, con etiquetas por servidor y ayudas para interpretar los indicadores. Queda fuera del catálogo de las cinco identidades ya publicadas hasta su despliegue definitivo. [Ver el diseño y sus comprobaciones](../infraestructura/jokxer-dns-shield.md#de-dos-motores-dns-a-un-panel-propio).

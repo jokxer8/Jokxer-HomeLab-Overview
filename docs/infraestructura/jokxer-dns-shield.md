@@ -2,7 +2,7 @@
 
 [Infraestructura](README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Energía y operación de los dos equipos](energia-dos-equipos-2026-12-10.md)
 
-**Corte:** 10 de diciembre de 2026 · 10:12 p. m. AST (11 de diciembre · 02:12 UTC). **Estado: operativo en la red doméstica; consolidación pendiente.** Jokxer DNS Shield utiliza AdGuard Home. El NAS Debian y AnduinOS ofrecen resolución y filtrado; el router entrega ambas direcciones automáticamente a los clientes domésticos. Se reutilizaron los equipos existentes, sin inversión adicional.
+**Corte vigente: 12 de diciembre de 2026.** DNS doméstico operativo en ambos equipos; panel propio de supervisión validado en escritorio y todavía en desarrollo. Los resultados anteriores se conservan como evidencia de la instalación inicial.
 
 ## En palabras simples
 
@@ -36,6 +36,46 @@ El comprobador del panel no reflejó bien una excepción individual. Se resolvi�
 
 Se conserva un filtrado deliberadamente moderado: **si una aplicación necesaria falla, se comprueba primero la causa y se prefiere una excepción específica**. El filtrado por DNS no inspecciona el contenido de una página ni promete quitar publicidad que usa el mismo dominio que contenido legítimo.
 
+## De dos motores DNS a un panel propio
+
+**Corte del 12 de diciembre de 2026.** AdGuard Home sigue resolviendo y filtrando en los dos equipos. Jokxer DNS Shield añade una interfaz propia para entender qué está haciendo cada servidor. La vista de supervisión tiene datos reales y se comprobó en escritorio; la interfaz definitiva todavía no está desplegada.
+
+```mermaid
+flowchart LR
+    D["Dispositivos de casa"] --> P["Debian NAS · primario"]
+    D --> S["AnduinOS · secundario"]
+    P -. telemetría .-> A["API privada de supervisión"]
+    S -. telemetría .-> A
+    A --> U["Panel propio · individual o consolidado"]
+```
+
+La resolución cotidiana usa los dos motores, no el panel. La interfaz reúne nueve módulos: resumen, infraestructura, estadísticas, dispositivos, filtrado y excepciones, dominios privados, consultas, rendimiento y administración. Esta última sección muestra información; las operaciones de escritura aún no se habilitan.
+
+### Evidencia del corte
+
+| Avance | Evidencia | Qué no demuestra |
+|---|---|---|
+| Resolución pública y privada | Cuatro comprobaciones correctas tras resolver una dependencia circular en consultas inversas del secundario. | No mide la conmutación de todos los clientes. |
+| Recuperación de DNS | Cuatro paquetes de infraestructura y datos protegidos, con integridad revisada. El primario restaurado en laboratorio resolvió un dominio permitido y repitió el bloqueo de muestra. | En el secundario se comprobó la estructura y extracción, no su arranque desde el respaldo. |
+| Supervisión de dos equipos | 2/2 fuentes con telemetría; selección individual y comparación consolidada. | Es evidencia de una sesión, no un indicador de disponibilidad histórica. |
+| Autenticación | 13/13 comprobaciones aisladas del motor de sesiones. Las consultas automáticas ya no prolongan la sesión del usuario. | No sustituye la validación del proxy HTTPS ni la prueba desde una red externa. |
+| Identidad visual | Marca vectorial compartida por panel, acceso e icono de pestaña; indicadores con contexto, encabezado compacto y comparación de servidores. | Queda pendiente revisar la vista móvil y completar la revisión gráfica comparativa. |
+
+### Qué cambió en la compilación
+
+Las vistas y los gráficos pesados se cargan cuando se necesitan. La comparación corresponde a archivos generados por la compilación, no a una prueba de velocidad en el navegador.
+
+| Indicador | Antes | Después |
+|---|---:|---:|
+| JavaScript principal | 776,20 kB | 242,80 kB |
+| JavaScript principal comprimido (gzip) | 221,88 kB | 77,35 kB |
+| Paquete JavaScript de mayor tamaño | 776,20 kB | 393,88 kB |
+| Avisos de tamaño de paquetes | 1 | 0 |
+
+**68,72 % menos en el archivo JavaScript principal**, no en el peso total de la aplicación.
+
 ## Siguiente paso
 
-**9.1.58 · Consolidar DNS Shield.** Identificar los clientes, comprobar aplicaciones y excepciones, y definir cómo sincronizar políticas entre servidores. Siguen pendientes el acceso administrativo privado definitivo, la personalización, la integración de solo lectura en Control Center y el respaldo con restauración ensayada. La fase no está cerrada.
+Completar la validación del motor administrativo antes de conectar los controles de escritura. Después quedan el proxy y despliegue definitivos de la interfaz, su integración con Control Center, la revisión móvil y la comprobación de acceso remoto desde otra red física. El acceso privado al motor AdGuard Home ya se probó por HTTPS; ese acceso no equivale a desplegar la interfaz nueva.
+
+Los respaldos existentes siguen activos. La restauración funcional del secundario y la revisión integral de recuperación, automatización y retención se registran para el cierre; R.16 no se da por cerrada.

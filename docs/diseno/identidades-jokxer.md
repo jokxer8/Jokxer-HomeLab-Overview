@@ -1,10 +1,12 @@
-# Cinco aplicaciones, cinco identidades
+<a name="cinco-aplicaciones-cinco-identidades"></a>
+
+# Seis aplicaciones, seis identidades
 
 [Inicio de HomeLab](../../README.md) · [Perfil de Kelvin](https://github.com/jokxer8)
 
-La J conecta el portafolio con los cuatro servicios de HomeLab. Cada aplicación conserva su propia paleta y se presenta con el mismo formato: símbolo, función, identidad y una captura real de la interfaz.
+La J conecta el portafolio con las cinco aplicaciones de HomeLab. Cada aplicación conserva su propia paleta y se presenta con el mismo formato: símbolo, función, identidad y una captura real de la interfaz.
 
-[Portafolio](#jokxerdev) · [Control Center](#nas-control-center) · [File Transfer](#jokxer-file-transfer-sftp) · [Cloud](#jokxer-cloud) · [Database Center](#jokxer-database-center)
+[Portafolio](#jokxerdev) · [Control Center](#nas-control-center) · [File Transfer](#jokxer-file-transfer-sftp) · [Cloud](#jokxer-cloud) · [Database Center](#jokxer-database-center) · [DNS Shield](#jokxer-dns-shield)
 
 ## Jokxer.dev
 
@@ -66,8 +68,18 @@ La J conecta el portafolio con los cuatro servicios de HomeLab. Cada aplicación
 **Vista:** Pantalla completa de acceso de CloudBeaver, con el formulario en español y los campos vacíos.  
 [Ver la reseña y la evolución del diseño](crimson-graphite.md).
 
-[Registro inicial de pestañas](../../assets/identidad/favicon-en-pestanas.png) · [Volver al inicio de la galería](#cinco-aplicaciones-cinco-identidades)
+<a name="jokxer-dns-shield--identidad-en-desarrollo"></a>
 
-## Jokxer DNS Shield · identidad en desarrollo
+## Jokxer DNS Shield
 
-El nuevo panel comparte una marca vectorial entre inicio de sesión, encabezado e icono de pestaña. Mantiene la base oscura y los acentos dorados de Jokxer, con etiquetas por servidor y ayudas para interpretar los indicadores. Queda fuera del catálogo de las cinco identidades ya publicadas hasta su despliegue definitivo. [Ver el diseño y sus comprobaciones](../infraestructura/jokxer-dns-shield.md#de-dos-motores-dns-a-un-panel-propio).
+[<img src="../../assets/identidad/dns-shield/favicon.svg" width="96" alt="J dorada dentro de un escudo sobre negro">](../../assets/identidad/dns-shield/favicon.svg)
+
+**Función:** Supervisar los dos motores DNS de HomeLab y consultar su actividad y filtrado.  
+**Identidad:** La J dorada dentro de un escudo identifica el servicio. El fondo negro y el dorado se mantienen en la marca y la pantalla de acceso.
+
+[<img src="../../assets/identidad/dns-shield/pantalla-acceso.png" width="850" alt="Pantalla de acceso privado de Jokxer DNS Shield con el formulario vacío">](../../assets/identidad/dns-shield/pantalla-acceso.png)
+
+**Vista:** Pantalla de inicio de sesión, en español y con los campos vacíos. La captura muestra su diseño; no indica que el panel esté abierto al público.  
+[Ver la reseña y la evolución del diseño](../infraestructura/jokxer-dns-shield.md#de-dos-motores-dns-a-un-panel-propio).
+
+[Registro inicial de pestañas](../../assets/identidad/favicon-en-pestanas.png) · [Volver al inicio de la galería](#seis-aplicaciones-seis-identidades)

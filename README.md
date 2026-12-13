@@ -70,7 +70,7 @@ Se recuperó el acceso por red local a Database Center y Jokxer Cloud. Los **cin
 
 ## Identidad visual y transferencia · 7 de diciembre de 2026
 
-[Ver los diseños originales y las reseñas de las cinco aplicaciones](docs/diseno/identidades-jokxer.md).
+[Ver la galería actual: seis aplicaciones, seis identidades](docs/diseno/identidades-jokxer.md).
 
 El [Control Center](docs/control-center/control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) adoptó la J con servidores en dorado. [File Transfer](docs/infraestructura/jokxer-file-transfer.md) distingue tres portales por color y ya comprobó una descarga autenticada externa de **512 MiB**. El enlace sin sesión solo quedó verificado hasta el inicio de la descarga. [Retoma la evolución de Jokxer.dev](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/docs/sitio-web.md).
 

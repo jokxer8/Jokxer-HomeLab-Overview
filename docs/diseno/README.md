@@ -4,7 +4,7 @@
 
 Favicons originales y capturas reales de las cinco aplicaciones, reunidos en una galería.
 
-- [Galería de las cinco aplicaciones](identidades-jokxer.md)
+- [Galería de las seis aplicaciones](identidades-jokxer.md)
 
 - [Línea visual de HomeLab](linea-visual-homelab.md): cuatro servicios y sus decisiones de diseño.
 - [Crimson Graphite](crimson-graphite.md): paleta, lámina, favicon y variantes del logotipo de Database Center.

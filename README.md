@@ -17,7 +17,17 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 
 **Encuentra lo que buscas:** [Índice por tema](docs/README.md) · [Control Center](docs/control-center/README.md) · [Infraestructura y servicios](docs/infraestructura/README.md) · [Respaldos y continuidad](docs/respaldos-y-continuidad/README.md) · [Diseño e interfaces](docs/diseno/README.md)
 
-## Estado actual · 12 de diciembre de 2026
+## Estado actual · 14 de diciembre de 2026
+
+| Frente | Estado y siguiente paso |
+|---|---|
+| [Jokxer DNS Shield](docs/infraestructura/jokxer-dns-shield.md) | Paso 9.1.70 completado: vista de lectura en Control Center, telemetría 2/2 y 10/10 reglas normales en el corte. Encabezado aprobado en escritorio. Pendientes: móvil y acceso externo. |
+| [Jokxer Media Center](docs/infraestructura/bitacora-nas-2026-12-14.md) | Jellyfin en piloto con biblioteca NFS de solo lectura. Diagnóstico de latencia entre equipos en pausa; reproducción de la muestra en Brave sin resolver. No se integra aún en Control Center. |
+| [Continuidad](docs/respaldos-y-continuidad/README.md) | R.16 sigue abierta. Se conservan respaldos y protecciones; no se certifican restauraciones nuevas. |
+
+[Bitácora del 14 de diciembre](docs/infraestructura/bitacora-nas-2026-12-14.md)
+
+## Corte histórico · 12 de diciembre de 2026
 
 | Frente | Qué avanzó |
 |---|---|

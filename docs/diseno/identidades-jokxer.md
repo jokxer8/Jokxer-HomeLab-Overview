@@ -1,12 +1,14 @@
 <a name="cinco-aplicaciones-cinco-identidades"></a>
 
-# Seis aplicaciones, seis identidades
+<a name="seis-aplicaciones-seis-identidades"></a>
+
+# Siete aplicaciones, siete identidades
 
 [Inicio de HomeLab](../../README.md) · [Perfil de Kelvin](https://github.com/jokxer8)
 
-La J conecta el portafolio con las cinco aplicaciones de HomeLab. Cada aplicación conserva su propia paleta y se presenta con el mismo formato: símbolo, función, identidad y una captura real de la interfaz.
+La J conecta el portafolio con las seis aplicaciones de HomeLab. Cada aplicación conserva su propia paleta y se presenta con el mismo formato: símbolo, función, identidad y una captura real de la interfaz.
 
-[Portafolio](#jokxerdev) · [Control Center](#nas-control-center) · [File Transfer](#jokxer-file-transfer-sftp) · [Cloud](#jokxer-cloud) · [Database Center](#jokxer-database-center) · [DNS Shield](#jokxer-dns-shield)
+[Portafolio](#jokxerdev) · [Control Center](#nas-control-center) · [File Transfer](#jokxer-file-transfer-sftp) · [Cloud](#jokxer-cloud) · [Database Center](#jokxer-database-center) · [DNS Shield](#jokxer-dns-shield) · [Media Center](#jokxer-media-center)
 
 ## Jokxer.dev
 
@@ -82,4 +84,17 @@ La J conecta el portafolio con las cinco aplicaciones de HomeLab. Cada aplicaci�
 **Vista:** Pantalla de inicio de sesión, en español y con los campos vacíos. La captura muestra su diseño; no indica que el panel esté abierto al público.  
 [Ver la reseña y la evolución del diseño](../infraestructura/jokxer-dns-shield.md#de-dos-motores-dns-a-un-panel-propio).
 
-[Registro inicial de pestañas](../../assets/identidad/favicon-en-pestanas.png) · [Volver al inicio de la galería](#seis-aplicaciones-seis-identidades)
+## Jokxer Media Center
+
+[<img src="../../assets/identidad/media-center/favicon.png" width="96" alt="J azul y triángulo rojo de reproducción sobre fondo negro">](../../assets/identidad/media-center/favicon.png)
+
+**Función:** Organizar y reproducir la biblioteca multimedia privada de HomeLab con Jellyfin. El NAS almacena la biblioteca y AnduinOS ejecuta el servidor multimedia.  
+**Identidad:** La J azul y el triángulo rojo de reproducción se repiten en el icono y en la pantalla de acceso, sobre un fondo inspirado en una sala de cine.
+
+[<img src="../../assets/identidad/media-center/pantalla-acceso.webp" width="850" alt="Pantalla de acceso en español de Jokxer Media Center con fondo de cine y campos vacíos">](../../assets/identidad/media-center/pantalla-acceso.webp)
+
+**Vista:** Pantalla de inicio de sesión en español, con los campos vacíos.  
+**Acceso:** [media.jokxer.dev](https://media.jokxer.dev/), portal privado. El acceso HTTPS se comprobó en la red local; no se ha verificado desde fuera en este corte.  
+[Ver el piloto y sus comprobaciones](../infraestructura/bitacora-nas-2026-12-14.md).
+
+[Registro inicial de pestañas](../../assets/identidad/favicon-en-pestanas.png) · [Volver al inicio de la galería](#siete-aplicaciones-siete-identidades)

@@ -22,7 +22,7 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 | Frente | Estado y siguiente paso |
 |---|---|
 | [Jokxer DNS Shield](docs/infraestructura/jokxer-dns-shield.md) | Paso 9.1.70 completado: vista de lectura en Control Center, telemetría 2/2 y 10/10 reglas normales en el corte. Encabezado aprobado en escritorio. Pendientes: móvil y acceso externo. |
-| [Jokxer Media Center](docs/infraestructura/bitacora-nas-2026-12-14.md) | Jellyfin en piloto con biblioteca NFS de solo lectura. Diagnóstico de latencia entre equipos en pausa; reproducción de la muestra en Brave sin resolver. No se integra aún en Control Center. |
+| [Jokxer Media Center](docs/diseno/identidades-jokxer.md#jokxer-media-center) | Jellyfin con identidad propia y acceso HTTPS privado comprobado en la red local. El [piloto inicial](docs/infraestructura/bitacora-nas-2026-12-14.md) documenta las pruebas de reproducción por separado. |
 | [Continuidad](docs/respaldos-y-continuidad/README.md) | R.16 sigue abierta. Se conservan respaldos y protecciones; no se certifican restauraciones nuevas. |
 
 [Bitácora del 14 de diciembre](docs/infraestructura/bitacora-nas-2026-12-14.md)
@@ -80,7 +80,7 @@ Se recuperó el acceso por red local a Database Center y Jokxer Cloud. Los **cin
 
 ## Identidad visual y transferencia · 7 de diciembre de 2026
 
-[Ver la galería actual: seis aplicaciones, seis identidades](docs/diseno/identidades-jokxer.md).
+[Ver la galería actual: siete aplicaciones, siete identidades](docs/diseno/identidades-jokxer.md).
 
 El [Control Center](docs/control-center/control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) adoptó la J con servidores en dorado. [File Transfer](docs/infraestructura/jokxer-file-transfer.md) distingue tres portales por color y ya comprobó una descarga autenticada externa de **512 MiB**. El enlace sin sesión solo quedó verificado hasta el inicio de la descarga. [Retoma la evolución de Jokxer.dev](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/docs/sitio-web.md).
 

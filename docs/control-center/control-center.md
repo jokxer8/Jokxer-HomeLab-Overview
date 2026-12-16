@@ -1,10 +1,14 @@
 # Jokxer NAS Control Center
 
+## Media Center · 15 de diciembre de 2026
+
+Se comprobó la salud de Jellyfin desde el NAS por el enlace privado. El próximo paso es incorporar ese estado al panel con el mismo patrón de lectura que DNS Shield. El colector y la vista de Media Center siguen pendientes. [Ver el alcance y las pruebas](../infraestructura/bitacora-nas-2026-12-15.md).
+
 ## Supervisión de hosting · 12 de diciembre de 2026
 
 Control Center ya consulta el dominio oficial de la portada de la Dra. Mu-Kien Sang Ben. El corte registró HTTP 200 en la ruta local y en la pública. Esto comprueba el acceso en ese momento, no la restauración desde una copia. [Migración y validaciones del portal](../infraestructura/hosting-web.md#migración-e-identidad-del-portal--12-de-diciembre-de-2026).
 
-La supervisión multiservidor de [Jokxer DNS Shield](../infraestructura/jokxer-dns-shield.md) funciona en su propia aplicación. Integrarla con NAS Control Center sigue pendiente; no equivale al selector global NAS/AnduinOS del Plan Maestro.
+La supervisión multiservidor de [Jokxer DNS Shield](../infraestructura/jokxer-dns-shield.md) funciona en su propia aplicación. DNS Shield quedó integrado en modo de lectura en el corte del 13 de diciembre. Esto no equivale al selector global NAS/AnduinOS del Plan Maestro. [Ver el corte](../infraestructura/bitacora-nas-2026-12-14.md).
 
 [Inicio](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Respaldos](../respaldos-y-continuidad/resultados-de-respaldo.md) · [Hosting](../infraestructura/hosting-web.md)
 

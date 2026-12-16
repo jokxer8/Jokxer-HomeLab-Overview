@@ -8,15 +8,15 @@
 
 Reutilizar equipos para aprender a operar una nube privada, recuperar datos y alojar proyectos web pequeños. Debian atiende almacenamiento y servicios ligeros; otro equipo con AnduinOS se reserva para juegos, virtualización, IA local y multimedia intensiva. La documentación pública explica el método sin exponer accesos ni configuraciones privadas.
 
-## Estado vigente · 14 de diciembre de 2026
+## Estado vigente · 15 de diciembre de 2026
 
 | Frente | Estado y siguiente paso |
 |---|---|
 | [Jokxer DNS Shield](docs/infraestructura/jokxer-dns-shield.md) | Paso 9.1.70 completado: vista de lectura en Control Center, telemetría 2/2 y 10/10 reglas normales en el corte. Encabezado aprobado en escritorio. Pendientes: móvil y acceso externo. |
-| [Jokxer Media Center](docs/infraestructura/bitacora-nas-2026-12-14.md) | Jellyfin en piloto con biblioteca NFS de solo lectura. Diagnóstico de latencia entre equipos en pausa; reproducción de la muestra en Brave sin resolver. No se integra aún en Control Center. |
+| [Jokxer Media Center](docs/infraestructura/bitacora-nas-2026-12-15.md) | Validación musical aprobada: 146 canciones, diez álbumes y reproducción comprobada en una muestra. Pendiente: monitorización de solo lectura en Control Center; portadas y metadatos pospuestos. |
 | [Continuidad](docs/respaldos-y-continuidad/README.md) | R.16 sigue abierta. Se conservan respaldos y protecciones; no se certifican restauraciones nuevas. |
 
-[Bitácora del 14 de diciembre](docs/infraestructura/bitacora-nas-2026-12-14.md)
+[Bitácora del 15 de diciembre](docs/infraestructura/bitacora-nas-2026-12-15.md) · [Corte previo del 14 de diciembre](docs/infraestructura/bitacora-nas-2026-12-14.md)
 
 ## Corte histórico · 12 de diciembre de 2026
 

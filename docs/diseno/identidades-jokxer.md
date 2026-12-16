@@ -95,6 +95,6 @@ La J conecta el portafolio con las seis aplicaciones de HomeLab. Cada aplicació
 
 **Vista:** Pantalla de inicio de sesión en español, con los campos vacíos.  
 **Acceso:** [media.jokxer.dev](https://media.jokxer.dev/), portal privado. El acceso HTTPS se comprobó en la red local; no se ha verificado desde fuera en este corte.  
-[Ver el piloto y sus comprobaciones](../infraestructura/bitacora-nas-2026-12-14.md).
+[Ver la validación musical y lo que queda pendiente](../infraestructura/bitacora-nas-2026-12-15.md).
 
 [Registro inicial de pestañas](../../assets/identidad/favicon-en-pestanas.png) · [Volver al inicio de la galería](#siete-aplicaciones-siete-identidades)

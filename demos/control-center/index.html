@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Control Center · Demostración Jokxer</title>
+<style>
+:root{color-scheme:dark;font:100%/1.55 system-ui,sans-serif;background:#0a101a;color:#edf2f9}
+*{box-sizing:border-box}body{margin:0}main{max-width:70rem;margin:auto;padding:clamp(1rem,4vw,4rem)}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.25rem,6vw,4.25rem);line-height:1.08;letter-spacing:-.04em;margin:.4rem 0 .65rem}
+.eyebrow{color:#84dbba;text-transform:uppercase;letter-spacing:.18em;font-size:.82rem;font-weight:800}.muted{color:#bac8db}.sample{border-left:3px solid #84dbba;background:#142132;padding:.8rem 1rem;margin:1.5rem 0;border-radius:0 .5rem .5rem 0}.bar[hidden]{display:none}.bar{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0 1rem}button{font:inherit;font-weight:650;border:1px solid #596b83;background:#172538;color:#edf2f9;border-radius:.5rem;padding:.45rem .8rem;cursor:pointer}button[aria-pressed=true]{background:#9be3c8;border-color:#9be3c8;color:#101923}button:focus-visible,summary:focus-visible{outline:3px solid #ffd68c;outline-offset:4px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1rem}.tile{background:#132031;border:1px solid #32445c;border-radius:.8rem;padding:1.15rem;min-width:0}.tile[hidden]{display:none}.tile h3{margin:.65rem 0;font-size:1.4rem}.tag{font-size:.84rem;font-weight:800;border:1px solid currentColor;border-radius:2rem;padding:.15rem .55rem;color:#9be3c8}.fault .tag{color:#ffb4b0}.missing .tag{color:#ffd68c}.reading{margin:.55rem 0 .85rem;color:#bac8db}.next{border-top:1px solid #40546c;padding-top:.85rem}details{margin:1.4rem 0;padding:.8rem 1rem;border:1px solid #40546c;border-radius:.7rem}summary{cursor:pointer;font-weight:750}details p{margin:.6rem 0}.counts{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;color:#bac8db;margin-top:.55rem}.counts strong{color:#fff}footer{color:#bac8db;border-top:1px solid #40546c;padding-top:1rem}@media(max-width:51rem){.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr))}}
+</style></head>
+<body><main>
+<header><p class="eyebrow">Jokxer HomeLab / Laboratorio público</p><h1>NAS Control Center</h1><p class="muted">Un panel de diagnóstico que explica qué se observó y qué conviene revisar primero.</p></header>
+<p class="sample"><strong>Demostración · Datos ficticios.</strong> No es un panel en vivo. No se conecta al NAS ni permite cambiar su configuración.</p>
+<section aria-labelledby="vista"><h2 id="vista">Estado de los servicios</h2>
+<div class="counts" aria-label="Resumen de la muestra"><span><strong>1</strong> operativo</span><span><strong>1</strong> falla confirmada</span><span><strong>1</strong> sin datos</span></div>
+<div class="bar" role="group" aria-label="Filtrar por estado" hidden>
+<button type="button" data-filter="all" aria-pressed="true">Todos</button><button type="button" data-filter="healthy" aria-pressed="false">Operativo</button><button type="button" data-filter="fault" aria-pressed="false">Falla confirmada</button><button type="button" data-filter="missing" aria-pressed="false">Sin datos</button>
+</div>
+<p id="count" class="muted" aria-live="polite">3 servicios en la vista.</p>
+<div class="grid">
+<article class="tile healthy" data-status="healthy"><span class="tag">Operativo</span><h3>Nube privada</h3><p><strong>Respondió a la comprobación.</strong></p><p class="reading">Última señal de la muestra: respuesta exitosa.</p><p class="next"><strong>Qué haría:</strong> mantendría el seguimiento. Una respuesta no confirma que los respaldos puedan restaurarse.</p></article>
+<article class="tile fault" data-status="fault"><span class="tag">Falla confirmada</span><h3>Copias programadas</h3><p><strong>Terminó con error.</strong></p><p class="reading">Última señal de la muestra: ejecución fallida; no se generó una copia nueva.</p><p class="next"><strong>Qué haría:</strong> revisaría el registro y confirmaría la última copia válida antes de repetir la tarea.</p></article>
+<article class="tile missing" data-status="missing"><span class="tag">Sin datos</span><h3>Biblioteca multimedia</h3><p><strong>No hay una lectura reciente.</strong></p><p class="reading">Última señal de la muestra: el colector no reportó a tiempo.</p><p class="next"><strong>Qué haría:</strong> comprobaría el colector antes de declarar una caída o reiniciar el servicio.</p></article>
+</div></section>
+<details><summary>Qué demuestra este recorrido?</summary><p>Una falla confirmada tiene evidencia del problema. Si no llegó una medición, todavía falta comprobar el estado. Separar los dos casos evita reinicios innecesarios y ayuda a priorizar.</p></details>
+<footer>Demostración independiente • Sin credenciales, servicios externos ni telemetría real.</footer>
+</main><script>
+'use strict';
+const group = document.querySelector('.bar');
+const buttons = [...group.querySelectorAll('button')];
+const tiles = [...document.querySelectorAll('[data-status]')];
+const count = document.querySelector('#count');
+function select(filter) {
+  let visible = 0;
+  for (const tile of tiles) {
+    tile.hidden = filter !== 'all' && tile.dataset.status !== filter;
+    if (!tile.hidden) visible++;
+  }
+  for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.filter === filter));
+  count.textContent = visible === 1 ? '1 servicio en la vista.' : visible + ' servicios en la vista.';
+}
+for (const button of buttons) button.addEventListener('click', () => select(button.dataset.filter));
+group.removeAttribute('hidden');
+</script></body></html>

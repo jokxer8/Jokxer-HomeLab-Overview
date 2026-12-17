@@ -1,5 +1,7 @@
 # Jokxer NAS Control Center
 
+**[Abrir la guía de la demo descargable](../../demos/control-center/README.md):** tres estados con datos ficticios, sin acceso al NAS.
+
 ## Media Center · 15 de diciembre de 2026
 
 Se comprobó la salud de Jellyfin desde el NAS por el enlace privado. El próximo paso es incorporar ese estado al panel con el mismo patrón de lectura que DNS Shield. El colector y la vista de Media Center siguen pendientes. [Ver el alcance y las pruebas](../infraestructura/bitacora-nas-2026-12-15.md).

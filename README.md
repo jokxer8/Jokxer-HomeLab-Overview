@@ -17,6 +17,12 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 
 **Encuentra lo que buscas:** [Índice por tema](docs/README.md) · [Control Center](docs/control-center/README.md) · [Infraestructura y servicios](docs/infraestructura/README.md) · [Respaldos y continuidad](docs/respaldos-y-continuidad/README.md) · [Diseño e interfaces](docs/diseno/README.md)
 
+## Empieza por aquí
+
+- [Probar la demo del Control Center](demos/control-center/README.md): distingue tres estados con datos ficticios, sin acceder al NAS.
+- [Consultar pruebas y alcance](#resultados-verificables): qué se comprobó y qué sigue abierto.
+- [Ver las siete identidades](docs/diseno/identidades-jokxer.md): interfaces, capturas e identidad visual.
+
 ## Estado actual · 15 de diciembre de 2026
 
 | Frente | Estado y siguiente paso |
@@ -26,81 +32,6 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 | [Continuidad](docs/respaldos-y-continuidad/README.md) | R.16 sigue abierta. Se conservan respaldos y protecciones; no se certifican restauraciones nuevas. |
 
 [Bitácora del 15 de diciembre](docs/infraestructura/bitacora-nas-2026-12-15.md) · [Corte previo del 14 de diciembre](docs/infraestructura/bitacora-nas-2026-12-14.md)
-
-## Corte histórico · 12 de diciembre de 2026
-
-| Frente | Qué avanzó |
-|---|---|
-| [Jokxer DNS Shield](docs/infraestructura/jokxer-dns-shield.md) | Los dos motores siguen operativos. El panel propio muestra telemetría autenticada de ambos equipos en nueve módulos; la interfaz definitiva todavía no está desplegada. |
-| [Recuperación DNS](docs/respaldos-y-continuidad/README.md) | Cuatro paquetes protegidos; restauración funcional del primario en laboratorio. En el secundario se comprobó la estructura, no el arranque desde su copia. |
-| [Alojamiento web](docs/infraestructura/hosting-web.md) | La portada de la Dra. Mu-Kien Sang Ben migró a [mukiensang.com](https://mukiensang.com/), estrenó la identidad MKS y ya se supervisa por su dominio oficial. |
-| [File Transfer](docs/infraestructura/jokxer-file-transfer.md#alta-de-colaboradores--12-de-diciembre-de-2026) | Alta de un colaborador en el grupo de consulta y descarga ya validado; no se ha comprobado el primer acceso de esa cuenta. |
-
-**Siguiente hito:** concluir la validación administrativa de DNS Shield; la escritura sigue deshabilitada. Quedan la revisión móvil, el despliegue definitivo, la integración con Control Center y la prueba de Split DNS desde otra red física. **R.16 continúa abierta** y los respaldos existentes siguen activos.
-
-[Plan Maestro](PLAN-MAESTRO.md) · [Diseño y resultados del panel](docs/infraestructura/jokxer-dns-shield.md#de-dos-motores-dns-a-un-panel-propio) · [Energía y administración local](docs/infraestructura/energia-dos-equipos-2026-12-10.md)
-
-## Corte histórico · 10 de diciembre de 2026
-
-**Jokxer DNS Shield opera en la red doméstica.** Debian NAS funciona como DNS primario y AnduinOS como secundario. Al detener solo el DNS del NAS, el secundario respondió por UDP y TCP y mantuvo el bloqueo de prueba. Se restauró el primario y se validó la distribución automática por DHCP. La prueba no mide qué tarda cada dispositivo en cambiar de servidor.
-
-**Ambos equipos siguen prestando servicio con la tapa cerrada.** La retroiluminación se apagó en las pruebas y recuperó el brillo al abrir la tapa, según telemetría. El ajuste no es una medición del ahorro eléctrico ni una prueba tras reinicio.
-
-**Punto de reanudación en ese corte: 9.1.58.** Quedan la compatibilidad con más aplicaciones, excepciones, sincronización de políticas, portal privado, identidad visual, integración con Control Center y respaldo probado. La recuperación general R.16 se sigue verificando por separado.
-
-[DNS Shield: pruebas y pendientes](docs/infraestructura/jokxer-dns-shield.md) · [Energía y administración local](docs/infraestructura/energia-dos-equipos-2026-12-10.md) · [Plan Maestro](PLAN-MAESTRO.md)
-
-## Corte histórico · 9 de diciembre de 2026
-
-Se recuperó el acceso por red local a Database Center y Jokxer Cloud. Los **cinco portales privados** respondieron por HTTPS desde Windows tras retirar la redirección y los accesos temporales. En casa se usa red local directa; fuera, Tailscale se activa manualmente. La ruta por Tailscale se verificó antes de la limpieza, no desde otra red física después de ella.
-
-**Database Center:** PostgreSQL y MariaDB se restauraron por separado en un entorno aislado. Se observó un respaldo automático y la vista de bases de datos se integró en Control Center. Quedan pendientes la restauración de CloudBeaver y la validación específica de la pantalla. **File Transfer:** KeepAlive V2 pasó su comprobación inicial; la duración de la sesión sigue en observación.
-
-**Punto al cerrar esa jornada:** inspeccionar el DNS antes de iniciar DNS Shield (9.1.1). El estado actual aparece al comienzo.
-
-[Cierre de conectividad](docs/respaldos-y-continuidad/conectividad-nas-2026-12-09.md) · [Pruebas de Database Center](docs/infraestructura/jokxer-database-center.md) · [Plan Maestro](PLAN-MAESTRO.md)
-
-## Corte histórico · 8 de diciembre de 2026
-
-![Resumen del avance de File Transfer, Jokxer Cloud y Database Center, con su próxima comprobación](assets/diagramas/avance-homelab-2026-12-08.svg)
-
-| Servicio | Avance comprobado | Qué falta |
-|---|---|---|
-| [Jokxer File Transfer](docs/respaldos-y-continuidad/file-transfer-respaldo-y-telemetria.md) | Respaldo de infraestructura verificado en dos ubicaciones e integración de solo lectura en Control Center. 9/9 colectores disponibles en el corte. | Observar los primeros ciclos naturales, completar la integridad progresiva y validar una copia independiente del contenido masivo. Retención efectiva y purga deshabilitadas. |
-| [Jokxer Cloud](docs/infraestructura/jokxer-cloud.md) | Nextcloud operativo con UI v2.3 y recursos propios incorporados al mecanismo de copia. | Confirmar el contenido de la primera copia programada con los nuevos recursos y revisar los últimos cambios visuales. |
-| [Jokxer Database Center](docs/infraestructura/jokxer-database-center.md) | PostgreSQL y MariaDB conectados desde CloudBeaver; acceso Crimson Graphite v1.1 aprobado. | Verificar persistencia de conexión, recuperación de los motores, integración con el panel y consolidación del paquete gráfico. |
-
-[Línea gráfica y decisiones de diseño](docs/diseno/linea-visual-homelab.md) · [Plan Maestro](PLAN-MAESTRO.md). Estos avances no cierran el plan de recuperación general R.16.
-
-## Nuevo enfoque · Control Center como núcleo de supervisión
-
-[![Arquitectura conceptual de Control Center y los servicios del HomeLab](assets/diagramas/control-center-arquitectura-conceptual.svg)](docs/control-center/enfoque-control-center.md)
-
-**Nuevo enfoque:** Control Center será la aplicación principal de desarrollo propio. Integrará estados, alertas y evidencia de servicios independientes mediante API y colectores, sin reemplazar sus interfaces ni ampliar los permisos del panel. [Ver la decisión, los servicios en uso y la hoja de ruta](docs/control-center/enfoque-control-center.md).
-
-## Identidad visual y transferencia · 7 de diciembre de 2026
-
-[Ver la galería actual: siete aplicaciones, siete identidades](docs/diseno/identidades-jokxer.md).
-
-El [Control Center](docs/control-center/control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) adoptó la J con servidores en dorado. [File Transfer](docs/infraestructura/jokxer-file-transfer.md) distingue tres portales por color y ya comprobó una descarga autenticada externa de **512 MiB**. El enlace sin sesión solo quedó verificado hasta el inicio de la descarga. [Retoma la evolución de Jokxer.dev](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/docs/sitio-web.md).
-
-## Corte anterior · 5 de diciembre de 2026
-
-**Recuperé tres sistemas en aislamiento:** Control Center, Hosting y Nextcloud. La evaluación integrada pasó **27/27 comprobaciones**; **15/16 fases** cerradas, con R.16 aún abierta. En paralelo, [Jokxer File Transfer](docs/infraestructura/jokxer-file-transfer.md) reservó **2 TB** para una biblioteca única y mostró su página de acceso HTTPS. La descarga externa y los permisos desde Internet aún no están certificados.
-
-[Resultados, dificultades y límites de la recuperación](docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md)
-
-## Corte anterior · 4 de diciembre de 2026
-
-**Red local comprobada, acceso remoto manual en Windows y producción protegida.** El panel privado respondió por HTTPS en LAN. Se auditaron **29 scripts y 5 tareas** y se prepararon **8 adaptaciones** para el respaldo de Windows. El despliegue se detuvo preventivamente y quedaron **8/8 originales intactos**. La recuperación va por **14 de 16 fases**, no el ecosistema completo.
-
-[Qué probé, por qué se detuvo el cambio y qué falta](docs/respaldos-y-continuidad/continuidad-nas-2026-12-04.md)
-
-## Corte anterior · 3 de diciembre de 2026
-
-**El NAS recuperó sus servicios tras un reinicio controlado.** La prueba posterior de recuperación eléctrica comprobó **9/9 servicios principales**. Windows recibió **dos respaldos pendientes** por LAN y se cotejaron **7/7 generaciones** del Control Center en tres medios. El apagado preventivo funcionó en un corte controlado; el encendido RTC solo quedó comprobado con alimentación externa. El cliente VPN de Windows sigue pendiente.
-
-[Qué falló, qué se corrigió y qué falta probar](docs/respaldos-y-continuidad/continuidad-nas-2026-12-03.md)
 
 ## El proyecto
 
@@ -178,3 +109,82 @@ Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. 
 ## Documentación y alcance
 
 [Plan Maestro](PLAN-MAESTRO.md) · [Caso del portal](https://github.com/jokxer8/Portal-Mukien-Sang-Ben-Overview) · [Perfil de Jokxer8](https://github.com/jokxer8#homelab-y-nas). No se publican rutas, direcciones, registros internos ni secretos.
+
+## Historial de cortes
+
+Estos registros conservan el estado de cada fecha. Para decidir el próximo paso, usa primero el corte más reciente de esta portada y el Plan Maestro.
+
+### Corte histórico · 12 de diciembre de 2026
+
+| Frente | Qué avanzó |
+|---|---|
+| [Jokxer DNS Shield](docs/infraestructura/jokxer-dns-shield.md) | Los dos motores siguen operativos. El panel propio muestra telemetría autenticada de ambos equipos en nueve módulos; la interfaz definitiva todavía no está desplegada. |
+| [Recuperación DNS](docs/respaldos-y-continuidad/README.md) | Cuatro paquetes protegidos; restauración funcional del primario en laboratorio. En el secundario se comprobó la estructura, no el arranque desde su copia. |
+| [Alojamiento web](docs/infraestructura/hosting-web.md) | La portada de la Dra. Mu-Kien Sang Ben migró a [mukiensang.com](https://mukiensang.com/), estrenó la identidad MKS y ya se supervisa por su dominio oficial. |
+| [File Transfer](docs/infraestructura/jokxer-file-transfer.md#alta-de-colaboradores--12-de-diciembre-de-2026) | Alta de un colaborador en el grupo de consulta y descarga ya validado; no se ha comprobado el primer acceso de esa cuenta. |
+
+**Siguiente hito:** concluir la validación administrativa de DNS Shield; la escritura sigue deshabilitada. Quedan la revisión móvil, el despliegue definitivo, la integración con Control Center y la prueba de Split DNS desde otra red física. **R.16 continúa abierta** y los respaldos existentes siguen activos.
+
+[Plan Maestro](PLAN-MAESTRO.md) · [Diseño y resultados del panel](docs/infraestructura/jokxer-dns-shield.md#de-dos-motores-dns-a-un-panel-propio) · [Energía y administración local](docs/infraestructura/energia-dos-equipos-2026-12-10.md)
+
+### Corte histórico · 10 de diciembre de 2026
+
+**Jokxer DNS Shield opera en la red doméstica.** Debian NAS funciona como DNS primario y AnduinOS como secundario. Al detener solo el DNS del NAS, el secundario respondió por UDP y TCP y mantuvo el bloqueo de prueba. Se restauró el primario y se validó la distribución automática por DHCP. La prueba no mide qué tarda cada dispositivo en cambiar de servidor.
+
+**Ambos equipos siguen prestando servicio con la tapa cerrada.** La retroiluminación se apagó en las pruebas y recuperó el brillo al abrir la tapa, según telemetría. El ajuste no es una medición del ahorro eléctrico ni una prueba tras reinicio.
+
+**Punto de reanudación en ese corte: 9.1.58.** Quedan la compatibilidad con más aplicaciones, excepciones, sincronización de políticas, portal privado, identidad visual, integración con Control Center y respaldo probado. La recuperación general R.16 se sigue verificando por separado.
+
+[DNS Shield: pruebas y pendientes](docs/infraestructura/jokxer-dns-shield.md) · [Energía y administración local](docs/infraestructura/energia-dos-equipos-2026-12-10.md) · [Plan Maestro](PLAN-MAESTRO.md)
+
+### Corte histórico · 9 de diciembre de 2026
+
+Se recuperó el acceso por red local a Database Center y Jokxer Cloud. Los **cinco portales privados** respondieron por HTTPS desde Windows tras retirar la redirección y los accesos temporales. En casa se usa red local directa; fuera, Tailscale se activa manualmente. La ruta por Tailscale se verificó antes de la limpieza, no desde otra red física después de ella.
+
+**Database Center:** PostgreSQL y MariaDB se restauraron por separado en un entorno aislado. Se observó un respaldo automático y la vista de bases de datos se integró en Control Center. Quedan pendientes la restauración de CloudBeaver y la validación específica de la pantalla. **File Transfer:** KeepAlive V2 pasó su comprobación inicial; la duración de la sesión sigue en observación.
+
+**Punto al cerrar esa jornada:** inspeccionar el DNS antes de iniciar DNS Shield (9.1.1). El estado actual aparece al comienzo.
+
+[Cierre de conectividad](docs/respaldos-y-continuidad/conectividad-nas-2026-12-09.md) · [Pruebas de Database Center](docs/infraestructura/jokxer-database-center.md) · [Plan Maestro](PLAN-MAESTRO.md)
+
+### Corte histórico · 8 de diciembre de 2026
+
+![Resumen del avance de File Transfer, Jokxer Cloud y Database Center, con su próxima comprobación](assets/diagramas/avance-homelab-2026-12-08.svg)
+
+| Servicio | Avance comprobado | Qué falta |
+|---|---|---|
+| [Jokxer File Transfer](docs/respaldos-y-continuidad/file-transfer-respaldo-y-telemetria.md) | Respaldo de infraestructura verificado en dos ubicaciones e integración de solo lectura en Control Center. 9/9 colectores disponibles en el corte. | Observar los primeros ciclos naturales, completar la integridad progresiva y validar una copia independiente del contenido masivo. Retención efectiva y purga deshabilitadas. |
+| [Jokxer Cloud](docs/infraestructura/jokxer-cloud.md) | Nextcloud operativo con UI v2.3 y recursos propios incorporados al mecanismo de copia. | Confirmar el contenido de la primera copia programada con los nuevos recursos y revisar los últimos cambios visuales. |
+| [Jokxer Database Center](docs/infraestructura/jokxer-database-center.md) | PostgreSQL y MariaDB conectados desde CloudBeaver; acceso Crimson Graphite v1.1 aprobado. | Verificar persistencia de conexión, recuperación de los motores, integración con el panel y consolidación del paquete gráfico. |
+
+[Línea gráfica y decisiones de diseño](docs/diseno/linea-visual-homelab.md) · [Plan Maestro](PLAN-MAESTRO.md). Estos avances no cierran el plan de recuperación general R.16.
+
+### Nuevo enfoque · Control Center como núcleo de supervisión
+
+[![Arquitectura conceptual de Control Center y los servicios del HomeLab](assets/diagramas/control-center-arquitectura-conceptual.svg)](docs/control-center/enfoque-control-center.md)
+
+**Nuevo enfoque:** Control Center será la aplicación principal de desarrollo propio. Integrará estados, alertas y evidencia de servicios independientes mediante API y colectores, sin reemplazar sus interfaces ni ampliar los permisos del panel. [Ver la decisión, los servicios en uso y la hoja de ruta](docs/control-center/enfoque-control-center.md).
+
+### Identidad visual y transferencia · 7 de diciembre de 2026
+
+[Ver la galería actual: siete aplicaciones, siete identidades](docs/diseno/identidades-jokxer.md).
+
+El [Control Center](docs/control-center/control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) adoptó la J con servidores en dorado. [File Transfer](docs/infraestructura/jokxer-file-transfer.md) distingue tres portales por color y ya comprobó una descarga autenticada externa de **512 MiB**. El enlace sin sesión solo quedó verificado hasta el inicio de la descarga. [Retoma la evolución de Jokxer.dev](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/docs/sitio-web.md).
+
+### Corte anterior · 5 de diciembre de 2026
+
+**Recuperé tres sistemas en aislamiento:** Control Center, Hosting y Nextcloud. La evaluación integrada pasó **27/27 comprobaciones**; **15/16 fases** cerradas, con R.16 aún abierta. En paralelo, [Jokxer File Transfer](docs/infraestructura/jokxer-file-transfer.md) reservó **2 TB** para una biblioteca única y mostró su página de acceso HTTPS. La descarga externa y los permisos desde Internet aún no están certificados.
+
+[Resultados, dificultades y límites de la recuperación](docs/respaldos-y-continuidad/recuperacion-nas-2026-12-05.md)
+
+### Corte anterior · 4 de diciembre de 2026
+
+**Red local comprobada, acceso remoto manual en Windows y producción protegida.** El panel privado respondió por HTTPS en LAN. Se auditaron **29 scripts y 5 tareas** y se prepararon **8 adaptaciones** para el respaldo de Windows. El despliegue se detuvo preventivamente y quedaron **8/8 originales intactos**. La recuperación va por **14 de 16 fases**, no el ecosistema completo.
+
+[Qué probé, por qué se detuvo el cambio y qué falta](docs/respaldos-y-continuidad/continuidad-nas-2026-12-04.md)
+
+### Corte anterior · 3 de diciembre de 2026
+
+**El NAS recuperó sus servicios tras un reinicio controlado.** La prueba posterior de recuperación eléctrica comprobó **9/9 servicios principales**. Windows recibió **dos respaldos pendientes** por LAN y se cotejaron **7/7 generaciones** del Control Center en tres medios. El apagado preventivo funcionó en un corte controlado; el encendido RTC solo quedó comprobado con alimentación externa. El cliente VPN de Windows sigue pendiente.
+
+[Qué falló, qué se corrigió y qué falta probar](docs/respaldos-y-continuidad/continuidad-nas-2026-12-03.md)

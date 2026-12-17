@@ -8,4 +8,6 @@
 | [Infraestructura y servicios](infraestructura/README.md) | Cómo se organiza el NAS y qué funciones cumplen sus servicios. |
 | [DNS Shield](infraestructura/jokxer-dns-shield.md) · [Energía](infraestructura/energia-dos-equipos-2026-12-10.md) | DNS redundante, panel propio, recuperación del primario y operación con tapa cerrada. |
 | [Respaldos y continuidad](respaldos-y-continuidad/README.md) | Resultados de recuperación y registros en orden del más reciente al más antiguo. |
-| [Diseño e interfaces](diseno/README.md) | Favicons originales y capturas reales de las cinco aplicaciones, reunidos en una galería. |
+| [Diseño e interfaces](diseno/README.md) | Favicons originales y capturas reales de las siete aplicaciones, reunidos en una galería. |
+
+[Demo descargable del Control Center](../demos/control-center/README.md) · [Bitácora operativa del 15 de diciembre](infraestructura/bitacora-nas-2026-12-15.md).

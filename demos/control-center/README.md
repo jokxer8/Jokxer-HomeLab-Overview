@@ -20,4 +20,12 @@ Esta muestra permite explorar una decisión del panel: **una falla confirmada re
 
 Un archivo HTML con CSS y JavaScript, sin dependencias ni instalación. El filtro actualiza los resultados visibles y anuncia el recuento. No hay credenciales, rutas privadas, conexión al NAS ni solicitudes externas. Esta demostración no mide disponibilidad ni comprueba respaldos reales.
 
-Se comprobaron los cuatro resultados del filtro y el estado de sus controles usando un DOM simulado. Esta comprobación no sustituye una revisión visual en distintos navegadores.
+## Prueba reproducible sin dependencias
+
+Con Node.js instalado, abre esta carpeta y ejecuta:
+
+```bash
+node --test verifica-demo.test.mjs
+```
+
+La [prueba](verifica-demo.test.mjs) lee el HTML publicado y ejecuta su JavaScript contra un DOM simulado. Comprueba la vista inicial, los tres filtros y cómo se restablecen. También comprueba el recuento accesible, la indicación de datos ficticios y la política que bloquea conexiones. Pasaron cinco pruebas. Queda pendiente comprobar la presentación en un navegador, tanto en escritorio como en móvil.

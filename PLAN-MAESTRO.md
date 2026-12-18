@@ -8,7 +8,18 @@
 
 Reutilizar equipos para aprender a operar una nube privada, recuperar datos y alojar proyectos web pequeños. Debian atiende almacenamiento y servicios ligeros; otro equipo con AnduinOS se reserva para juegos, virtualización, IA local y multimedia intensiva. La documentación pública explica el método sin exponer accesos ni configuraciones privadas.
 
-## Estado vigente · 15 de diciembre de 2026
+## Estado vigente · 18 de diciembre de 2026
+
+| Frente | Estado y siguiente paso |
+|---|---|
+| [Jokxer Media Center](docs/infraestructura/bitacora-nas-2026-12-18.md#qué-entregué) | Vista de solo lectura desplegada y verificada en escritorio; telemetría cada cinco minutos. Próximo: comprobar una reproducción en curso y después la lectura de datos degradados. |
+| [Jokxer Database Center](docs/infraestructura/jokxer-database-center.md) | Pantalla validada con telemetría real de los tres servicios. Sigue pendiente la restauración de CloudBeaver. |
+| [Jokxer DNS Shield](docs/infraestructura/jokxer-dns-shield.md) | Integración de lectura previa conservada. Siguen pendientes la revisión móvil y la prueba desde otra red física. |
+| [Arranque y continuidad](docs/infraestructura/bitacora-nas-2026-12-18.md) | Ethernet como conexión automática del NAS; enlaces privados y servicios comprobados. Tres incidencias de respaldo por revisar. R.16 sigue abierta. |
+
+**Pausa operativa:** último paso completado **1.45**; se retoma por **1.46**, validación de reproducción activa. [Evidencia y próximos pasos](docs/infraestructura/bitacora-nas-2026-12-18.md).
+
+## Corte histórico · 15 de diciembre de 2026
 
 | Frente | Estado y siguiente paso |
 |---|---|

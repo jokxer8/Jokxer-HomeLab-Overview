@@ -2,6 +2,10 @@
 
 **[Abrir la guía de la demo descargable](../../demos/control-center/README.md):** tres estados con datos ficticios, sin acceso al NAS.
 
+## Media Center · 18 de diciembre de 2026
+
+La vista privada **15 — Centro multimedia** ya recibe la telemetría de Jellyfin y se verificó en escritorio. La muestra incluyó **6 bibliotecas y 146 canciones**. Tras corregir los permisos de los archivos estáticos se comprobó el tipo de contenido de los **5 recursos** revisados. Queda pendiente confirmar una reproducción en curso y cómo se presenta la telemetría degradada. [Bitácora y alcance](../infraestructura/bitacora-nas-2026-12-18.md).
+
 ## Media Center · 15 de diciembre de 2026
 
 Se comprobó la salud de Jellyfin desde el NAS por el enlace privado. El próximo paso es incorporar ese estado al panel con el mismo patrón de lectura que DNS Shield. El colector y la vista de Media Center siguen pendientes. [Ver el alcance y las pruebas](../infraestructura/bitacora-nas-2026-12-15.md).

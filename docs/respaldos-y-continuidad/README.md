@@ -1,5 +1,6 @@
 # Respaldos y continuidad
 
+- [18 dic. · Incidencias de respaldo y alcance](../infraestructura/bitacora-nas-2026-12-18.md#qué-entregué). Tres incidencias en revisión; R.16 sigue abierta.
 - [12 dic · Respaldos DNS y alcance de la restauración](../infraestructura/jokxer-dns-shield.md#evidencia-del-corte). Las copias existentes siguen activas; R.16 continúa abierta.
 
 [Índice documental](../README.md) · [Inicio del repositorio](../../README.md)

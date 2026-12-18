@@ -4,7 +4,11 @@
 
 Jokxer Database Center permite administrar PostgreSQL y MariaDB desde [CloudBeaver Community](https://dbeaver.com/docs/cloudbeaver/). Los motores son independientes de la base de datos interna de Nextcloud. La consola no publica los motores en Internet.
 
-## Corte operativo · 9 de diciembre de 2026
+## Validación del panel · 17 de diciembre de 2026
+
+El módulo **13 — Centro de bases de datos** mostró telemetría real de los tres servicios. PostgreSQL y MariaDB reportaron salud; CloudBeaver estaba en ejecución, sin comprobación de salud equivalente. El horario de la tarea programada coincidió con la hora local al revisar; eso no comprueba su siguiente ejecución. La restauración de CloudBeaver no se ha validado. [Corte operativo](bitacora-nas-2026-12-18.md).
+
+## Corte histórico · 9 de diciembre de 2026
 
 | Comprobación | Resultado y alcance |
 |---|---|

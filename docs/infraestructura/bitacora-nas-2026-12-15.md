@@ -16,6 +16,8 @@ Debian conserva los archivos y AnduinOS ejecuta Jellyfin. Durante el piloto del 
 
 El resultado no cierra la incidencia de vídeo en Brave ni certifica el rendimiento sostenido, el acceso desde otra red o la recuperación desde una copia. Un catálogo que se actualiza, un medio que se reproduce y un servicio que responde a salud son tres comprobaciones diferentes.
 
+> Este es un corte histórico. Consulta la [bitácora del 18 de diciembre](bitacora-nas-2026-12-18.md) para el estado y el punto de reanudación vigentes.
+
 ## Punto de reanudación
 
 El proyecto quedó en pausa a la **1:37 p. m. de Santo Domingo**. Lo siguiente es incorporar la disponibilidad de Media Center al Control Center en **solo lectura**, siguiendo el modelo de DNS Shield. Se revisó la arquitectura existente; el nuevo colector, su ejecución automática y su vista todavía no están implementados. La supervisión básica no debe requerir credenciales administrativas. **R.16 sigue abierta.**

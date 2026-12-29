@@ -1,0 +1,26 @@
+# Jokxer Document Center · validación de lectura, escritura e importación
+
+[Inicio](../../README.md) · [Infraestructura](README.md) · [Evolución del HomeLab](bitacora-nas-2026-12-29.md)
+
+**29 de diciembre de 2026 · Laboratorio de desarrollo.** El objetivo es que la gestión documental no solo clasifique y encuentre información, sino que respete los permisos y conserve los archivos.
+
+## De la lectura a las operaciones autorizadas
+
+| Qué comprobé | Resultado |
+|---|---|
+| Permisos efectivos de cinco perfiles ficticios | 359/359 controles; 270 evaluaciones de autorización de operaciones masivas, sin ejecutarlas. |
+| Restricciones de escritura | 36/36 solicitudes locales denegadas según la política; 113 controles de la batería. |
+| Edición legítima | Se modificó un metadato de prueba, se comprobó persistencia y se recuperó el valor original; operación de propiedad no autorizada rechazada. |
+| Importación controlada | Dos documentos ficticios nuevos procesados con OCR, originales cotejados y acceso según el escenario. |
+| Importación sin autorización | 2/2 rechazos, 39 controles. |
+| Integridad al cerrar | 11 documentos de laboratorio, 33/33 artefactos íntegros; cuentas temporales desactivadas y tres componentes saludables en la muestra. |
+
+## Aprendizajes de ingeniería
+
+Una comprobación de permisos en memoria y una solicitud HTTP real no son lo mismo. Una respuesta de rechazo tampoco tiene que tener el formato que esperaba una prueba. Si el verificador falla, hay que distinguir un fallo del producto de un criterio de prueba incorrecto. Además, al detectar que una importación ya se había completado, se recuperó su evidencia en vez de repetirla. Estas decisiones evitan duplicación, cambios innecesarios y conclusiones incorrectas.
+
+## Alcance y siguientes pasos
+
+Servicio orientado al uso personal, con pruebas locales y datos ficticios. El uso por terceros requiere validaciones adicionales; no se acredita una solución multiusuario completa, restauración de respaldos, integración con el panel ni acceso desde otra red física. Los controles incluyen verificaciones de integridad repetidas; no representan funcionalidades independientes. El siguiente frente documentado es el respaldo y su restauración, seguido de integración de supervisión y consolidación, conforme al Plan Maestro.
+
+La publicación no contiene registros de conexión, configuraciones, datos documentales, credenciales ni detalles privados. No se realizaron nuevas pruebas de infraestructura para redactarla.

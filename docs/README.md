@@ -4,7 +4,8 @@
 
 | Tema | Qué encontrarás |
 |---|---|
-| [29 dic. · Corte vigente](infraestructura/bitacora-nas-2026-12-29.md) | Media Center, Document Center, red y continuidad: resultados y pendientes. |
+| [29 dic. · Document Center (tarde)](infraestructura/document-center-validacion-2026-12-29.md) | Escritura, importación, integridad y alcance de uso personal. |
+| [29 dic. · Corte general](infraestructura/bitacora-nas-2026-12-29.md) | Media Center, Document Center, red y continuidad: resultados y pendientes. |
 | [Acceso privado y Tailscale](respaldos-y-continuidad/acceso-privado-2026-12-29.md) | Diferencia entre configuración, LAN, VPN y validación externa real. |
 | [Control Center](control-center/README.md) | Qué hace el panel, el enfoque de integración y la identidad V2. |
 | [Infraestructura y servicios](infraestructura/README.md) | Cómo se organiza el NAS y qué funciones cumplen sus servicios. |

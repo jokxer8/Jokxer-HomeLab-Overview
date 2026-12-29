@@ -12,7 +12,7 @@
 | Database Center | Consola HTTPS en LAN/VPN; telemetría del panel validada localmente | Pendiente |
 | DNS Shield | Redundancia local y resolución coherente; Split DNS controlado dentro del hogar | Pendiente |
 | Media Center | Reproducción y panel de escritorio verificados localmente | Pendiente |
-| Document Center | Acceso privado local y permisos de lectura probados | Pendiente |
+| Document Center | Acceso privado local; lectura, escritura e importación comprobadas en laboratorio | Pendiente |
 | AnduinOS | SSH y conectividad local; participa en DNS/media | Configuración VPN por rectificar y prueba externa pendiente |
 
 En los controles del 12 dic. el cliente seguía dentro de la red doméstica. Un servicio preparado para la VPN no se considera validado externamente por ese solo hecho. Los sitios publicados para visitantes tienen su propia política de exposición; su disponibilidad no certifica la VPN. No se divulgaron información de conexión, reglas de red ni registros internos.

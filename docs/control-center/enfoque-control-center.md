@@ -19,7 +19,7 @@ La personalización seguirá respetando las licencias y la atribución de cada p
 | Nextcloud | Nube privada, sincronización y archivos. | En uso, con información ya visible en el panel; no implica que toda su administración esté integrada. |
 | File Transfer | Gestión y transferencia de archivos con acceso por roles. | SFTPGo en uso. Su integración de lectura ya fue comprobada; [histórico específico pendiente](../respaldos-y-continuidad/file-transfer-respaldo-y-telemetria.md). |
 | Media Center | Biblioteca y reproducción multimedia. | En hoja de ruta. El NAS aporta el almacenamiento; AnduinOS se reserva para el procesamiento intensivo. |
-| Document Center | Clasificación, consulta y digitalización documental. | En hoja de ruta. |
+| Document Center | Clasificación, consulta y digitalización documental. | Servicio validado localmente para uso personal; integración con el panel pendiente. |
 | Bases de datos | Almacenamiento para aplicaciones y proyectos. | [Database Center](../infraestructura/jokxer-database-center.md) conecta los dos motores en su propia consola. Integrado en Control Center; falta validar específicamente la pantalla. |
 | Game Library | Catálogo y consulta de la biblioteca de juegos. | En hoja de ruta; no equivale a servidores de juegos. |
 | [DNS Shield](../infraestructura/jokxer-dns-shield.md) | Filtrado DNS con excepciones para aplicaciones que lo necesiten. | Operativo en la red doméstica; integración en el panel pendiente. |

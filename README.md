@@ -28,7 +28,7 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 | Frente | Resultado comprobado |
 |---|---|
 | [Jokxer Media Center](docs/infraestructura/bitacora-nas-2026-12-29.md) | Reproducción real detectada y nueva vista de supervisión; revisión visual de escritorio 12/12. |
-| [Jokxer Document Center](docs/infraestructura/bitacora-nas-2026-12-29.md#un-caso-de-aprendizaje-permisos-documentales) | Búsqueda y aislamiento en laboratorio: 92/92 consultas, 144 solicitudes y 27 archivos conservados. |
+| [Jokxer Document Center](docs/infraestructura/document-center-validacion-2026-12-29.md) | Lectura, escritura e importación controladas en laboratorio; 11 documentos ficticios y 33/33 archivos íntegros. |
 | [Red y acceso privado](docs/respaldos-y-continuidad/acceso-privado-2026-12-29.md) | DNS coherente en ocho nombres; retorno Ethernet/SSH de ambos servidores. Nueva prueba externa por servicio pendiente. |
 | [Database Center](docs/infraestructura/jokxer-database-center.md) y [DNS Shield](docs/infraestructura/jokxer-dns-shield.md) | Telemetría de lectura y DNS redundante. Recuperación de la consola de bases de datos y del DNS secundario pendientes. |
 | [Continuidad](docs/infraestructura/bitacora-nas-2026-12-29.md) | Fuentes y personalizaciones versionadas de forma privada; recuperación integral pendiente. |
@@ -125,7 +125,7 @@ Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. 
 
 ## Siguiente etapa
 
-- **Document Center:** restricciones de escritura/modificación y validación integral; después, integración y recuperación.
+- **Document Center:** uso personal; respaldo y restauración por validar, integración pendiente. Uso por terceros requiere comprobaciones adicionales.
 - **Acceso privado:** [verificación por servicio desde una conexión realmente externa](docs/respaldos-y-continuidad/acceso-privado-2026-12-29.md), sin ampliar exposición.
 - **Continuidad:** registrar disparos, integridad, recepción y restauración por separado. R.16 permanece abierta. El orden del Plan Maestro se conserva.
 

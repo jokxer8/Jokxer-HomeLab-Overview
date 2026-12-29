@@ -2,6 +2,8 @@
 
 [Inicio](../../README.md) · [Infraestructura](README.md) · [Demo Control Center](../../demos/control-center/README.md) · [Plan Maestro](../../PLAN-MAESTRO.md)
 
+**Complemento de la tarde:** [validación de escritura e importación de Document Center](document-center-validacion-2026-12-29.md). Las cifras de nueve documentos y 27 artefactos corresponden al corte anterior, no al inventario final.
+
 ## Qué avanzó y cómo lo comprobé
 
 Este corte reúne resultados de desarrollo y pruebas efectuadas en el laboratorio entre el 18 y el 29 de diciembre. Los resultados no son un tablero en tiempo real; cada uno corresponde a escenarios concretos.
@@ -25,6 +27,6 @@ Para cerrar una validación remota, se verifica el canal autorizado, la resoluci
 
 ## Un caso de aprendizaje: permisos documentales
 
-El objetivo no es solo encontrar archivos: un usuario debe poder acceder a aquellos que le corresponden y no recibir archivos reservados. Las pruebas utilizaron perfiles y documentos ficticios, compararon respuestas permitidas y denegadas, y verificaron que los archivos originales, el contenido indexado y permisos permanecieran intactos. Una búsqueda correcta y un acceso denegado correctamente son evidencias diferentes. Este corte acredita lectura en los escenarios evaluados, no escritura, concurrencia masiva o recuperación.
+El objetivo no es solo encontrar archivos: un usuario debe poder acceder a aquellos que le corresponden y no recibir archivos reservados. Las pruebas utilizaron perfiles y documentos ficticios, compararon respuestas permitidas y denegadas, y verificaron que los archivos originales, el contenido indexado y permisos permanecieran intactos. Una búsqueda correcta y un acceso denegado correctamente son evidencias diferentes. Este corte inicial acredita lectura en los escenarios evaluados; el [complemento de la tarde](document-center-validacion-2026-12-29.md) añade escritura e importación en el laboratorio, no concurrencia masiva ni recuperación.
 
 **Pendientes:** concluir las pruebas funcionales de Document Center; mantener la continuidad y recuperación general abiertas; validar la conectividad externa por servicio cuando corresponda y conservar la revisión móvil. Seguir el orden aprobado del proyecto. No se realizaron nuevas pruebas de infraestructura al preparar esta actualización documental.

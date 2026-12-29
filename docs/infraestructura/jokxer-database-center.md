@@ -1,5 +1,7 @@
 # Jokxer Database Center: dos motores, una consola privada
 
+**Seguimiento al 29 dic.:** [estado de acceso privado](../respaldos-y-continuidad/acceso-privado-2026-12-29.md). Los controles de 9 y 12 dic. muestran acceso de entrada y ruta privada en casa, no validación externa de la configuración vigente.
+
 [Inicio](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Infraestructura](README.md) · [Diseño](../diseno/crimson-graphite.md)
 
 Jokxer Database Center permite administrar PostgreSQL y MariaDB desde [CloudBeaver Community](https://dbeaver.com/docs/cloudbeaver/). Los motores son independientes de la base de datos interna de Nextcloud. La consola no publica los motores en Internet.

@@ -1,5 +1,7 @@
 # Jokxer File Transfer: una biblioteca, dos formas de acceso
 
+**Seguimiento al 29 dic.:** [estado de acceso privado](../respaldos-y-continuidad/acceso-privado-2026-12-29.md). Las pruebas HTTPS de administración y gestor de 9/12 dic. fueron controladas dentro de casa. La descarga externa autenticada de una muestra no certifica la VPN de esos roles.
+
 [Inicio](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Infraestructura](infraestructura.md)
 
 ## Reseña: de SFTPGo a una biblioteca con tres portales

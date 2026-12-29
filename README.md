@@ -23,7 +23,19 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 - [Consultar pruebas y alcance](#resultados-verificables): qué se comprobó y qué sigue abierto.
 - [Ver las siete identidades](docs/diseno/identidades-jokxer.md): interfaces, capturas e identidad visual.
 
-## Estado actual · 18 de diciembre de 2026
+## Estado actual · 29 de diciembre de 2026
+
+| Frente | Resultado comprobado |
+|---|---|
+| [Jokxer Media Center](docs/infraestructura/bitacora-nas-2026-12-29.md) | Reproducción real detectada y nueva vista de supervisión; revisión visual de escritorio 12/12. |
+| [Jokxer Document Center](docs/infraestructura/bitacora-nas-2026-12-29.md#un-caso-de-aprendizaje-permisos-documentales) | Búsqueda y aislamiento en laboratorio: 92/92 consultas, 144 solicitudes y 27 archivos conservados. |
+| [Red y acceso privado](docs/respaldos-y-continuidad/acceso-privado-2026-12-29.md) | DNS coherente en ocho nombres; retorno Ethernet/SSH de ambos servidores. Nueva prueba externa por servicio pendiente. |
+| [Database Center](docs/infraestructura/jokxer-database-center.md) y [DNS Shield](docs/infraestructura/jokxer-dns-shield.md) | Telemetría de lectura y DNS redundante. Recuperación de la consola de bases de datos y del DNS secundario pendientes. |
+| [Continuidad](docs/infraestructura/bitacora-nas-2026-12-29.md) | Fuentes y personalizaciones versionadas de forma privada; recuperación integral pendiente. |
+
+Consulta el [corte profesional completo](docs/infraestructura/bitacora-nas-2026-12-29.md). Cada prueba está acotada al entorno y fecha en que se realizó.
+
+## Corte histórico · 18 de diciembre de 2026
 
 | Frente | Estado y siguiente paso |
 |---|---|
@@ -32,7 +44,7 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 | [Jokxer DNS Shield](docs/infraestructura/jokxer-dns-shield.md) | Integración de lectura previa conservada. Siguen pendientes la revisión móvil y la prueba desde otra red física. |
 | [Arranque y continuidad](docs/infraestructura/bitacora-nas-2026-12-18.md) | Ethernet como conexión automática del NAS; enlaces privados y servicios comprobados. Tres incidencias de respaldo por revisar. R.16 sigue abierta. |
 
-**Pausa operativa:** último paso completado **1.45**; se retoma por **1.46**, validación de reproducción activa. [Evidencia y próximos pasos](docs/infraestructura/bitacora-nas-2026-12-18.md).
+**Pausa histórica del 18 dic.:** último paso completado en ese momento **1.45**; se retoma por **1.46**, validación de reproducción activa. [Evidencia y próximos pasos](docs/infraestructura/bitacora-nas-2026-12-18.md).
 
 ## Corte histórico · 15 de diciembre de 2026
 
@@ -87,7 +99,7 @@ El escaneo no comprueba el contenido de cada archivo; la lectura y escritura usa
 
 ## Infraestructura desplegada
 
-Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. AnduinOS ya ofrece DNS de respaldo y sigue reservado para procesamiento, juegos, virtualización, IA y multimedia; esa asignación no significa que todo esté instalado. [Ver arquitectura, servicios y decisiones](docs/infraestructura/infraestructura.md#infraestructura-desplegada).
+Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. AnduinOS ofrece DNS secundario y aloja el motor multimedia Jellyfin; juegos, virtualización e IA conservan su alcance planificado, sin asumir su validación completa. [Ver arquitectura, servicios y decisiones](docs/infraestructura/infraestructura.md#infraestructura-desplegada).
 
 ## Catálogo de servicios
 
@@ -113,9 +125,9 @@ Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. 
 
 ## Siguiente etapa
 
-- **DNS Shield:** completar la [validación administrativa](docs/infraestructura/jokxer-dns-shield.md#siguiente-paso) antes de habilitar cambios y desplegar la interfaz propia.
-- **Control Center:** distinguir en el tablero el estado del cliente remoto de la disponibilidad local y una ejecución por horario de una iniciada a petición.
-- **Continuidad:** registrar cada disparo automático y la recepción de su copia por separado. Ensayar restauración desde el formato reproducible y medir el tiempo de recuperación.
+- **Document Center:** restricciones de escritura/modificación y validación integral; después, integración y recuperación.
+- **Acceso privado:** [verificación por servicio desde una conexión realmente externa](docs/respaldos-y-continuidad/acceso-privado-2026-12-29.md), sin ampliar exposición.
+- **Continuidad:** registrar disparos, integridad, recepción y restauración por separado. R.16 permanece abierta. El orden del Plan Maestro se conserva.
 
 ## Documentación y alcance
 

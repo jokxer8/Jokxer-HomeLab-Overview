@@ -2,7 +2,7 @@
 
 [Infraestructura](README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Energía y operación de los dos equipos](energia-dos-equipos-2026-12-10.md)
 
-**Corte vigente: 12 de diciembre de 2026.** DNS doméstico operativo en ambos equipos; panel propio de supervisión validado en escritorio y todavía en desarrollo. Los resultados anteriores se conservan como evidencia de la instalación inicial.
+**Corte actualizado:** la supervisión de lectura fue integrada y validada en escritorio el 14 dic. (9.1.70). El 18 dic. se comprobó la resolución coherente de ocho nombres privados en ambos resolutores y TCP de Document Center desde la LAN. No se acredita validación externa, móvil o restauración funcional del secundario. [Corte del 29 de diciembre](bitacora-nas-2026-12-29.md). El detalle que sigue conserva los hitos anteriores.
 
 ## En palabras simples
 

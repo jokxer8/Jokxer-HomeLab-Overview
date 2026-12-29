@@ -4,6 +4,8 @@
 
 | Tema | Qué encontrarás |
 |---|---|
+| [29 dic. · Corte vigente](infraestructura/bitacora-nas-2026-12-29.md) | Media Center, Document Center, red y continuidad: resultados y pendientes. |
+| [Acceso privado y Tailscale](respaldos-y-continuidad/acceso-privado-2026-12-29.md) | Diferencia entre configuración, LAN, VPN y validación externa real. |
 | [Control Center](control-center/README.md) | Qué hace el panel, el enfoque de integración y la identidad V2. |
 | [Infraestructura y servicios](infraestructura/README.md) | Cómo se organiza el NAS y qué funciones cumplen sus servicios. |
 | [DNS Shield](infraestructura/jokxer-dns-shield.md) · [Energía](infraestructura/energia-dos-equipos-2026-12-10.md) | DNS redundante, panel propio, recuperación del primario y operación con tapa cerrada. |

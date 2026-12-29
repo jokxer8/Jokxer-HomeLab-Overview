@@ -1,5 +1,7 @@
 # Conectividad privada: los mismos portales dentro y fuera de casa
 
+**Seguimiento 29 dic.:** [validación por equipo y servicio](acceso-privado-2026-12-29.md). El ensayo del 12 dic. se hizo dentro de casa, no en una conexión externa.
+
 [Inicio](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Respaldos y continuidad](README.md)
 
 **Corte: 9 de diciembre de 2026, 11:35 p. m. (Santo Domingo).** El cierre de conectividad completó **8 de 8 actividades**. La recuperación general **R.16 sigue abierta**.

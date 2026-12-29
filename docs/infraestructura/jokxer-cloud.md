@@ -1,5 +1,7 @@
 # Jokxer Cloud: una nube privada con identidad propia
 
+**Seguimiento al 29 dic.:** [estado de acceso privado](../respaldos-y-continuidad/acceso-privado-2026-12-29.md). Los controles de 9 y 12 dic. muestran acceso de entrada y ruta privada en casa, no validación externa de la configuración vigente.
+
 [Inicio](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Infraestructura](README.md)
 
 Jokxer Cloud es la nube privada de HomeLab. [Nextcloud](https://docs.nextcloud.com/server/stable/admin_manual/configuration_server/theming.html) sigue a cargo de los archivos y la sincronización. Mi trabajo estuvo en la experiencia de uso: una pantalla de acceso reconocible, una cabecera clara y una bienvenida en español. No se cambió el propósito del servicio ni se abrió su acceso a Internet.

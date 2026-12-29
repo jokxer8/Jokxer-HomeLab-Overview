@@ -2,7 +2,11 @@
 
 **[Abrir la guía de la demo descargable](../../demos/control-center/README.md):** tres estados con datos ficticios, sin acceso al NAS.
 
-## Media Center · 18 de diciembre de 2026
+## Media Center · cierre de pruebas de escritorio del 18 de diciembre
+
+La reproducción activa se comprobó en 1.46; la nueva compilación superó 6/6 recursos HTTPS y 4/4 coincidencias SHA-256 (1.47.19), y la inspección visual del módulo en Windows/LAN 12/12 (1.47.20). No se acredita otra red, móvil ni recuperación integral. [Corte actualizado](../infraestructura/bitacora-nas-2026-12-29.md).
+
+## Media Center · corte anterior del 18 de diciembre de 2026
 
 La vista privada **15 — Centro multimedia** ya recibe la telemetría de Jellyfin y se verificó en escritorio. La muestra incluyó **6 bibliotecas y 146 canciones**. Tras corregir los permisos de los archivos estáticos se comprobó el tipo de contenido de los **5 recursos** revisados. Queda pendiente confirmar una reproducción en curso y cómo se presenta la telemetría degradada. [Bitácora y alcance](../infraestructura/bitacora-nas-2026-12-18.md).
 

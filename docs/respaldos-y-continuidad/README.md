@@ -1,5 +1,8 @@
 # Respaldos y continuidad
 
+- [29 dic. · Validación de acceso privado por servicio](acceso-privado-2026-12-29.md).
+- [29 dic. · Corte operativo](../infraestructura/bitacora-nas-2026-12-29.md). Se mantienen las incidencias de continuidad hasta comprobar su resolución.
+
 - [18 dic. · Incidencias de respaldo y alcance](../infraestructura/bitacora-nas-2026-12-18.md#qué-entregué). Tres incidencias en revisión; R.16 sigue abierta.
 - [12 dic · Respaldos DNS y alcance de la restauración](../infraestructura/jokxer-dns-shield.md#evidencia-del-corte). Las copias existentes siguen activas; R.16 continúa abierta.
 

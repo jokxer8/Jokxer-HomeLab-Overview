@@ -1,5 +1,7 @@
 # Jokxer HomeLab · Avances del 17 y 18 de diciembre de 2026
 
+**Registro histórico:** la reanudación por 1.46 fue superada el mismo 18 dic.; las pruebas de 1.47.20 y los avances siguientes están en el [corte del 29 de diciembre](bitacora-nas-2026-12-29.md). Se conserva la evidencia de este momento.
+
 [Inicio](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Control Center](../control-center/control-center.md) · [Respaldos](../respaldos-y-continuidad/README.md)
 
 ## Qué entregué

@@ -4,6 +4,10 @@
 
 Resultados observados durante las pruebas, no una comprobación en vivo.
 
+## Preparación de Document Center · 29 de diciembre de 2026
+
+[Ver preparación y límites de validación](document-center-respaldo-2026-12-29.md): dos componentes creados y comprobados sintácticamente; no constituyen una nueva copia ni una restauración acreditada.
+
 ## Recuperación integrada · 5 de diciembre de 2026
 
 Una copia del Control Center conservada en Windows se verificó por SHA-256 antes y después de devolverla a Debian para el ensayo. La consolidación comprobó **27/27 controles** para Control Center, Hosting y Nextcloud. Los **15/15 controles del ciclo matutino** no acreditan el siguiente envío semanal externo. [Método, resultados y límites por sistema](recuperacion-nas-2026-12-05.md).

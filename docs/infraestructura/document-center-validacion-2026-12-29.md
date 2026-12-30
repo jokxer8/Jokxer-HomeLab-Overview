@@ -28,3 +28,5 @@ La publicación no contiene registros de conexión, configuraciones, datos docum
 ## Avance de la noche
 
 Se completó el inventario de respaldo y la revisión de mecanismos existentes de automatización. La preparación de la nueva copia documental, su ejecución y restauración aislada siguen pendientes; no se acredita un respaldo automático nuevo. Se reutilizarán mecanismos de integridad y protección, sin duplicar servicios. Vision será el siguiente frente después del cierre de Document Center.
+
+**Continuidad posterior:** [Preparación de respaldo, corte de la noche del 29 dic.](../respaldos-y-continuidad/document-center-respaldo-2026-12-29.md). El estado anterior se conserva como evidencia histórica; los componentes ya están preparados, pero no se ha ejecutado la captura.

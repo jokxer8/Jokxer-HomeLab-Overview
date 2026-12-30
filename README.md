@@ -23,12 +23,12 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 - [Consultar pruebas y alcance](#resultados-verificables): qué se comprobó y qué sigue abierto.
 - [Ver las siete identidades](docs/diseno/identidades-jokxer.md): interfaces, capturas e identidad visual.
 
-## Estado actual · 29 de diciembre de 2026
+## Estado actual · 30 de diciembre de 2026
 
 | Frente | Resultado comprobado |
 |---|---|
 | [Jokxer Media Center](docs/infraestructura/bitacora-nas-2026-12-29.md) | Reproducción real detectada y nueva vista de supervisión; revisión visual de escritorio 12/12. |
-| [Jokxer Document Center](docs/infraestructura/document-center-validacion-2026-12-29.md) | Lectura, escritura e importación controladas en laboratorio; 11 documentos ficticios y 33/33 archivos íntegros. |
+| [Jokxer Document Center](docs/infraestructura/document-center-validacion-2026-12-29.md) | Lectura, escritura e importación controladas; 11 documentos ficticios y 33/33 archivos íntegros. [Protector y destinos preparados; captura no ejecutada](docs/respaldos-y-continuidad/document-center-respaldo-2026-12-29.md). |
 | [Red y acceso privado](docs/respaldos-y-continuidad/acceso-privado-2026-12-29.md) | DNS coherente en ocho nombres; retorno Ethernet/SSH de ambos servidores. Nueva prueba externa por servicio pendiente. |
 | [Database Center](docs/infraestructura/jokxer-database-center.md) y [DNS Shield](docs/infraestructura/jokxer-dns-shield.md) | Telemetría de lectura y DNS redundante. Recuperación de la consola de bases de datos y del DNS secundario pendientes. |
 | [Continuidad](docs/infraestructura/bitacora-nas-2026-12-29.md) | Fuentes y personalizaciones versionadas de forma privada; recuperación integral pendiente. |
@@ -133,7 +133,7 @@ Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. 
 
 ## Siguiente etapa
 
-- **Document Center:** inventario y análisis del mecanismo de respaldo completados; preparación, restauración e integración pendientes. Uso por terceros requiere comprobaciones adicionales. Vision es el siguiente frente tras su cierre.
+- **Document Center:** [preparación de respaldo avanzada](docs/respaldos-y-continuidad/document-center-respaldo-2026-12-29.md); protector probado, dos destinos preparados y componentes con sintaxis validada, todavía sin ejecución. Quedan cifrado, captura, restauración e integración. Uso por terceros requiere comprobaciones adicionales. Vision es el siguiente frente tras su cierre.
 - **Acceso privado:** [verificación por servicio desde una conexión realmente externa](docs/respaldos-y-continuidad/acceso-privado-2026-12-29.md), sin ampliar exposición.
 - **Continuidad:** registrar disparos, integridad, recepción y restauración por separado. R.16 permanece abierta. El orden del Plan Maestro se conserva.
 

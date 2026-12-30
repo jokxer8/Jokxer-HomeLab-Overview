@@ -44,7 +44,7 @@ El catálogo reúne **25 iniciativas**. El estado de cada fila distingue operaci
 | [Jokxer File Transfer](jokxer-file-transfer.md) | Biblioteca única, transferencias y supervisión | 🟢 Operativo; copia masiva e historial específico pendientes |
 | Jokxer Game Library (biblioteca de videojuegos) | Catálogo y descarga privada | 🔵 Planificado |
 | [Jokxer Media Center](bitacora-nas-2026-12-29.md) | Multimedia (AnduinOS y almacenamiento NAS) | 🟢 Desplegado; reproducción local verificada, remoto pendiente |
-| [Jokxer Document Center](document-center-validacion-2026-12-29.md) | Digitalización, clasificación y búsqueda | 🟡 Validación para uso personal; respaldo, restauración e integración pendientes |
+| [Jokxer Document Center](document-center-validacion-2026-12-29.md) | Digitalización, clasificación y búsqueda | 🟡 Validación para uso personal; [preparación de respaldo](../respaldos-y-continuidad/document-center-respaldo-2026-12-29.md), ejecución, restauración e integración pendientes |
 | Servidores de videojuegos | Minecraft y otros juegos compatibles  (AnduinOS) | 🔵 Planificado |
 | [Jokxer Database Center](jokxer-database-center.md) | PostgreSQL y MariaDB para proyectos | 🟡 Operativo; motores restaurados en aislamiento, restauración de consola pendiente |
 | Inteligencia artificial local | Modelos y asistentes privados  (AnduinOS) | 🔵 Planificado |

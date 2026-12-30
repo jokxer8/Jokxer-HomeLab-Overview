@@ -1,5 +1,7 @@
 # Respaldos y continuidad
 
+- [30 dic. · Preparación de respaldo de Document Center](document-center-respaldo-2026-12-29.md): protector, destinos y separación entre preparación, captura y recuperación.
+
 - [29 dic. · Validación de acceso privado por servicio](acceso-privado-2026-12-29.md).
 - [29 dic. · Corte operativo](../infraestructura/bitacora-nas-2026-12-29.md). Se mantienen las incidencias de continuidad hasta comprobar su resolución.
 

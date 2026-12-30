@@ -18,14 +18,18 @@ La personalización seguirá respetando las licencias y la atribución de cada p
 |---|---|---|
 | Nextcloud | Nube privada, sincronización y archivos. | En uso, con información ya visible en el panel; no implica que toda su administración esté integrada. |
 | File Transfer | Gestión y transferencia de archivos con acceso por roles. | SFTPGo en uso. Su integración de lectura ya fue comprobada; [histórico específico pendiente](../respaldos-y-continuidad/file-transfer-respaldo-y-telemetria.md). |
-| Media Center | Biblioteca y reproducción multimedia. | En hoja de ruta. El NAS aporta el almacenamiento; AnduinOS se reserva para el procesamiento intensivo. |
+| Media Center | Biblioteca y reproducción multimedia. | Desplegado; telemetría y reproducción local comprobadas. Recuperación y acceso externo pendientes. |
 | Document Center | Clasificación, consulta y digitalización documental. | Servicio validado localmente para uso personal; integración con el panel pendiente. |
-| Bases de datos | Almacenamiento para aplicaciones y proyectos. | [Database Center](../infraestructura/jokxer-database-center.md) conecta los dos motores en su propia consola. Integrado en Control Center; falta validar específicamente la pantalla. |
+| Bases de datos | Almacenamiento para aplicaciones y proyectos. | [Database Center](../infraestructura/jokxer-database-center.md) conecta los dos motores en su propia consola. Integrado en Control Center; vista validada localmente el 17 dic. Restauración de consola pendiente. |
 | Game Library | Catálogo y consulta de la biblioteca de juegos. | En hoja de ruta; no equivale a servidores de juegos. |
-| [DNS Shield](../infraestructura/jokxer-dns-shield.md) | Filtrado DNS con excepciones para aplicaciones que lo necesiten. | Operativo en la red doméstica; integración en el panel pendiente. |
+| [DNS Shield](../infraestructura/jokxer-dns-shield.md) | Filtrado DNS con excepciones para aplicaciones que lo necesiten. | Operativo en la red doméstica; integración de lectura y redundancia local comprobadas. |
 | Security Center | Vista consolidada de señales de seguridad y alertas. | En hoja de ruta como módulo; no sustituye las protecciones ni las alertas existentes. |
 
 **Consolidación final:** se aprobó un selector para supervisar Debian NAS y AnduinOS sin mezclar datos, alertas ni históricos, y ordenar la numeración del menú una vez añadidos los módulos. Ninguno de estos dos cambios está implementado. El diagrama superior conserva el planteamiento conceptual original.
+
+## Evolución aprobada el 29 de diciembre
+
+Vision, Cipher, Game Library, PhoneBox, Pulse, Observer y Companion formarán parte del ecosistema, junto con supervisión independiente y notificaciones. Control Center conserva su papel central de **supervisión de solo lectura**; no almacena ni muestra credenciales, ni sustituye los permisos o interfaces de cada servicio. Revisaremos las alertas existentes antes de crear otra herramienta: la meta es detectar ausencia de señales y notificar fuera del panel, incluso cuando el propio NAS no responda. La mascota puede representar estados agregados de lectura, nunca sustituir alertas. El centro de mando móvil se integra al final. [Secuencia y alcance](../../PLAN-MAESTRO.md#secuencia-vigente-de-desarrollo).
 
 ## Cómo se integrará cada servicio
 

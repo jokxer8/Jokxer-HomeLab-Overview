@@ -35,6 +35,14 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 
 Consulta el [corte profesional completo](docs/infraestructura/bitacora-nas-2026-12-29.md). Cada prueba está acotada al entorno y fecha en que se realizó.
 
+## Nuevo rumbo · ecosistema Jokxer HomeLab
+
+**13 frentes de desarrollo aprobados el 29 de diciembre.** La meta es integrar infraestructura, seguridad, multimedia, desarrollo propio y dispositivos existentes en un ecosistema que pueda supervisarse desde el iPhone 13 mini. No se trata de añadir servicios sin propósito ni duplicar alertas.
+
+**En finalización:** Document Center → **Siguiente:** Vision → Cipher → Game Library → PhoneBox → Pulse → Observer → supervisión independiente y notificaciones → Companion → integración móvil → consolidación integral.
+
+[Ver la secuencia completa, estados y criterios](PLAN-MAESTRO.md#secuencia-vigente-de-desarrollo). Las demás fases y la recuperación R.16 permanecen abiertas según su evidencia.
+
 ## Corte histórico · 18 de diciembre de 2026
 
 | Frente | Estado y siguiente paso |
@@ -103,7 +111,7 @@ Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. 
 
 ## Catálogo de servicios
 
-[Consultar las 17 iniciativas y su estado](docs/infraestructura/infraestructura.md#catálogo-de-servicios). Se distingue entre servicio en operación, piloto y trabajo planificado.
+[Consultar las 25 iniciativas y su estado](docs/infraestructura/infraestructura.md#catálogo-de-servicios). Se distingue entre servicio en operación, piloto y trabajo planificado.
 
 ## Avances que ya se realizaron
 
@@ -125,7 +133,7 @@ Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. 
 
 ## Siguiente etapa
 
-- **Document Center:** uso personal; respaldo y restauración por validar, integración pendiente. Uso por terceros requiere comprobaciones adicionales.
+- **Document Center:** inventario y análisis del mecanismo de respaldo completados; preparación, restauración e integración pendientes. Uso por terceros requiere comprobaciones adicionales. Vision es el siguiente frente tras su cierre.
 - **Acceso privado:** [verificación por servicio desde una conexión realmente externa](docs/respaldos-y-continuidad/acceso-privado-2026-12-29.md), sin ampliar exposición.
 - **Continuidad:** registrar disparos, integridad, recepción y restauración por separado. R.16 permanece abierta. El orden del Plan Maestro se conserva.
 

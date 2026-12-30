@@ -14,5 +14,6 @@
 | Media Center | Reproducción y panel de escritorio verificados localmente | Pendiente |
 | Document Center | Acceso privado local; lectura, escritura e importación comprobadas en laboratorio | Pendiente |
 | AnduinOS | SSH y conectividad local; participa en DNS/media | Configuración VPN por rectificar y prueba externa pendiente |
+| Vision, Cipher, Game Library, PhoneBox, Pulse, Observer, supervisión independiente, Companion y ecosistema móvil | Planificados; no se acredita configuración ni acceso | Validar por servicio y cliente autorizado cuando se implementen |
 
 En los controles del 12 dic. el cliente seguía dentro de la red doméstica. Un servicio preparado para la VPN no se considera validado externamente por ese solo hecho. Los sitios publicados para visitantes tienen su propia política de exposición; su disponibilidad no certifica la VPN. No se divulgaron información de conexión, reglas de red ni registros internos.

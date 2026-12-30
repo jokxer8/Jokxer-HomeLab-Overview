@@ -31,7 +31,7 @@ Tailscale es un canal autorizado, no una medida de disponibilidad. [Matriz de ac
 
 ## Catálogo de servicios
 
-El catálogo reúne **17 iniciativas**. El estado de cada fila distingue operación, validación y planificación; no reemplaza el inventario técnico.
+El catálogo reúne **25 iniciativas**. El estado de cada fila distingue operación, validación y planificación; no reemplaza el inventario técnico.
 
 | Servicio | Propósito | Estado |
 |---|---|---|
@@ -42,7 +42,7 @@ El catálogo reúne **17 iniciativas**. El estado de cada fila distingue operaci
 | Hosting web multiproyecto | Alojar páginas web propias y de terceros | 🟡 Piloto validado |
 | [Primer sitio web de terceros](https://mukiensang.com/) | Portal académico alojado en el NAS | 🟡 Portada provisional publicada |
 | [Jokxer File Transfer](jokxer-file-transfer.md) | Biblioteca única, transferencias y supervisión | 🟢 Operativo; copia masiva e historial específico pendientes |
-| Biblioteca de videojuegos | Catálogo y descarga privada | 🔵 Planificado |
+| Jokxer Game Library (biblioteca de videojuegos) | Catálogo y descarga privada | 🔵 Planificado |
 | [Jokxer Media Center](bitacora-nas-2026-12-29.md) | Multimedia (AnduinOS y almacenamiento NAS) | 🟢 Desplegado; reproducción local verificada, remoto pendiente |
 | [Jokxer Document Center](document-center-validacion-2026-12-29.md) | Digitalización, clasificación y búsqueda | 🟡 Validación para uso personal; respaldo, restauración e integración pendientes |
 | Servidores de videojuegos | Minecraft y otros juegos compatibles  (AnduinOS) | 🔵 Planificado |
@@ -52,6 +52,14 @@ El catálogo reúne **17 iniciativas**. El estado de cada fila distingue operaci
 | [Monitorización centralizada](../control-center/control-center.md) | Rendimiento, disponibilidad e historial | 🟢 Panel desplegado por HTTPS privado; ensayos de continuidad pendientes |
 | [Jokxer DNS Shield](jokxer-dns-shield.md) | Resolución y filtrado DNS de la red doméstica | 🟢 Operativo; integración de lectura y DNS redundante probados, restauración secundaria y acceso externo pendientes |
 | Portal de servicios Jokxer | Administración y acceso centralizado | 🔵 Planificado |
+| Jokxer Vision | Videovigilancia privada y consulta | 🔵 Próximo tras Document Center; tecnología pendiente |
+| Jokxer Cipher (nombre de trabajo) | Gestión personal de credenciales y 2FA | 🔵 Planificado |
+| PhoneBox | Panel táctil auxiliar y accesos rápidos | 🔵 Planificado |
+| Jokxer Pulse | Disponibilidad observada independientemente | 🔵 Planificado |
+| Jokxer Observer | Seguimiento de cambios web | 🔵 Planificado |
+| Supervisión independiente y notificaciones | Ausencia de señales y alertas fuera del panel; revisión de Sentinel | 🔵 Planificado; no duplicar Control Center |
+| Jokxer Companion (nombre de trabajo) | Mascota virtual original e integración opcional | 🔵 Planificado |
+| Ecosistema móvil Jokxer | Centro de mando y dispositivos auxiliares | 🔵 Planificado |
 
 El primer respaldo diario de Nextcloud ya está validado. El hosting multiproyecto tiene un piloto y una primera portada provisional de terceros; aún no representa una plataforma multiproyecto en producción. Database Center opera en privado con PostgreSQL y MariaDB; la restauración de su consola CloudBeaver sigue pendiente. El portal central Jokxer sigue planificado y no es la portada académica.
 

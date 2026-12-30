@@ -8,7 +8,56 @@
 
 Reutilizar equipos para aprender a operar una nube privada, recuperar datos y alojar proyectos web pequeños. Debian atiende almacenamiento y servicios ligeros; otro equipo con AnduinOS se reserva para juegos, virtualización, IA local y multimedia intensiva. La documentación pública explica el método sin exponer accesos ni configuraciones privadas.
 
-## Estado vigente · 18 de diciembre de 2026
+## Actualización aprobada · 29 de diciembre de 2026
+
+El objetivo final evoluciona de una nube privada con servicios de infraestructura a **un ecosistema tecnológico personal, seguro, integrado, recuperable y aprovechable desde dispositivos móviles**. Control Center permanece como núcleo de supervisión propio; los servicios especializados mantienen sus motores, sus interfaces y sus permisos. La última entrega funcional de integración será utilizar el iPhone 13 mini como centro de mando; después se hará la consolidación integral. No se da por desarrollado lo que solo está planificado.
+
+### Secuencia vigente de desarrollo
+
+| Orden | Servicio / frente | Estado actual | Entrega o pendiente |
+|---:|---|---|---|
+| 01 | Jokxer DNS Shield | Implementado; integración de lectura y redundancia local probadas | Revisión móvil, restauración secundaria y acceso externo pendientes. |
+| 02 | Jokxer Media Center | Implementado; reproducción y panel local verificados | Acceso externo, recuperación y mejoras finales de catálogo pendientes. |
+| 03 | Jokxer Document Center | En finalización; validación de uso personal cerrada | Respaldo, restauración aislada, integración con Control Center y documentación. |
+| 04 | Jokxer Vision | Próximo, no iniciado | Inventariar cámaras; compatibilidad, emisión en tiempo real, grabación, consulta y retención, sin compras. |
+| 05 | Jokxer Cipher | Planificado; nombre de trabajo | Gestor cifrado personal, generación de claves, 2FA y recuperación; tecnología por evaluar. |
+| 06 | Jokxer Game Library | Planificado | Catálogo, organización, metadatos y descarga privada; distinto de servidores de juego. |
+| 07 | PhoneBox | Planificado | Panel táctil auxiliar y accesos rápidos desde un dispositivo existente. |
+| 08 | Jokxer Pulse | Planificado | Disponibilidad observada desde otro equipo, sin confundir con prueba externa. |
+| 09 | Jokxer Observer | Planificado | Vigilar cambios en páginas web autorizadas; no es el servicio de cámaras. |
+| 10 | Supervisión independiente y notificaciones | Planificado; revisar Sentinel | Evitar duplicación del panel; señales de tareas ausentes, alertas fuera del panel y mecanismo independiente. |
+| 11 | Jokxer Companion | Planificado; nombre de trabajo | Mascota virtual original, jugable y moderna, integración opcional de solo lectura. |
+| 12 | Ecosistema móvil Jokxer | Planificado | Integración de las aplicaciones y dispositivos, iPhone como centro de mando principal. |
+| 13 | Consolidación integral | Fase final | Verificar, respaldar, optimizar, armonizar identidad y documentar todo el ecosistema. |
+
+La lista de 13 frentes sustituye **solo** el orden de expansión acordado el 9 de diciembre. No renumera pasos técnicos anteriores ni elimina las fases de servidores de videojuegos, virtualización, IA local, recuperación R.16 o almacenamiento. El cierre de la etapa 03 precede al inicio de Vision. No iniciar otras aplicaciones en paralelo ni convertir los elementos pendientes en servicios operativos. Los nombres Cipher y Companion son provisionales y cada tecnología se decidirá al comenzar su frente.
+
+### Eje transversal y criterios de cierre
+
+- Infraestructura propia y existente; inversión adicional RD$0. No modificar almacenamiento físico ni adquirir equipos, licencias o suscripciones.
+- Acceso privado autorizado por LAN en casa y Tailscale fuera; configuración y prueba externa real por servicio y cliente, sin confundir una respuesta local con una externa. Los servicios públicos para visitantes mantienen su política separada.
+- Seguridad, privilegio mínimo, protección de secretos, copias independientes recuperables y verificación funcional representativa antes de ampliar el uso.
+- Identidad visual Jokxer, software abierto/modificable cuando corresponda, licencias y atribución respetadas; aportes propios comprobables, no solo instalaciones.
+- Completar primero la implementación de las funcionalidades indispensables; optimizar estética, rendimiento, integración global y mantenimiento en la consolidación. No repetir pruebas sin un hallazgo o cambio que lo justifique. Registrar resultados, dificultades, soluciones y pendientes en GitHub.
+- Mantener el selector de equipos, históricos separados y orden visual definitivo del menú para consolidación; sin cambiar IDs, rutas, permisos o configuraciones fuera de las decisiones autorizadas.
+
+### Estado actual y próximo paso
+
+- **Document Center:** [validación local de uso personal](docs/infraestructura/document-center-validacion-2026-12-29.md), 11 documentos ficticios y 33 artefactos íntegros. Inventario y revisión del mecanismo de respaldos completados (12.1–12.2); 12.3 es preparar el script a partir de infraestructura existente. No hay todavía una copia documental automatizada ni restauración acreditada. Luego integración de telemetría y documentación; Vision solo después del cierre.
+- **Media y DNS:** [corte operativo](docs/infraestructura/bitacora-nas-2026-12-29.md); mantener pruebas externas, móvil y recuperación pendientes. No repetir la reproducción activa ni los resultados LAN ya comprobados.
+- **Continuidad:** R.16, recuperación externa vigente, revisión de respaldos y otros pendientes transversales permanecen abiertos. No se cambia el SSD/LVM ni se amplía exposición.
+
+### Experiencia final prevista
+
+- **Centro de mando móvil:** supervisar estados y alertas, documentos, archivos, multimedia y cámaras desde interfaces autorizadas; la gestión sensible conserva autenticación y permisos propios.
+- **Cámaras:** acceso privado, grabación y consulta bajo control propio, sujeto a compatibilidad de dispositivos.
+- **Identidad digital:** gestión personal de credenciales, claves robustas, autenticación de dos factores y recuperación segura. No se desarrollarán algoritmos criptográficos propios.
+- **Integración creativa:** una mascota original con cuidado, evolución, minijuegos y personalización, sincronización e integración de lectura opcionales. No tendrá privilegios administrativos ni reemplazará las alertas técnicas.
+- **Dispositivos existentes:** móvil principal, panel táctil auxiliar y tabletas para consulta, multimedia y vista de cámaras según compatibilidad; conservar las funciones y bibliotecas personales existentes. No obligar a dispositivos antiguos a ejecutar aplicaciones incompatibles.
+
+La supervisión independiente complementará, no duplicará, Control Center. Se evaluarán las alternativas antes de elegir productos; estas capacidades son objetivos del Plan Maestro, no implementaciones ni promesas de disponibilidad.
+
+## Corte histórico · 18 de diciembre de 2026
 
 | Frente | Estado y siguiente paso |
 |---|---|
@@ -17,7 +66,7 @@ Reutilizar equipos para aprender a operar una nube privada, recuperar datos y al
 | [Jokxer DNS Shield](docs/infraestructura/jokxer-dns-shield.md) | Integración de lectura previa conservada. Siguen pendientes la revisión móvil y la prueba desde otra red física. |
 | [Arranque y continuidad](docs/infraestructura/bitacora-nas-2026-12-18.md) | Ethernet como conexión automática del NAS; enlaces privados y servicios comprobados. Tres incidencias de respaldo por revisar. R.16 sigue abierta. |
 
-**Pausa operativa:** último paso completado **1.45**; se retoma por **1.46**, validación de reproducción activa. [Evidencia y próximos pasos](docs/infraestructura/bitacora-nas-2026-12-18.md).
+**Pausa histórica en ese corte:** último paso completado **1.45**; se retoma por **1.46**, validación de reproducción activa. [Evidencia y próximos pasos](docs/infraestructura/bitacora-nas-2026-12-18.md).
 
 ## Corte histórico · 15 de diciembre de 2026
 
@@ -59,7 +108,7 @@ Se conserva el orden autorizado. Continúan los mecanismos de respaldo existente
 
 Todos los nuevos servicios del HomeLab se autoalojarán exclusivamente en las dos laptops disponibles: NAS Debian 13 para almacenamiento y servicios centrales, y AnduinOS para procesamiento, cargas intensivas y supervisión independiente. No se contratará alojamiento externo para Sentinel ni se adquirirán equipos o suscripciones adicionales. Se conserva la distribución física SSD/LVM existente. Control Center sigue siendo la aplicación propia central, con integraciones de lectura, identidad Jokxer, licencias respetadas y evidencias verificables.
 
-### Inventario e integración de dispositivos
+### Inventario e integración de dispositivos (corte histórico del 9 de diciembre)
 
 | Equipo | Función prevista | Estado |
 |---|---|---|
@@ -72,7 +121,7 @@ Todos los nuevos servicios del HomeLab se autoalojarán exclusivamente en las do
 
 Los usos móviles son propuestas aprobadas para evaluación, no pruebas de compatibilidad. Se preservará el funcionamiento habitual de los dispositivos. No se publicarán identificadores, números de serie ni datos de acceso.
 
-### Secuencia vigente (sin reordenar las fases anteriores)
+### Secuencia histórica del 9 de diciembre (sustituida por la actualización del 29 de diciembre)
 
 | Orden de ejecución pendiente | Servicio | Plataforma / tecnología |
 |---:|---|---|
@@ -90,13 +139,13 @@ Los usos móviles son propuestas aprobadas para evaluación, no pruebas de compa
 
 Esta tabla expresa el orden de trabajo restante, no una renumeración de las fases existentes. Los pendientes de recuperación, seguridad, documentación y supervisión siguen siendo transversales; no bloquean por defecto la expansión autorizada. Cada servicio tendrá evaluación de recursos, aislamiento, respaldo, reversión y validación antes de ampliar su uso.
 
-### Ampliación aprobada
+### Ampliación histórica aprobada el 9 de diciembre
 
 - **Sentinel:** detectar ausencia de señales de tareas programadas; éxito únicamente después de las verificaciones correspondientes. Identidad preliminar: azul negro `#101820`, dorado `#D5B46C`, blanco `#F3F3F3`.
 - **Pulse:** comprobar disponibilidad desde AnduinOS; no equivale a supervisión desde Internet. Identidad preliminar: azul oscuro `#111A24`, cian `#39D5E6`, gris claro `#E7ECEF`.
 - **Observer:** seguimiento espaciado de cambios en fuentes públicas, inicialmente sin navegador pesado. Identidad preliminar: verde oscuro `#152520`, ámbar `#D7A55B`, blanco cálido `#F5F1E8`.
 
-Los tres están aprobados, no desplegados. Sentinel y Pulse dependen de que AnduinOS esté disponible; un fallo eléctrico común puede dejar ambos servidores sin supervisión. No se sustituye una restauración por una señal de éxito. La identidad definitiva y presupuestos se validarán al implementar cada servicio.
+En aquel corte los tres estaban aprobados, no desplegados. El planteamiento separado de Sentinel se reevaluará según el nuevo alcance del 29 de diciembre. Sentinel y Pulse dependen de que AnduinOS esté disponible; un fallo eléctrico común puede dejar ambos servidores sin supervisión. No se sustituye una restauración por una señal de éxito. La identidad definitiva y presupuestos se validarán al implementar cada servicio.
 
 ### Corte operativo del 9 de diciembre
 
@@ -164,7 +213,7 @@ File Transfer pasó la primera comprobación de Jokxer KeepAlive V2 para el gest
 
 ## Pendientes priorizados y próximos hitos
 
-**Fase activa:** completar el desarrollo de DNS Shield. Se conservan los siguientes controles de recuperación para el cierre final:
+**Fase activa:** finalizar Document Center (respaldo, restauración, integración y documentación); después, Vision. Se conservan los siguientes controles transversales de recuperación:
 
 1. **Medir la automatización real.** Distinguir inicio, generación, recepción, integridad y restauración. Observar una generación nueva por horario.
 2. **Ampliar las pruebas de recuperación.** Recuperar el sitio provisional y repetir la prueba de Nextcloud con la copia reproducible, en un entorno aislado.

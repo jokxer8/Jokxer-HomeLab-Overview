@@ -24,3 +24,7 @@ Una comprobación de permisos en memoria y una solicitud HTTP real no son lo mis
 Servicio orientado al uso personal, con pruebas locales y datos ficticios. El uso por terceros requiere validaciones adicionales; no se acredita una solución multiusuario completa, restauración de respaldos, integración con el panel ni acceso desde otra red física. Los controles incluyen verificaciones de integridad repetidas; no representan funcionalidades independientes. El siguiente frente documentado es el respaldo y su restauración, seguido de integración de supervisión y consolidación, conforme al Plan Maestro.
 
 La publicación no contiene registros de conexión, configuraciones, datos documentales, credenciales ni detalles privados. No se realizaron nuevas pruebas de infraestructura para redactarla.
+
+## Avance de la noche
+
+Se completó el inventario de respaldo y la revisión de mecanismos existentes de automatización. La preparación de la nueva copia documental, su ejecución y restauración aislada siguen pendientes; no se acredita un respaldo automático nuevo. Se reutilizarán mecanismos de integridad y protección, sin duplicar servicios. Vision será el siguiente frente después del cierre de Document Center.

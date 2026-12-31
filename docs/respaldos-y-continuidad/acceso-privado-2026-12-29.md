@@ -4,6 +4,8 @@
 
 **Alcance:** síntesis documental al 29 de diciembre de 2026, sin publicar detalles de conexión. Dentro de casa se utiliza la LAN; fuera, una VPN autorizada. Las consolas privadas no se convierten en aplicaciones públicas para facilitar las pruebas.
 
+**Nota posterior (31 dic.):** [revalidación tras cambio de infraestructura](../infraestructura/continuidad-red-2026-12-31.md). Los resultados de esta tabla son históricos, no nuevas pruebas de disponibilidad.
+
 | Componente | Evidencia local / VPN previa | Validación externa real de la configuración vigente |
 |---|---|---|
 | NAS y Control Center | Pruebas LAN y VPN controladas; prueba externa histórica del 1 dic. del panel | Pendiente de repetir tras cambios posteriores |

@@ -23,7 +23,9 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 - [Consultar pruebas y alcance](#resultados-verificables): qué se comprobó y qué sigue abierto.
 - [Ver las siete identidades](docs/diseno/identidades-jokxer.md): interfaces, capturas e identidad visual.
 
-## Estado actual · 30 de diciembre de 2026
+## Estado actual · 31 de diciembre de 2026
+
+**Continuidad:** [criterios de revalidación tras un cambio de infraestructura](docs/infraestructura/continuidad-red-2026-12-31.md). Las pruebas de la tabla conservan su fecha y alcance; no acreditan disponibilidad actual.
 
 | Frente | Resultado comprobado |
 |---|---|
@@ -132,6 +134,8 @@ Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. 
 [Ver las decisiones y límites de publicación](docs/infraestructura/infraestructura.md#decisiones-de-seguridad-y-estabilidad). El panel y Nextcloud son privados; la publicación externa de la portada provisional del portal es independiente.
 
 ## Siguiente etapa
+
+- **Continuidad de red:** [revalidar dependencias locales](docs/infraestructura/continuidad-red-2026-12-31.md) antes de continuar nuevas pruebas de respaldo.
 
 - **Document Center:** [preparación de respaldo avanzada](docs/respaldos-y-continuidad/document-center-respaldo-2026-12-29.md); protector probado, dos destinos preparados y componentes con sintaxis validada, todavía sin ejecución. Quedan cifrado, captura, restauración e integración. Uso por terceros requiere comprobaciones adicionales. Vision es el siguiente frente tras su cierre.
 - **Acceso privado:** [verificación por servicio desde una conexión realmente externa](docs/respaldos-y-continuidad/acceso-privado-2026-12-29.md), sin ampliar exposición.

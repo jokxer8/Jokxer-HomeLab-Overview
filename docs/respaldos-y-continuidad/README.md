@@ -1,5 +1,7 @@
 # Respaldos y continuidad
 
+- [31 dic. · Continuidad de red](../infraestructura/continuidad-red-2026-12-31.md): revalidar dependencias antes de continuar respaldos.
+
 - [30 dic. · Preparación de respaldo de Document Center](document-center-respaldo-2026-12-29.md): protector, destinos y separación entre preparación, captura y recuperación.
 
 - [29 dic. · Validación de acceso privado por servicio](acceso-privado-2026-12-29.md).

@@ -23,4 +23,6 @@ Antes del primer respaldo operativo conviene verificar en un entorno aislado que
 
 La protección de las copias y la custodia independiente de las claves forman parte del diseño en preparación. No se publican datos, credenciales, configuraciones internas ni detalles de red.
 
+**Actualización del 31 dic.:** [revalidar conectividad y dependencias](../infraestructura/continuidad-red-2026-12-31.md) antes de retomar la preparación de la copia.
+
 **Siguiente:** completar la preparación criptográfica, comprobar captura y recuperación aislada e integrar su supervisión. Vision sigue después del cierre de Document Center, de acuerdo con el Plan Maestro aprobado. El proyecto se mantiene en uso personal; otras formas de acceso requieren validaciones adicionales.

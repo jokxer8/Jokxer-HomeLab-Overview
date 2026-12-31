@@ -4,6 +4,7 @@
 
 | Tema | Qué encontrarás |
 |---|---|
+| [31 dic. · Continuidad de red](infraestructura/continuidad-red-2026-12-31.md) | Criterios de revalidación de conectividad y dependencias. |
 | [29 dic. · Nuevo enfoque del ecosistema](../PLAN-MAESTRO.md#actualización-aprobada--29-de-diciembre-de-2026) | Trece frentes, objetivo final y alcance. |
 | [30 dic. · Preparación de respaldos](respaldos-y-continuidad/document-center-respaldo-2026-12-29.md) | Protector, destinos, componentes y recuperación pendiente. |
 | [29 dic. · Document Center (tarde)](infraestructura/document-center-validacion-2026-12-29.md) | Escritura, importación, integridad y alcance de uso personal. |

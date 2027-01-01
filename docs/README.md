@@ -4,6 +4,8 @@
 
 | Tema | Qué encontrarás |
 |---|---|
+| [1 ene. · Cierre de integración local](infraestructura/bitacora-integracion-2027-01-01.md) | Protección de ambos centros, Control Center y próximos pasos. |
+| [Pendientes de integración](infraestructura/pendientes-2027-01-01.md) | Incidencias y criterio de cierre. |
 | [Aplicaciones · vitrina visual](aplicaciones/README.md) | Miniaturas, evolución, aportes y evidencia pública por aplicación. |
 | [1 ene. · Recuperación de red y servicios](infraestructura/bitacora-nas-2027-01-01.md) | Resultados, alcance y verificaciones diferidas. |
 | [31 dic. · Continuidad de red](infraestructura/continuidad-red-2026-12-31.md) | Criterios de revalidación de conectividad y dependencias. |
@@ -16,6 +18,6 @@
 | [Infraestructura y servicios](infraestructura/README.md) | Cómo se organiza el NAS y qué funciones cumplen sus servicios. |
 | [DNS Shield](infraestructura/jokxer-dns-shield.md) · [Energía](infraestructura/energia-dos-equipos-2026-12-10.md) | DNS redundante, panel propio, recuperación del primario y operación con tapa cerrada. |
 | [Respaldos y continuidad](respaldos-y-continuidad/README.md) | Resultados de recuperación y registros en orden del más reciente al más antiguo. |
-| [Diseño e interfaces](diseno/README.md) | Favicons originales y capturas reales de las siete aplicaciones, reunidos en una galería. |
+| [Diseño e interfaces](diseno/README.md) | Favicons originales y capturas reales de las ocho aplicaciones, reunidos en una galería. |
 
 [Demo descargable del Control Center](../demos/control-center/README.md) · [Bitácora operativa del 15 de diciembre](infraestructura/bitacora-nas-2026-12-15.md).

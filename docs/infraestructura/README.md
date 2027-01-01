@@ -8,6 +8,8 @@ Cómo se organiza el NAS y qué funciones cumplen sus servicios.
 - [Alojamiento web](hosting-web.md)
 - [Transferencia de archivos](jokxer-file-transfer.md)
 
+- [1 ene. · Cierre de integración local](bitacora-integracion-2027-01-01.md): Document Center, Database Center y Control Center.
+- [Pendientes del 1 de enero](pendientes-2027-01-01.md): alcance y criterio de cierre.
 - [1 ene. · Recuperación de red y servicios](bitacora-nas-2027-01-01.md): resultados y límites posteriores al cambio de red.
 - [31 dic. · Continuidad de red](continuidad-red-2026-12-31.md): criterios de revalidación y alcance de la evidencia.
 - [30 dic. · Preparación de respaldo de Document Center](../respaldos-y-continuidad/document-center-respaldo-2026-12-29.md): avances de la noche del 29 dic. y límites de validación.

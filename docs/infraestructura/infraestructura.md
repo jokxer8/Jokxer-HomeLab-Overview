@@ -14,7 +14,7 @@ La configuración web se probó sin la interfaz privada en aislamiento. La recar
 
 ## Infraestructura desplegada
 
-El HomeLab tiene dos equipos. **Debian** concentra almacenamiento, Nextcloud, respaldos, hosting y servicios ligeros. **AnduinOS** ofrece DNS secundario y aloja Jellyfin; conserva la asignación a servidores de juegos, virtualización e IA local. El NAS aloja Document Center en validación funcional. [Corte del 29 dic.](bitacora-nas-2026-12-29.md).
+El HomeLab tiene dos equipos. **Debian** concentra almacenamiento, Nextcloud, respaldos, hosting y servicios ligeros. **AnduinOS** ofrece DNS secundario y aloja Jellyfin; conserva la asignación a servidores de juegos, virtualización e IA local. El NAS aloja Document Center, integrado y validado localmente para uso personal; copia cifrada inicial de infraestructura comprobada. [Corte del 29 dic.](bitacora-nas-2026-12-29.md).
 
 | Área | Implementación | Estado |
 |---|---|---|
@@ -46,15 +46,15 @@ El catálogo reúne **25 iniciativas**. El estado de cada fila distingue operaci
 | [Jokxer File Transfer](jokxer-file-transfer.md) | Biblioteca única, transferencias y supervisión | 🟢 Operativo; copia masiva e historial específico pendientes |
 | Jokxer Game Library (biblioteca de videojuegos) | Catálogo y descarga privada | 🔵 Planificado |
 | [Jokxer Media Center](bitacora-nas-2026-12-29.md) | Multimedia (AnduinOS y almacenamiento NAS) | 🟢 Desplegado; reproducción local verificada, remoto pendiente |
-| [Jokxer Document Center](document-center-validacion-2026-12-29.md) | Digitalización, clasificación y búsqueda | 🟡 Validación para uso personal; [preparación de respaldo](../respaldos-y-continuidad/document-center-respaldo-2026-12-29.md), ejecución, restauración e integración pendientes |
+| [Jokxer Document Center](../aplicaciones/README.md#document-center) | Digitalización, clasificación y búsqueda | 🟢 Implementado e integrado localmente; copia cifrada inicial comprobada, ciclos naturales/restauración funcional pendientes. |
 | Servidores de videojuegos | Minecraft y otros juegos compatibles  (AnduinOS) | 🔵 Planificado |
-| [Jokxer Database Center](jokxer-database-center.md) | PostgreSQL y MariaDB para proyectos | 🟡 Operativo; motores restaurados en aislamiento, restauración de consola pendiente |
+| [Jokxer Database Center](../aplicaciones/README.md#database-center) | PostgreSQL y MariaDB para proyectos | 🟡 Operativo; restauración lógica de tres componentes, arranque integral de consola y ciclo v3 pendientes. |
 | Inteligencia artificial local | Modelos y asistentes privados  (AnduinOS) | 🔵 Planificado |
 | Máquinas virtuales | Laboratorios y experimentación  (AnduinOS) | 🔵 Planificado |
 | [Monitorización centralizada](../control-center/control-center.md) | Rendimiento, disponibilidad e historial | 🟢 Panel desplegado por HTTPS privado; ensayos de continuidad pendientes |
 | [Jokxer DNS Shield](jokxer-dns-shield.md) | Resolución y filtrado DNS de la red doméstica | 🟢 Operativo; integración de lectura y DNS redundante probados, restauración secundaria y acceso externo pendientes |
 | Portal de servicios Jokxer | Administración y acceso centralizado | 🔵 Planificado |
-| Jokxer Vision | Videovigilancia privada y consulta | 🔵 Próximo tras Document Center; tecnología pendiente |
+| Jokxer Vision | Videovigilancia privada y consulta | 🔵 Siguiente frente, no iniciado; tecnología pendiente |
 | Jokxer Cipher (nombre de trabajo) | Gestión personal de credenciales y 2FA | 🔵 Planificado |
 | PhoneBox | Panel táctil auxiliar y accesos rápidos | 🔵 Planificado |
 | Jokxer Pulse | Disponibilidad observada independientemente | 🔵 Planificado |
@@ -63,7 +63,7 @@ El catálogo reúne **25 iniciativas**. El estado de cada fila distingue operaci
 | Jokxer Companion (nombre de trabajo) | Mascota virtual original e integración opcional | 🔵 Planificado |
 | Ecosistema móvil Jokxer | Centro de mando y dispositivos auxiliares | 🔵 Planificado |
 
-El primer respaldo diario de Nextcloud ya está validado. El hosting multiproyecto tiene un piloto y una primera portada provisional de terceros; aún no representa una plataforma multiproyecto en producción. Database Center opera en privado con PostgreSQL y MariaDB; la restauración de su consola CloudBeaver sigue pendiente. El portal central Jokxer sigue planificado y no es la portada académica.
+El primer respaldo diario de Nextcloud ya está validado. El hosting multiproyecto tiene un piloto y una primera portada provisional de terceros; aún no representa una plataforma multiproyecto en producción. Database Center opera en privado con PostgreSQL y MariaDB; la restauración lógica de su consola CloudBeaver está comprobada, pero el arranque y acceso funcional restaurados siguen pendientes. El portal central Jokxer sigue planificado y no es la portada académica.
 
 ## Avances que ya se realizaron
 

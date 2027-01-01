@@ -1,5 +1,7 @@
 # Jokxer Database Center: dos motores, una consola privada
 
+**Corte posterior · 1 ene.:** [protección cifrada, restauración lógica e inventario](../respaldos-y-continuidad/proteccion-centros-2027-01-01.md#database-center). 26 generaciones por destino; primera cifrada descifrada con 6/6 componentes, restauraciones lógicas de PostgreSQL/MariaDB/CloudBeaver, filtro v3 validado por separado. No se acredita arranque funcional de CloudBeaver restaurado ni ciclo automático v3. [Integración Control Center](../control-center/integracion-centros-2027-01-01.md).
+
 **Seguimiento al 29 dic.:** [estado de acceso privado](../respaldos-y-continuidad/acceso-privado-2026-12-29.md). Los controles de 9 y 12 dic. muestran acceso de entrada y ruta privada en casa, no validación externa de la configuración vigente.
 
 [Inicio](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Infraestructura](README.md) · [Diseño](../diseno/crimson-graphite.md)

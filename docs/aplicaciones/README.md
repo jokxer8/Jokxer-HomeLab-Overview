@@ -2,7 +2,7 @@
 
 [Inicio](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Galería de identidades](../diseno/identidades-jokxer.md)
 
-Un ecosistema de aplicaciones que une infraestructura reutilizada, desarrollo propio y software libre personalizado. Esta es la vitrina permanente: cada miniatura lleva a la historia técnica y las pruebas de su aplicación. Las capturas corresponden a entregas aprobadas, **no a un estado en vivo**. Los seis diseños originales se conservan; Document Center se incorpora con su estado verificable, sin inventar una imagen.
+Un ecosistema de aplicaciones que une infraestructura reutilizada, desarrollo propio y software libre personalizado. Esta es la vitrina permanente: cada miniatura lleva a la historia técnica y las pruebas de su aplicación. Las capturas corresponden a entregas aprobadas, **no a un estado en vivo**. Se conservan las seis identidades originales y se incorpora Document Center con sus recursos suministrados el 1 de enero.
 
 ## Vitrina visual
 
@@ -20,16 +20,17 @@ Un ecosistema de aplicaciones que une infraestructura reutilizada, desarrollo pr
 | [<img src="../../assets/identidad/database-center/logo-compacto.svg" width="56" alt="Identidad de Jokxer Database Center">](#database-center) | [<img src="../../assets/identidad/dns-shield/favicon.svg" width="56" alt="Identidad de Jokxer DNS Shield">](#dns-shield) | [<img src="../../assets/identidad/media-center/favicon.png" width="56" alt="Identidad de Jokxer Media Center">](#media-center) |
 | [<img src="../../assets/identidad/database-center/pantalla-acceso.webp" width="225" alt="Acceso carmesí y grafito">](#database-center) | [<img src="../../assets/identidad/dns-shield/pantalla-acceso.png" width="225" alt="Acceso con escudo dorado">](#dns-shield) | [<img src="../../assets/identidad/media-center/pantalla-acceso.webp" width="225" alt="Acceso con fondo de cine">](#media-center) |
 | Consola privada de bases de datos | Supervisión y filtrado DNS | Biblioteca multimedia privada |
-| **Operativo; recuperación por completar** | **18/18 consultas DNS comprobadas** | **Reproducción local verificada** |
+| **Operativo; restauración funcional pendiente** | **18/18 consultas DNS comprobadas** | **Reproducción local verificada** |
 | CloudBeaver · PostgreSQL · MariaDB | AdGuard Home · panel propio | Jellyfin · NFS · supervisión |
 | [Evolución y evidencia](#database-center) | [Evolución y evidencia](#dns-shield) | [Evolución y evidencia](#media-center) |
 
 | [Jokxer Document Center](#document-center) |
 | :---: |
+| [<img src="../../assets/identidad/document-center/favicon.png" width="56" alt="Jokxer Document Center: J fucsia con documento blanco sobre grafito">](#document-center) |
+| [<img src="../../assets/identidad/document-center/pantalla-acceso.webp" width="225" alt="Pantalla de acceso con fondo de archivadores fucsia y formulario vacío">](#document-center) |
 | Gestión documental, OCR y búsqueda |
-| **En finalización · validado para uso personal** |
+| **Implementado e integrado en LAN · uso personal** |
 | Paperless-ngx · PostgreSQL · Redis |
-| Captura de identidad pendiente de publicación autorizada. |
 | [Evolución y evidencia](#document-center) |
 
 Las miniaturas enlazan a sus fichas; para abrir la captura original o ver la marca en detalle, consulta la [galería de identidades](../diseno/identidades-jokxer.md). Ninguna imagen enlaza a un portal privado de acceso.
@@ -43,7 +44,7 @@ Las miniaturas enlazan a sus fichas; para abrir la captura original o ver la mar
 
 - **7 dic.** Identidad V2, cabecera y panel rediseñados. [Reseña y captura](../control-center/control-center.md#identidad-visual-v2--7-de-diciembre-de-2026).
 - **13–18 dic.** Integraciones de lectura DNS y multimedia; visualización de reproducción activa, 12/12 controles visuales de escritorio. [Desarrollo y resultados](../control-center/control-center.md).
-- **1 ene.** Recuperación local y revalidación de 14 paquetes existentes, sin generar copias nuevas. [Corte de continuidad](../infraestructura/bitacora-nas-2027-01-01.md).
+- **1 ene.** Recuperación local y revalidación de 14 paquetes existentes. Posteriormente integración de Document Center (16), ampliación de Database Center (13), 17 nuevas métricas (685), doce reglas y 6/6 módulos visuales. [Integración y pruebas](../control-center/integracion-centros-2027-01-01.md).
 
 **Pendiente:** acceso desde otra red y recuperación integral. [Prueba la demo con datos ficticios](../../demos/control-center/README.md).
 
@@ -76,7 +77,7 @@ Las miniaturas enlazan a sus fichas; para abrir la captura original o ver la mar
 
 - **8 dic.** Tema v1.1 aprobado; conexión y pruebas de ambos motores con datos desechables.
 - **9–17 dic.** Vista de supervisión desplegada y validada, recuperación lógica histórica de ambos motores.
-- **1 ene.** Acceso local recuperado; [corte de red](../infraestructura/bitacora-nas-2027-01-01.md). Las pruebas de respaldo se documentan por generación y no acreditan por sí solas arranque funcional de la consola restaurada.
+- **1 ene.** Acceso local recuperado; respaldo cifrado con 6/6 componentes verificados y tres restauraciones lógicas aisladas. 26 generaciones por destino. [Protección y límites](../respaldos-y-continuidad/proteccion-centros-2027-01-01.md#database-center).
 
 [Historia técnica](../infraestructura/jokxer-database-center.md) · [Diseño Crimson Graphite](../diseno/crimson-graphite.md).
 
@@ -104,11 +105,11 @@ Las miniaturas enlazan a sus fichas; para abrir la captura original o ver la mar
 <a name="document-center"></a>
 ### Jokxer Document Center
 
-**Base:** Paperless-ngx, PostgreSQL y Redis. **Aporte propio:** integración, identidad, clasificación documental, aislamiento y pruebas de permisos y recuperación.
+**Base:** Paperless-ngx, PostgreSQL y Redis. **Aporte propio:** integración, identidad Fuchsia Graphite v1.3.1 (29 dic.), clasificación documental, aislamiento y pruebas de permisos y recuperación. [Identidad visual](../diseno/identidades-jokxer.md#jokxer-document-center).
 
 - **29 dic.** Validación local para uso personal, incluyendo escritura autorizada, importación con OCR y 33/33 artefactos íntegros con datos ficticios.
 - **30 dic.** Protector de almacenamiento y destinos de respaldo preparados; la copia y su restauración no quedaron certificadas.
-- **1 ene.** Recuperación local registrada. Continúa el cierre de infraestructura y no se declara una restauración de Document Center realizada.
+- **1 ene.** Primera copia cifrada de infraestructura local y externa coincidente, descifrado e integridad confirmados (9/9 inventario, 8/8 componentes). Integración local con Control Center completada. Pendientes: ciclo programado, integridad periódica, restauración funcional y acceso externo.
 
 [Validación funcional](../infraestructura/document-center-validacion-2026-12-29.md) · [Preparación y alcance de respaldo](../respaldos-y-continuidad/document-center-respaldo-2026-12-29.md).
 

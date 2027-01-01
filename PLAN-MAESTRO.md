@@ -18,7 +18,7 @@ El objetivo final evoluciona de una nube privada con servicios de infraestructur
 |---:|---|---|---|
 | 01 | Jokxer DNS Shield | Implementado; integración de lectura y redundancia local probadas | Revisión móvil, restauración secundaria y acceso externo pendientes. |
 | 02 | Jokxer Media Center | Implementado; reproducción y panel local verificados | Acceso externo, recuperación y mejoras finales de catálogo pendientes. |
-| 03 | Jokxer Document Center | En finalización; validación de uso personal cerrada | Respaldo, restauración aislada, integración con Control Center y documentación. |
+| 03 | Jokxer Document Center | Implementado e integrado localmente; uso personal validado | Copia inicial de infraestructura cifrada verificada; ciclos naturales, restauración funcional y acceso externo pendientes. |
 | 04 | Jokxer Vision | Próximo, no iniciado | Inventariar cámaras; compatibilidad, emisión en tiempo real, grabación, consulta y retención, sin compras. |
 | 05 | Jokxer Cipher | Planificado; nombre de trabajo | Gestor cifrado personal, generación de claves, 2FA y recuperación; tecnología por evaluar. |
 | 06 | Jokxer Game Library | Planificado | Catálogo, organización, metadatos y descarga privada; distinto de servidores de juego. |
@@ -28,7 +28,7 @@ El objetivo final evoluciona de una nube privada con servicios de infraestructur
 | 10 | Supervisión independiente y notificaciones | Planificado; revisar Sentinel | Evitar duplicación del panel; señales de tareas ausentes, alertas fuera del panel y mecanismo independiente. |
 | 11 | Jokxer Companion | Planificado; nombre de trabajo | Mascota virtual original, jugable y moderna, integración opcional de solo lectura. |
 | 12 | Ecosistema móvil Jokxer | Planificado | Integración de las aplicaciones y dispositivos, iPhone como centro de mando principal. |
-| 13 | Consolidación integral | Fase final | Verificar, respaldar, optimizar, armonizar identidad y documentar todo el ecosistema. |
+| 13 | Consolidación integral | Fase final | Verificar, respaldar, optimizar, armonizar identidad y documentar; [optimización de navegación del Control Center](#optimización-final-de-navegación-del-control-center). |
 
 La lista de 13 frentes sustituye **solo** el orden de expansión acordado el 9 de diciembre. No renumera pasos técnicos anteriores ni elimina las fases de servidores de videojuegos, virtualización, IA local, recuperación R.16 o almacenamiento. El cierre de la etapa 03 precede al inicio de Vision. No iniciar otras aplicaciones en paralelo ni convertir los elementos pendientes en servicios operativos. Los nombres Cipher y Companion son provisionales y cada tecnología se decidirá al comenzar su frente.
 
@@ -41,9 +41,30 @@ La lista de 13 frentes sustituye **solo** el orden de expansión acordado el 9 d
 - Completar primero la implementación de las funcionalidades indispensables; optimizar estética, rendimiento, integración global y mantenimiento en la consolidación. No repetir pruebas sin un hallazgo o cambio que lo justifique. Registrar resultados, dificultades, soluciones y pendientes en GitHub.
 - Mantener el selector de equipos, históricos separados y orden visual definitivo del menú para consolidación; sin cambiar IDs, rutas, permisos o configuraciones fuera de las decisiones autorizadas.
 
+### Optimización final de navegación del Control Center
+
+**Actividad aprobada el 1 de enero de 2027, únicamente en el frente 13 de consolidación integral.** Comenzará después de implementar todos los servicios previstos. No sustituye ninguna fase ni se ejecuta ahora. El objetivo es reducir el desplazamiento vertical de los módulos extensos mediante pestañas horizontales internas, manteniendo menú lateral, identidad visual, funcionalidad, alertas críticas visibles, acceso a toda la información y evitando duplicaciones. Adaptar a escritorio, teléfono y tabletas; evaluar rendimiento, accesibilidad, pruebas funcionales, visuales y de usabilidad; inversión adicional cero.
+
+| Módulo | Pestañas preliminares |
+|---|---|
+| Panel general | Resumen · Infraestructura · Protección · Recursos |
+| Hardware | Resumen · Procesador · Memoria · Temperaturas · Energía |
+| Almacenamiento | Resumen · Discos · Volúmenes · SMART |
+| Red | Resumen · Interfaces · Conectividad · Seguridad |
+| Docker | Resumen · Contenedores · Recursos · Redes |
+| Respaldos | Resumen · Integridad · Automatización · Recuperación · Inventario |
+| Alertas | Resumen · Activas · Inventario · Diagnóstico |
+| Historial | Explorador · Tendencias · Calidad · Motor histórico |
+| Database Center | Resumen · Motores · Recursos · Almacenamiento · Respaldos · Seguridad |
+| Document Center | Resumen · Servicios · Almacenamiento · Respaldos · Seguridad |
+| Media Center | Resumen · Biblioteca · Recursos · Disponibilidad |
+| Vision | Resumen · Cámaras · Grabaciones · Almacenamiento · Seguridad |
+
+Esta distribución es preliminar y se adaptará al conjunto definitivo de módulos sin perder contenido ni cambiar sus permisos. La documentación de cada entrega distinguirá prototipo, implementación y pruebas efectivas. No se autoriza desarrollar las pestañas en esta fase.
+
 ### Estado actual y próximo paso
 
-- **Document Center:** [validación local de uso personal](docs/infraestructura/document-center-validacion-2026-12-29.md), 11 documentos ficticios y 33 artefactos íntegros. Inventario y revisión del mecanismo de respaldos completados (12.1–12.2); 12.3 es preparar el script a partir de infraestructura existente. No hay todavía una copia documental automatizada ni restauración acreditada. Luego integración de telemetría y documentación; Vision solo después del cierre.
+- **Document Center:** [integración local completada el 1 de enero](docs/infraestructura/bitacora-integracion-2027-01-01.md); primera copia cifrada de infraestructura verificada, módulo 16 y supervisión integrados. Ciclos automáticos, integridad periódica, restauración funcional y acceso Tailscale externo pendientes. Vision es el siguiente frente, no iniciado.
 - **Media y DNS:** [corte operativo](docs/infraestructura/bitacora-nas-2026-12-29.md); mantener pruebas externas, móvil y recuperación pendientes. No repetir la reproducción activa ni los resultados LAN ya comprobados.
 - **Continuidad:** R.16, recuperación externa vigente, revisión de respaldos y otros pendientes transversales permanecen abiertos. No se cambia el SSD/LVM ni se amplía exposición.
 
@@ -213,7 +234,7 @@ File Transfer pasó la primera comprobación de Jokxer KeepAlive V2 para el gest
 
 ## Pendientes priorizados y próximos hitos
 
-**Fase activa:** finalizar Document Center (respaldo, restauración, integración y documentación); después, Vision. Se conservan los siguientes controles transversales de recuperación:
+**Fase siguiente:** Vision, todavía no iniciada. Document Center concluyó la integración local; permanecen abiertos los ciclos naturales, restauración funcional y acceso externo. Se conservan los siguientes controles transversales de recuperación:
 
 1. **Medir la automatización real.** Distinguir inicio, generación, recepción, integridad y restauración. Observar una generación nueva por horario.
 2. **Ampliar las pruebas de recuperación.** Recuperar el sitio provisional y repetir la prueba de Nextcloud con la copia reproducible, en un entorno aislado.

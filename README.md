@@ -19,24 +19,26 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 
 ## Aplicaciones · vitrina permanente
 
-**[Ver las miniaturas, cambios y evidencias de cada aplicación](docs/aplicaciones/README.md).** Las seis identidades visuales originales y Document Center se encuentran en una sola entrada, con sus aportes propios y vínculos a las pruebas.
+**[Ver las miniaturas, cambios y evidencias de cada aplicación](docs/aplicaciones/README.md).** Las siete aplicaciones de HomeLab se encuentran en una sola entrada, con sus aportes propios y vínculos a las pruebas.
 
 ## Empieza por aquí
 
 - [Probar la demo del Control Center](demos/control-center/README.md): distingue tres estados con datos ficticios, sin acceder al NAS.
 - [Consultar pruebas y alcance](#resultados-verificables): qué se comprobó y qué sigue abierto.
-- [Ver las siete identidades](docs/diseno/identidades-jokxer.md): interfaces, capturas e identidad visual.
+- [Ver las ocho identidades](docs/diseno/identidades-jokxer.md): interfaces, capturas e identidad visual.
 
 ## Estado actual · 1 de enero de 2027
+
+**Cierre de integración local:** [Document Center y Control Center · 1 de enero](docs/infraestructura/bitacora-integracion-2027-01-01.md). Document Center ya opera para uso personal, con primera copia cifrada comprobada y supervisión integrada; 685 métricas, 12 nuevas reglas y 6/6 vistas de Control Center revisadas. Ciclos, recuperación funcional integral y acceso externo pendientes. Vision es el siguiente frente, no iniciado.
 
 **Recuperación local confirmada:** [caso de continuidad del 1 de enero](docs/infraestructura/bitacora-nas-2027-01-01.md). Tres reservas, seis montajes de solo lectura, 18/18 DNS, diez respuestas HTTPS y diez confirmaciones funcionales, 14 copias existentes revalidadas y dos vías de juego comprobadas. Acceso externo y restauración integral siguen pendientes.
 
 | Frente | Resultado comprobado |
 |---|---|
 | [Jokxer Media Center](docs/infraestructura/bitacora-nas-2026-12-29.md) | Reproducción real detectada y nueva vista de supervisión; revisión visual de escritorio 12/12. |
-| [Jokxer Document Center](docs/infraestructura/document-center-validacion-2026-12-29.md) | Lectura, escritura e importación controladas; 11 documentos ficticios y 33/33 archivos íntegros. [Protector y destinos preparados; captura no ejecutada](docs/respaldos-y-continuidad/document-center-respaldo-2026-12-29.md). |
+| [Jokxer Document Center](docs/aplicaciones/README.md#document-center) | Integración local completada, copia cifrada inicial verificable; restauración funcional y ciclo programado pendientes. |
 | [Red y acceso privado](docs/respaldos-y-continuidad/acceso-privado-2026-12-29.md) | 18/18 consultas DNS, retorno Ethernet/SSH y cero unidades fallidas en ambos servidores. Nueva prueba externa por servicio pendiente. |
-| [Database Center](docs/infraestructura/jokxer-database-center.md) y [DNS Shield](docs/infraestructura/jokxer-dns-shield.md) | Telemetría de lectura y DNS redundante. Recuperación de la consola de bases de datos y del DNS secundario pendientes. |
+| [Database Center](docs/infraestructura/jokxer-database-center.md) y [DNS Shield](docs/infraestructura/jokxer-dns-shield.md) | 26 generaciones por destino; restauraciones lógicas aisladas, ciclo v3 y arranque integral CloudBeaver pendientes. DNS 18/18 local; acceso externo pendiente. |
 | [Continuidad](docs/infraestructura/bitacora-nas-2026-12-29.md) | Fuentes y personalizaciones versionadas de forma privada; recuperación integral pendiente. |
 
 Consulta el [corte profesional completo](docs/infraestructura/bitacora-nas-2026-12-29.md). Cada prueba está acotada al entorno y fecha en que se realizó.
@@ -45,7 +47,7 @@ Consulta el [corte profesional completo](docs/infraestructura/bitacora-nas-2026-
 
 **13 frentes de desarrollo aprobados el 29 de diciembre.** La meta es integrar infraestructura, seguridad, multimedia, desarrollo propio y dispositivos existentes en un ecosistema que pueda supervisarse desde el iPhone 13 mini. No se trata de añadir servicios sin propósito ni duplicar alertas.
 
-**En finalización:** Document Center → **Siguiente:** Vision → Cipher → Game Library → PhoneBox → Pulse → Observer → supervisión independiente y notificaciones → Companion → integración móvil → consolidación integral.
+**Integración local concluida:** Document Center → **Siguiente (no iniciado):** Vision → Cipher → Game Library → PhoneBox → Pulse → Observer → supervisión independiente y notificaciones → Companion → integración móvil → consolidación integral.
 
 [Ver la secuencia completa, estados y criterios](PLAN-MAESTRO.md#secuencia-vigente-de-desarrollo). Las demás fases y la recuperación R.16 permanecen abiertas según su evidencia.
 
@@ -141,7 +143,7 @@ Debian concentra almacenamiento, Nextcloud, Docker, respaldos y hosting ligero. 
 
 - **Continuidad de red:** [dependencias locales revalidadas](docs/infraestructura/bitacora-nas-2027-01-01.md); persisten comprobaciones externas y de restauración.
 
-- **Document Center:** [preparación de respaldo avanzada](docs/respaldos-y-continuidad/document-center-respaldo-2026-12-29.md); protector probado, dos destinos preparados y componentes con sintaxis validada, todavía sin ejecución. Quedan cifrado, captura, restauración e integración. Uso por terceros requiere comprobaciones adicionales. Vision es el siguiente frente tras su cierre.
+- **Document Center:** integración local concluida; [protección cifrada comprobada](docs/respaldos-y-continuidad/proteccion-centros-2027-01-01.md). Restan ciclos naturales, integridad periódica, restauración funcional y acceso externo. Vision es el siguiente frente y no se ha iniciado. Uso por terceros requiere comprobaciones adicionales.
 - **Acceso privado:** [verificación por servicio desde una conexión realmente externa](docs/respaldos-y-continuidad/acceso-privado-2026-12-29.md), sin ampliar exposición.
 - **Continuidad:** registrar disparos, integridad, recepción y restauración por separado. R.16 permanece abierta. El orden del Plan Maestro se conserva.
 
@@ -206,7 +208,7 @@ Se recuperó el acceso por red local a Database Center y Jokxer Cloud. Los **cin
 
 ### Identidad visual y transferencia · 7 de diciembre de 2026
 
-[Ver la galería actual: siete aplicaciones, siete identidades](docs/diseno/identidades-jokxer.md).
+[Ver la galería actual: ocho aplicaciones, ocho identidades](docs/diseno/identidades-jokxer.md).
 
 El [Control Center](docs/control-center/control-center.md#identidad-visual-v2--7-de-diciembre-de-2026) adoptó la J con servidores en dorado. [File Transfer](docs/infraestructura/jokxer-file-transfer.md) distingue tres portales por color y ya comprobó una descarga autenticada externa de **512 MiB**. El enlace sin sesión solo quedó verificado hasta el inicio de la descarga. [Retoma la evolución de Jokxer.dev](https://github.com/jokxer8/Jokxer-Portfolio-Showcase/blob/main/docs/sitio-web.md).
 

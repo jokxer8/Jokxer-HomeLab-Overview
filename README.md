@@ -15,6 +15,8 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 
 </div>
 
+**Vitrina pública · infraestructura** · [Mapa de proyectos Jokxer](https://github.com/jokxer8/jokxer8/blob/main/docs/MAPA-DE-PROYECTOS.md) · [Aplicaciones y evidencias](docs/aplicaciones/README.md) · [Demo](demos/control-center/README.md)
+
 **Encuentra lo que buscas:** [Índice por tema](docs/README.md) · [Control Center](docs/control-center/README.md) · [Infraestructura y servicios](docs/infraestructura/README.md) · [Respaldos y continuidad](docs/respaldos-y-continuidad/README.md) · [Diseño e interfaces](docs/diseno/README.md)
 
 ## Aplicaciones · vitrina permanente

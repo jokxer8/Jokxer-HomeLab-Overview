@@ -1,5 +1,7 @@
 # Jokxer Document Center · validación de lectura, escritura e importación
 
+> **Nota de continuidad · 1 ene.** Este documento conserva la validación del 29 dic. La integración local se concluyó posteriormente; [corte de protección e integración](bitacora-integracion-2027-01-01.md), [aplicación y diseño](../aplicaciones/README.md#document-center). Primera copia cifrada de infraestructura verificada, no restauración funcional ni ciclo automático demostrados.
+
 [Inicio](../../README.md) · [Infraestructura](README.md) · [Evolución del HomeLab](bitacora-nas-2026-12-29.md)
 
 **29 de diciembre de 2026 · Laboratorio de desarrollo.** El objetivo es que la gestión documental no solo clasifique y encuentre información, sino que respete los permisos y conserve los archivos.

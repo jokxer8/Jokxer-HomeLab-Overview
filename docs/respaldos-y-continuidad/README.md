@@ -1,5 +1,7 @@
 # Respaldos y continuidad
 
+**[1 ene. · Protección cifrada de Database Center y Document Center](proteccion-centros-2027-01-01.md)** · Primera copia comprobada, restauraciones lógicas, política, inventario y ciclos pendientes.
+
 - [1 ene. · Continuidad recuperada](../infraestructura/bitacora-nas-2027-01-01.md): 14 copias existentes revalidadas; no restauración.
 
 - [31 dic. · Continuidad de red](../infraestructura/continuidad-red-2026-12-31.md): antecedente; ver recuperación del 1 ene.

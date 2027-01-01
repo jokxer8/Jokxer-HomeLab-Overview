@@ -1,5 +1,7 @@
 # Jokxer NAS Control Center
 
+**Corte posterior · 1 ene. 19:15 AST:** [integración de los dos centros](integracion-centros-2027-01-01.md). Módulo 16 nuevo, 13 ampliado, panel, protección, alertas e historial; 17 métricas nuevas (685 catálogo), doce reglas especializadas y 6/6 vistas revisadas. Cero errores de captura, alertas y mantenimiento en la muestra posterior; siguen pendientes exportación, gráfico secundario y verificaciones transversales.
+
 **1 ene.:** Control Center respondió por HTTPS desde LAN y Kelvin confirmó su funcionamiento. Flujo de recepción y validador recuperados con 14 paquetes existentes revalidados (0 nuevos, 0 eliminados), huellas coincidentes, sin modificar controles; no certifica restauración. [Recuperación del 1 de enero](../infraestructura/bitacora-nas-2027-01-01.md).
 
 **[Abrir la guía de la demo descargable](../../demos/control-center/README.md):** tres estados con datos ficticios, sin acceso al NAS.

@@ -1,5 +1,7 @@
 # Document Center · De la preparación al respaldo recuperable
 
+> **Nota posterior · 1 ene.** La preparación registrada aquí es histórica. Kelvin ratificó la política de infraestructura y código solamente; se deshabilitó la captura de datos anterior, conservándola. Se generó y verificó una primera copia cifrada dentro del alcance vigente, con 9/9 inventario e integridad 8/8 tras descifrado. [Nuevo registro y limitaciones](proteccion-centros-2027-01-01.md). Ciclos naturales, integridad periódica y restauración funcional siguen pendientes.
+
 **Actualización 1 ene.:** [Recuperación del 1 de enero](../infraestructura/bitacora-nas-2027-01-01.md). Recuperación local acreditada; retomar preparación criptográfica (12.7.4) según Kelvin. Protector exacto y condiciones de captura deben verificarse antes del respaldo; todavía no existe una nueva generación cifrada ni restaurada.
 
 [Inicio](../../README.md) · [Continuidad](README.md) · [Validación funcional](../infraestructura/document-center-validacion-2026-12-29.md) · [Plan Maestro](../../PLAN-MAESTRO.md)

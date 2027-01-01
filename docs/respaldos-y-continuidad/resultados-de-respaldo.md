@@ -1,5 +1,7 @@
 # Respaldos y recuperación del Jokxer HomeLab
 
+**Corte posterior · 1 ene.:** [protección cifrada de Database Center y Document Center](proteccion-centros-2027-01-01.md), primera copia de infraestructura comprobada, pruebas lógicas, alcance y ciclos pendientes. No incluye datos de aplicaciones o de usuario.
+
 **1 ene.:** [Recuperación del 1 de enero](../infraestructura/bitacora-nas-2027-01-01.md). 14 paquetes existentes revalidados y huella del recibo coincidente entre extremos; sin nuevas descargas, eliminaciones ni restauración. Se conservaron umbrales de vigencia.
 
 [Volver al proyecto](../../README.md) · [Arquitectura pública](../../README.md#infraestructura-desplegada)

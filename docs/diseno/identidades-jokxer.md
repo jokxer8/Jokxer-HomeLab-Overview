@@ -2,13 +2,15 @@
 
 <a name="seis-aplicaciones-seis-identidades"></a>
 
-# Siete aplicaciones, siete identidades
+<a name="siete-aplicaciones-siete-identidades"></a>
+
+# Ocho aplicaciones, ocho identidades
 
 [Inicio de HomeLab](../../README.md) · [Vitrina de aplicaciones y evolución](../aplicaciones/README.md) · [Perfil de Kelvin](https://github.com/jokxer8)
 
-La J conecta el portafolio con las seis aplicaciones de HomeLab. Cada aplicación conserva su propia paleta y se presenta con el mismo formato: símbolo, función, identidad y una captura real de la interfaz.
+La J conecta el portafolio con las siete aplicaciones de HomeLab. Cada aplicación conserva su propia paleta y se presenta con el mismo formato: símbolo, función, identidad y una captura real de la interfaz.
 
-[Portafolio](#jokxerdev) · [Control Center](#nas-control-center) · [File Transfer](#jokxer-file-transfer-sftp) · [Cloud](#jokxer-cloud) · [Database Center](#jokxer-database-center) · [DNS Shield](#jokxer-dns-shield) · [Media Center](#jokxer-media-center)
+[Portafolio](#jokxerdev) · [Control Center](#nas-control-center) · [File Transfer](#jokxer-file-transfer-sftp) · [Cloud](#jokxer-cloud) · [Database Center](#jokxer-database-center) · [DNS Shield](#jokxer-dns-shield) · [Media Center](#jokxer-media-center) · [Document Center](#jokxer-document-center)
 
 ## Jokxer.dev
 
@@ -97,4 +99,16 @@ La J conecta el portafolio con las seis aplicaciones de HomeLab. Cada aplicació
 **Acceso:** [media.jokxer.dev](https://media.jokxer.dev/), portal privado. El acceso HTTPS se comprobó en la red local; no se ha verificado desde fuera en este corte.  
 [Ver la validación musical y lo que queda pendiente](../infraestructura/bitacora-nas-2026-12-15.md).
 
-[Registro inicial de pestañas](../../assets/identidad/favicon-en-pestanas.png) · [Volver al inicio de la galería](#siete-aplicaciones-siete-identidades)
+## Jokxer Document Center
+
+[<img src="../../assets/identidad/document-center/favicon.png" width="96" alt="J fucsia y documento blanco sobre fondo grafito">](../../assets/identidad/document-center/favicon.png)
+
+**Función:** Clasificar, buscar y consultar documentos privados con Paperless-ngx, OCR y permisos.  
+**Identidad:** Fuchsia Graphite v1.3.1, J fucsia, documento blanco y fondo de archivadores sobre grafito y azul profundo. La personalización fue validada el 29 de diciembre; no sustituye la aplicación base ni sus permisos.
+
+[<img src="../../assets/identidad/document-center/pantalla-acceso.webp" width="850" alt="Pantalla de acceso en español, sesión cerrada y campos de usuario y contraseña vacíos; archivadores y carpetas fucsia">](../../assets/identidad/document-center/pantalla-acceso.webp)
+
+**Vista:** captura suministrada y autorizada por Kelvin el 1 de enero de 2027, sin sesión abierta, nombres ni credenciales. La imagen no acredita acceso externo o autenticación.  
+[Ver evolución y pruebas](../aplicaciones/README.md#document-center) · [Integración local](../infraestructura/bitacora-integracion-2027-01-01.md).
+
+[Registro inicial de pestañas](../../assets/identidad/favicon-en-pestanas.png) · [Volver al inicio de la galería](#ocho-aplicaciones-ocho-identidades)

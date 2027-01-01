@@ -1,5 +1,7 @@
 # Respaldos y recuperación del Jokxer HomeLab
 
+**1 ene.:** [Recuperación del 1 de enero](../infraestructura/bitacora-nas-2027-01-01.md). 14 paquetes existentes revalidados y huella del recibo coincidente entre extremos; sin nuevas descargas, eliminaciones ni restauración. Se conservaron umbrales de vigencia.
+
 [Volver al proyecto](../../README.md) · [Arquitectura pública](../../README.md#infraestructura-desplegada)
 
 Resultados observados durante las pruebas, no una comprobación en vivo.

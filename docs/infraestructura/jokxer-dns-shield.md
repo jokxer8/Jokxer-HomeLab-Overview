@@ -1,5 +1,7 @@
 # Jokxer DNS Shield · Filtrado DNS con respaldo local
 
+**1 ene.:** 18/18 consultas directas a ambos resolutores (ocho nombres privados y uno público por servidor), DNS restaurado en Nitro, iPhone con configuración automática anunciada por DHCP. Esta prueba no acredita conmutación por caída, filtrado de todas las apps ni VPN externa. [Recuperación del 1 de enero](bitacora-nas-2027-01-01.md).
+
 [Infraestructura](README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Energía y operación de los dos equipos](energia-dos-equipos-2026-12-10.md)
 
 **Corte actualizado:** la supervisión de lectura fue integrada y validada en escritorio el 14 dic. (9.1.70). El 18 dic. se comprobó la resolución coherente de ocho nombres privados en ambos resolutores y TCP de Document Center desde la LAN. No se acredita validación externa, móvil o restauración funcional del secundario. [Corte del 29 de diciembre](bitacora-nas-2026-12-29.md). El detalle que sigue conserva los hitos anteriores.

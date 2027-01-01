@@ -1,6 +1,8 @@
 # Respaldos y continuidad
 
-- [31 dic. · Continuidad de red](../infraestructura/continuidad-red-2026-12-31.md): revalidar dependencias antes de continuar respaldos.
+- [1 ene. · Continuidad recuperada](../infraestructura/bitacora-nas-2027-01-01.md): 14 copias existentes revalidadas; no restauración.
+
+- [31 dic. · Continuidad de red](../infraestructura/continuidad-red-2026-12-31.md): antecedente; ver recuperación del 1 ene.
 
 - [30 dic. · Preparación de respaldo de Document Center](document-center-respaldo-2026-12-29.md): protector, destinos y separación entre preparación, captura y recuperación.
 

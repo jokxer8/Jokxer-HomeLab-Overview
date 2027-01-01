@@ -1,5 +1,7 @@
 # Energía y operación de los dos equipos
 
+**1 ene.:** AnduinOS conserva perfil balanced, 8/8 gobernadores powersave, servicio de perfil y temporizador de pantalla habilitados. No se midió consumo ni se confirmó la última ejecución del temporizador. [Recuperación del 1 de enero](bitacora-nas-2027-01-01.md).
+
 [Infraestructura](README.md) · [DNS Shield](jokxer-dns-shield.md) · [Plan Maestro](../../PLAN-MAESTRO.md)
 
 **10 de diciembre de 2026, hora de Santo Domingo.** Se ajustaron ambas laptops para apagar la retroiluminación al cerrar la tapa sin suspender los servicios. La telemetría confirmó pantalla apagada y retorno del brillo al abrirla. Se conservó la GPU y no se aplicaron límites artificiales de rendimiento. Se apagó Bluetooth donde no se utiliza.

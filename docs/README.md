@@ -4,6 +4,7 @@
 
 | Tema | Qué encontrarás |
 |---|---|
+| [Aplicaciones · vitrina visual](aplicaciones/README.md) | Miniaturas, evolución, aportes y evidencia pública por aplicación. |
 | [1 ene. · Recuperación de red y servicios](infraestructura/bitacora-nas-2027-01-01.md) | Resultados, alcance y verificaciones diferidas. |
 | [31 dic. · Continuidad de red](infraestructura/continuidad-red-2026-12-31.md) | Criterios de revalidación de conectividad y dependencias. |
 | [29 dic. · Nuevo enfoque del ecosistema](../PLAN-MAESTRO.md#actualización-aprobada--29-de-diciembre-de-2026) | Trece frentes, objetivo final y alcance. |

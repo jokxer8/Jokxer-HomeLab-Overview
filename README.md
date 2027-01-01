@@ -17,6 +17,10 @@ Nube privada recuperable y un centro de control para entender qué funciona, qu�
 
 **Encuentra lo que buscas:** [Índice por tema](docs/README.md) · [Control Center](docs/control-center/README.md) · [Infraestructura y servicios](docs/infraestructura/README.md) · [Respaldos y continuidad](docs/respaldos-y-continuidad/README.md) · [Diseño e interfaces](docs/diseno/README.md)
 
+## Aplicaciones · vitrina permanente
+
+**[Ver las miniaturas, cambios y evidencias de cada aplicación](docs/aplicaciones/README.md).** Las seis identidades visuales originales y Document Center se encuentran en una sola entrada, con sus aportes propios y vínculos a las pruebas.
+
 ## Empieza por aquí
 
 - [Probar la demo del Control Center](demos/control-center/README.md): distingue tres estados con datos ficticios, sin acceder al NAS.

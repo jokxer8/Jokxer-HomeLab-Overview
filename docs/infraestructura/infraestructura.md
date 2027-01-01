@@ -1,5 +1,7 @@
 # Infraestructura y catálogo de servicios
 
+**Corte 1 ene.:** recuperación de conectividad tras cambio de red: 3/3 reservas, 6/6 montajes de solo lectura, DNS 18/18, diez portales y servicios comprobados en el alcance local. [Recuperación del 1 de enero](bitacora-nas-2027-01-01.md). La validación externa y el origen de portales públicos son pendientes.
+
 **Actualización del 30/11:** [Caso de continuidad](../respaldos-y-continuidad/continuidad-nas-2026-11-30.md).
 
 [Inicio](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Control Center](../control-center/control-center.md) · [Respaldos](../respaldos-y-continuidad/resultados-de-respaldo.md)

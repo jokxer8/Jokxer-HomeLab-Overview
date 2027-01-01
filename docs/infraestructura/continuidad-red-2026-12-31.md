@@ -1,5 +1,7 @@
 # Continuidad de red · verificación tras un cambio de infraestructura
 
+**Actualización posterior · 1 ene.:** [Recuperación del 1 de enero](bitacora-nas-2027-01-01.md). Este registro mantiene el corte histórico previo a la recuperación; sus pendientes no representan el estado acreditado posterior.
+
 [Inicio](../../README.md) · [Infraestructura](README.md) · [Continuidad](../respaldos-y-continuidad/README.md)
 
 **Corte documental: 31 de diciembre de 2026.**

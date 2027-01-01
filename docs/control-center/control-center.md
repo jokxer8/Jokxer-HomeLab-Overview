@@ -1,5 +1,7 @@
 # Jokxer NAS Control Center
 
+**1 ene.:** Control Center respondió por HTTPS desde LAN y Kelvin confirmó su funcionamiento. Flujo de recepción y validador recuperados con 14 paquetes existentes revalidados (0 nuevos, 0 eliminados), huellas coincidentes, sin modificar controles; no certifica restauración. [Recuperación del 1 de enero](../infraestructura/bitacora-nas-2027-01-01.md).
+
 **[Abrir la guía de la demo descargable](../../demos/control-center/README.md):** tres estados con datos ficticios, sin acceso al NAS.
 
 ## Media Center · cierre de pruebas de escritorio del 18 de diciembre

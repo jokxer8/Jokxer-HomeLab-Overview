@@ -1,10 +1,12 @@
 # Acceso privado · qué se ha validado
 
+**Actualización 1 ene.:** [Recuperación del 1 de enero](../infraestructura/bitacora-nas-2027-01-01.md). Revalidación LAN: 8 portales privados, dos públicos y confirmación funcional del responsable; Windows Tailscale detenido/manual. No hay validación desde otra red. Las pruebas históricas se conservan; no confundir respuesta pública con origen NAS.
+
 [Inicio](../../README.md) · [Corte del 29 de diciembre](../infraestructura/bitacora-nas-2026-12-29.md) · [Conectividad del 9 de diciembre](conectividad-nas-2026-12-09.md)
 
 **Alcance:** síntesis documental al 29 de diciembre de 2026, sin publicar detalles de conexión. Dentro de casa se utiliza la LAN; fuera, una VPN autorizada. Las consolas privadas no se convierten en aplicaciones públicas para facilitar las pruebas.
 
-**Nota posterior (31 dic.):** [revalidación tras cambio de infraestructura](../infraestructura/continuidad-red-2026-12-31.md). Los resultados de esta tabla son históricos, no nuevas pruebas de disponibilidad.
+**Nota histórica (31 dic.):** [revalidación tras cambio de infraestructura](../infraestructura/continuidad-red-2026-12-31.md). Los resultados de esta tabla son históricos, no nuevas pruebas de disponibilidad.
 
 | Componente | Evidencia local / VPN previa | Validación externa real de la configuración vigente |
 |---|---|---|

@@ -4,7 +4,7 @@
 
 # Siete aplicaciones, siete identidades
 
-[Inicio de HomeLab](../../README.md) · [Perfil de Kelvin](https://github.com/jokxer8)
+[Inicio de HomeLab](../../README.md) · [Vitrina de aplicaciones y evolución](../aplicaciones/README.md) · [Perfil de Kelvin](https://github.com/jokxer8)
 
 La J conecta el portafolio con las seis aplicaciones de HomeLab. Cada aplicación conserva su propia paleta y se presenta con el mismo formato: símbolo, función, identidad y una captura real de la interfaz.
 

@@ -1,6 +1,6 @@
 # Galería de identidades Jokxer
 
-La [galería completa](identidades-jokxer.md) reúne las cinco aplicaciones. Esta página conserva los enlaces anteriores.
+La [galería completa](identidades-jokxer.md) reúne las ocho identidades: el portafolio web y las siete aplicaciones del HomeLab. Esta página conserva los enlaces anteriores.
 
 ## Jokxer.dev
 

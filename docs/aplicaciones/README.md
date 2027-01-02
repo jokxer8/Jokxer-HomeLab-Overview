@@ -6,7 +6,7 @@ Un ecosistema de aplicaciones que une infraestructura reutilizada, desarrollo pr
 
 ## Vitrina visual
 
-Siete aplicaciones del HomeLab en una cuadrícula de tres columnas. Los logotipos y las capturas históricas conservan sus proporciones: pulsa cualquiera de ellos para abrir el recurso original en tamaño completo. El nombre y el enlace de evolución llevan a la ficha técnica. Las dos posiciones libres de la última fila no representan aplicaciones.
+Siete aplicaciones del HomeLab en una cuadrícula de tres columnas. Los logotipos y las capturas históricas conservan sus proporciones: pulsa cualquiera de ellos para abrir el recurso original en tamaño completo. El nombre y el enlace de evolución llevan a la ficha técnica.
 
 <table>
 <tr>
@@ -25,15 +25,15 @@ Siete aplicaciones del HomeLab en una cuadrícula de tres columnas. Los logotipo
 </tr>
 <tr>
 <td width="33%" align="center" valign="top">
-<a href="../../assets/control-center/panel-general-v2-2026-12-07.png"><img src="../../assets/control-center/panel-general-v2-2026-12-07.png" width="240" alt="Panel general V2 del 7 de diciembre"></a><br>
+<a href="../../assets/control-center/panel-general-v2-2026-12-07.png"><img src="../../assets/vitrina/control-center-captura.webp" width="264" alt="Panel general V2 del 7 de diciembre"></a><br>
 <a href="../../assets/control-center/panel-general-v2-2026-12-07.png">Ampliar captura</a>
 </td>
 <td width="33%" align="center" valign="top">
-<a href="../../assets/identidad/file-transfer-acceso-gestor.png"><img src="../../assets/identidad/file-transfer-acceso-gestor.png" width="240" alt="Acceso del Gestor, formulario vacío"></a><br>
+<a href="../../assets/identidad/file-transfer-acceso-gestor.png"><img src="../../assets/vitrina/file-transfer-captura.webp" width="264" alt="Acceso del Gestor, formulario vacío"></a><br>
 <a href="../../assets/identidad/file-transfer-acceso-gestor.png">Ampliar captura</a>
 </td>
 <td width="33%" align="center" valign="top">
-<a href="../../assets/identidad/cloud/pantalla-acceso.webp"><img src="../../assets/identidad/cloud/pantalla-acceso.webp" width="240" alt="Pantalla de acceso verde y azul"></a><br>
+<a href="../../assets/identidad/cloud/pantalla-acceso.webp"><img src="../../assets/vitrina/cloud-captura.webp" width="264" alt="Pantalla de acceso verde y azul"></a><br>
 <a href="../../assets/identidad/cloud/pantalla-acceso.webp">Ampliar captura</a>
 </td>
 </tr>
@@ -41,26 +41,28 @@ Siete aplicaciones del HomeLab en una cuadrícula de tres columnas. Los logotipo
 <td width="33%" align="center" valign="top">
 Control y diagnóstico de servicios<br>
 <strong>Operativo en LAN</strong><br>
-React · TypeScript · API de lectura<br>
-<a href="#control-center">Evolución y evidencia</a>
+React · TypeScript · API de lectura
 </td>
 <td width="33%" align="center" valign="top">
 Biblioteca y transferencias por rol<br>
 <strong>Transferencia verificada históricamente</strong><br>
-SFTPGo · tema propio<br>
-<a href="#file-transfer">Evolución y evidencia</a>
+SFTPGo · tema propio
 </td>
 <td width="33%" align="center" valign="top">
 Nube privada y sincronización<br>
 <strong>Operativo en LAN</strong><br>
-Nextcloud · UI propia<br>
-<a href="#cloud">Evolución y evidencia</a>
+Nextcloud · UI propia
 </td>
+</tr>
+<tr>
+<td width="33%" align="center"><a href="#control-center">Evolución y evidencia</a></td>
+<td width="33%" align="center"><a href="#file-transfer">Evolución y evidencia</a></td>
+<td width="33%" align="center"><a href="#cloud">Evolución y evidencia</a></td>
 </tr>
 <tr>
 <td width="33%" align="center" valign="top">
 <strong><a href="#database-center">Jokxer Database Center</a></strong><br><br>
-<a href="../../assets/identidad/database-center/logo-compacto.svg"><img src="../../assets/identidad/database-center/logo-compacto.svg" width="112" alt="Identidad de Jokxer Database Center"></a>
+<a href="../../assets/identidad/database-center/logo-compacto.svg"><img src="../../assets/identidad/database-center/logo-compacto.svg" width="102" alt="Identidad de Jokxer Database Center"></a>
 </td>
 <td width="33%" align="center" valign="top">
 <strong><a href="#dns-shield">Jokxer DNS Shield</a></strong><br><br>
@@ -73,15 +75,15 @@ Nextcloud · UI propia<br>
 </tr>
 <tr>
 <td width="33%" align="center" valign="top">
-<a href="../../assets/identidad/database-center/pantalla-acceso.webp"><img src="../../assets/identidad/database-center/pantalla-acceso.webp" width="240" alt="Acceso carmesí y grafito"></a><br>
+<a href="../../assets/identidad/database-center/pantalla-acceso.webp"><img src="../../assets/vitrina/database-center-captura.webp" width="264" alt="Acceso carmesí y grafito"></a><br>
 <a href="../../assets/identidad/database-center/pantalla-acceso.webp">Ampliar captura</a>
 </td>
 <td width="33%" align="center" valign="top">
-<a href="../../assets/identidad/dns-shield/pantalla-acceso.png"><img src="../../assets/identidad/dns-shield/pantalla-acceso.png" width="240" alt="Acceso con escudo dorado"></a><br>
+<a href="../../assets/identidad/dns-shield/pantalla-acceso.png"><img src="../../assets/vitrina/dns-shield-captura.webp" width="264" alt="Acceso con escudo dorado"></a><br>
 <a href="../../assets/identidad/dns-shield/pantalla-acceso.png">Ampliar captura</a>
 </td>
 <td width="33%" align="center" valign="top">
-<a href="../../assets/identidad/media-center/pantalla-acceso.webp"><img src="../../assets/identidad/media-center/pantalla-acceso.webp" width="240" alt="Acceso con fondo de cine"></a><br>
+<a href="../../assets/identidad/media-center/pantalla-acceso.webp"><img src="../../assets/vitrina/media-center-captura.webp" width="264" alt="Acceso con fondo de cine"></a><br>
 <a href="../../assets/identidad/media-center/pantalla-acceso.webp">Ampliar captura</a>
 </td>
 </tr>
@@ -89,21 +91,23 @@ Nextcloud · UI propia<br>
 <td width="33%" align="center" valign="top">
 Consola privada de bases de datos<br>
 <strong>Operativo · restauración pendiente</strong><br>
-CloudBeaver · PostgreSQL · MariaDB<br>
-<a href="#database-center">Evolución y evidencia</a>
+CloudBeaver · PostgreSQL · MariaDB
 </td>
 <td width="33%" align="center" valign="top">
 Supervisión y filtrado DNS<br>
 <strong>18/18 consultas DNS comprobadas</strong><br>
-AdGuard Home · panel propio<br>
-<a href="#dns-shield">Evolución y evidencia</a>
+AdGuard Home · panel propio
 </td>
 <td width="33%" align="center" valign="top">
 Biblioteca multimedia privada<br>
 <strong>Reproducción local verificada</strong><br>
-Jellyfin · NFS · supervisión<br>
-<a href="#media-center">Evolución y evidencia</a>
+Jellyfin · NFS · supervisión
 </td>
+</tr>
+<tr>
+<td width="33%" align="center"><a href="#database-center">Evolución y evidencia</a></td>
+<td width="33%" align="center"><a href="#dns-shield">Evolución y evidencia</a></td>
+<td width="33%" align="center"><a href="#media-center">Evolución y evidencia</a></td>
 </tr>
 <tr>
 <td width="33%" align="center" valign="top">
@@ -115,7 +119,7 @@ Jellyfin · NFS · supervisión<br>
 </tr>
 <tr>
 <td width="33%" align="center" valign="top">
-<a href="../../assets/identidad/document-center/pantalla-acceso.webp"><img src="../../assets/identidad/document-center/pantalla-acceso.webp" width="240" alt="Pantalla de acceso con fondo de archivadores fucsia y formulario vacío"></a><br>
+<a href="../../assets/identidad/document-center/pantalla-acceso.webp"><img src="../../assets/vitrina/document-center-captura.webp" width="264" alt="Pantalla de acceso con fondo de archivadores fucsia y formulario vacío"></a><br>
 <a href="../../assets/identidad/document-center/pantalla-acceso.webp">Ampliar captura</a>
 </td>
 <td width="33%" align="center"></td>
@@ -125,9 +129,13 @@ Jellyfin · NFS · supervisión<br>
 <td width="33%" align="center" valign="top">
 Gestión documental, OCR y búsqueda<br>
 <strong>Implementado e integrado en LAN · uso personal</strong><br>
-Paperless-ngx · PostgreSQL · Redis<br>
-<a href="#document-center">Evolución y evidencia</a>
+Paperless-ngx · PostgreSQL · Redis
 </td>
+<td width="33%" align="center"></td>
+<td width="33%" align="center"></td>
+</tr>
+<tr>
+<td width="33%" align="center"><a href="#document-center">Evolución y evidencia</a></td>
 <td width="33%" align="center"></td>
 <td width="33%" align="center"></td>
 </tr>

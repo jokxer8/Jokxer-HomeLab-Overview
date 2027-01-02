@@ -2,61 +2,103 @@
 
 [Inicio](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Galería de identidades](../diseno/identidades-jokxer.md)
 
-Un ecosistema de aplicaciones que une infraestructura reutilizada, desarrollo propio y software libre personalizado. Esta es la vitrina permanente: cada miniatura lleva a la historia técnica y las pruebas de su aplicación. Las capturas corresponden a entregas aprobadas, **no a un estado en vivo**. Se conservan las seis identidades originales y se incorpora Document Center con sus recursos suministrados el 1 de enero.
+Un ecosistema de aplicaciones que une infraestructura reutilizada, desarrollo propio y software libre personalizado. Esta es la vitrina permanente: cada ficha lleva a la historia técnica y las pruebas de su aplicación. Las capturas corresponden a entregas aprobadas, **no a un estado en vivo**. Se conservan las seis identidades originales y se incorpora Document Center con sus recursos suministrados el 1 de enero.
 
 ## Vitrina visual
 
-Siete aplicaciones del HomeLab, organizadas en una única cuadrícula. Las miniaturas muestran capturas históricas aprobadas con proporciones conservadas, no datos en vivo.
+Siete aplicaciones del HomeLab en una cuadrícula de tres columnas. Los logotipos y las capturas históricas conservan sus proporciones: pulsa cualquiera de ellos para abrir el recurso original en tamaño completo. El nombre y el enlace de evolución llevan a la ficha técnica. Las dos posiciones libres de la última fila no representan aplicaciones.
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%">
-<strong><a href="#control-center">NAS Control Center</a></strong><br>
-<a href="#control-center"><img src="../../assets/vitrina/control-center.webp" width="320" alt="Panel general e identidad de Control Center"></a><br>
+<td width="33%" align="center" valign="top">
+<strong><a href="#control-center">NAS Control Center</a></strong><br><br>
+<a href="../../assets/identidad/emblema-control-center-v2.png"><img src="../../assets/identidad/emblema-control-center-v2.png" width="112" alt="Identidad de NAS Control Center"></a>
+</td>
+<td width="33%" align="center" valign="top">
+<strong><a href="#file-transfer">Jokxer File Transfer</a></strong><br><br>
+<a href="../../assets/identidad/favicon-file-transfer-colaboradores.png"><img src="../../assets/identidad/favicon-file-transfer-colaboradores.png" width="112" alt="Identidad de Jokxer File Transfer"></a>
+</td>
+<td width="33%" align="center" valign="top">
+<strong><a href="#cloud">Jokxer Cloud</a></strong><br><br>
+<a href="../../assets/identidad/cloud/favicon.png"><img src="../../assets/identidad/cloud/favicon.png" width="112" alt="Identidad de Jokxer Cloud"></a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="../../assets/control-center/panel-general-v2-2026-12-07.png"><img src="../../assets/control-center/panel-general-v2-2026-12-07.png" width="240" alt="Panel general V2 del 7 de diciembre"></a><br>
+<a href="../../assets/control-center/panel-general-v2-2026-12-07.png">Ampliar captura</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="../../assets/identidad/file-transfer-acceso-gestor.png"><img src="../../assets/identidad/file-transfer-acceso-gestor.png" width="240" alt="Acceso del Gestor, formulario vacío"></a><br>
+<a href="../../assets/identidad/file-transfer-acceso-gestor.png">Ampliar captura</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="../../assets/identidad/cloud/pantalla-acceso.webp"><img src="../../assets/identidad/cloud/pantalla-acceso.webp" width="240" alt="Pantalla de acceso verde y azul"></a><br>
+<a href="../../assets/identidad/cloud/pantalla-acceso.webp">Ampliar captura</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
 Control y diagnóstico de servicios<br>
 <strong>Operativo en LAN</strong><br>
 React · TypeScript · API de lectura<br>
 <a href="#control-center">Evolución y evidencia</a>
 </td>
-<td align="center" valign="top" width="50%">
-<strong><a href="#file-transfer">Jokxer File Transfer</a></strong><br>
-<a href="#file-transfer"><img src="../../assets/vitrina/file-transfer.webp" width="320" alt="Identidad de File Transfer y acceso del gestor"></a><br>
+<td width="33%" align="center" valign="top">
 Biblioteca y transferencias por rol<br>
 <strong>Transferencia verificada históricamente</strong><br>
 SFTPGo · tema propio<br>
 <a href="#file-transfer">Evolución y evidencia</a>
 </td>
-</tr>
-<tr>
-<td align="center" valign="top" width="50%">
-<strong><a href="#cloud">Jokxer Cloud</a></strong><br>
-<a href="#cloud"><img src="../../assets/vitrina/cloud.webp" width="320" alt="Identidad y pantalla de acceso de Cloud"></a><br>
+<td width="33%" align="center" valign="top">
 Nube privada y sincronización<br>
 <strong>Operativo en LAN</strong><br>
 Nextcloud · UI propia<br>
 <a href="#cloud">Evolución y evidencia</a>
 </td>
-<td align="center" valign="top" width="50%">
-<strong><a href="#database-center">Jokxer Database Center</a></strong><br>
-<a href="#database-center"><img src="../../assets/vitrina/database-center.webp" width="320" alt="Identidad y acceso Crimson Graphite"></a><br>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<strong><a href="#database-center">Jokxer Database Center</a></strong><br><br>
+<a href="../../assets/identidad/database-center/logo-compacto.svg"><img src="../../assets/identidad/database-center/logo-compacto.svg" width="112" alt="Identidad de Jokxer Database Center"></a>
+</td>
+<td width="33%" align="center" valign="top">
+<strong><a href="#dns-shield">Jokxer DNS Shield</a></strong><br><br>
+<a href="../../assets/identidad/dns-shield/favicon.svg"><img src="../../assets/identidad/dns-shield/favicon.svg" width="112" alt="Identidad de Jokxer DNS Shield"></a>
+</td>
+<td width="33%" align="center" valign="top">
+<strong><a href="#media-center">Jokxer Media Center</a></strong><br><br>
+<a href="../../assets/identidad/media-center/favicon.png"><img src="../../assets/identidad/media-center/favicon.png" width="112" alt="Identidad de Jokxer Media Center"></a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="../../assets/identidad/database-center/pantalla-acceso.webp"><img src="../../assets/identidad/database-center/pantalla-acceso.webp" width="240" alt="Acceso carmesí y grafito"></a><br>
+<a href="../../assets/identidad/database-center/pantalla-acceso.webp">Ampliar captura</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="../../assets/identidad/dns-shield/pantalla-acceso.png"><img src="../../assets/identidad/dns-shield/pantalla-acceso.png" width="240" alt="Acceso con escudo dorado"></a><br>
+<a href="../../assets/identidad/dns-shield/pantalla-acceso.png">Ampliar captura</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="../../assets/identidad/media-center/pantalla-acceso.webp"><img src="../../assets/identidad/media-center/pantalla-acceso.webp" width="240" alt="Acceso con fondo de cine"></a><br>
+<a href="../../assets/identidad/media-center/pantalla-acceso.webp">Ampliar captura</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
 Consola privada de bases de datos<br>
 <strong>Operativo · restauración pendiente</strong><br>
 CloudBeaver · PostgreSQL · MariaDB<br>
 <a href="#database-center">Evolución y evidencia</a>
 </td>
-</tr>
-<tr>
-<td align="center" valign="top" width="50%">
-<strong><a href="#dns-shield">Jokxer DNS Shield</a></strong><br>
-<a href="#dns-shield"><img src="../../assets/vitrina/dns-shield.webp" width="320" alt="Identidad y acceso con escudo dorado"></a><br>
+<td width="33%" align="center" valign="top">
 Supervisión y filtrado DNS<br>
 <strong>18/18 consultas DNS comprobadas</strong><br>
 AdGuard Home · panel propio<br>
 <a href="#dns-shield">Evolución y evidencia</a>
 </td>
-<td align="center" valign="top" width="50%">
-<strong><a href="#media-center">Jokxer Media Center</a></strong><br>
-<a href="#media-center"><img src="../../assets/vitrina/media-center.webp" width="320" alt="Identidad y acceso de Media Center"></a><br>
+<td width="33%" align="center" valign="top">
 Biblioteca multimedia privada<br>
 <strong>Reproducción local verificada</strong><br>
 Jellyfin · NFS · supervisión<br>
@@ -64,18 +106,34 @@ Jellyfin · NFS · supervisión<br>
 </td>
 </tr>
 <tr>
-<td align="center" valign="top" colspan="2">
-<strong><a href="#document-center">Jokxer Document Center</a></strong><br>
-<a href="#document-center"><img src="../../assets/vitrina/document-center.webp" width="320" alt="Identidad y acceso Fuchsia Graphite"></a><br>
+<td width="33%" align="center" valign="top">
+<strong><a href="#document-center">Jokxer Document Center</a></strong><br><br>
+<a href="../../assets/identidad/document-center/favicon.png"><img src="../../assets/identidad/document-center/favicon.png" width="112" alt="Jokxer Document Center: J fucsia con documento blanco sobre grafito"></a>
+</td>
+<td width="33%" align="center"></td>
+<td width="33%" align="center"></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="../../assets/identidad/document-center/pantalla-acceso.webp"><img src="../../assets/identidad/document-center/pantalla-acceso.webp" width="240" alt="Pantalla de acceso con fondo de archivadores fucsia y formulario vacío"></a><br>
+<a href="../../assets/identidad/document-center/pantalla-acceso.webp">Ampliar captura</a>
+</td>
+<td width="33%" align="center"></td>
+<td width="33%" align="center"></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
 Gestión documental, OCR y búsqueda<br>
 <strong>Implementado e integrado en LAN · uso personal</strong><br>
 Paperless-ngx · PostgreSQL · Redis<br>
 <a href="#document-center">Evolución y evidencia</a>
 </td>
+<td width="33%" align="center"></td>
+<td width="33%" align="center"></td>
 </tr>
 </table>
 
-Las miniaturas enlazan a sus fichas; para abrir la captura original o ver la marca en detalle, consulta la [galería de identidades](../diseno/identidades-jokxer.md). Ninguna imagen enlaza a un portal privado de acceso.
+Los logotipos y las vistas previas enlazan a sus archivos originales. Para conocer la evolución de las marcas, consulta la [galería de identidades](../diseno/identidades-jokxer.md). Ninguna imagen enlaza a un portal privado de acceso.
 
 ## Evolución, aporte y pruebas
 

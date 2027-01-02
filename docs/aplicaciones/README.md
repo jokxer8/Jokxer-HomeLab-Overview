@@ -40,7 +40,7 @@ Nextcloud · UI propia<br>
 <strong><a href="#database-center">Jokxer Database Center</a></strong><br>
 <a href="#database-center"><img src="../../assets/vitrina/database-center.webp" width="320" alt="Identidad y acceso Crimson Graphite"></a><br>
 Consola privada de bases de datos<br>
-<strong>Operativo; restauración funcional pendiente</strong><br>
+<strong>Operativo · restauración pendiente</strong><br>
 CloudBeaver · PostgreSQL · MariaDB<br>
 <a href="#database-center">Evolución y evidencia</a>
 </td>
